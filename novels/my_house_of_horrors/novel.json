@@ -1,0 +1,17 @@
+{
+  "slug": "my_house_of_horrors",
+  "title": "My House of Horrors",
+  "genre": "dark_fantasy_supernatural_horror",
+  "style_preset": "dark_fantasy_anime",
+  "source_chapters_dir": "/home/rai/Projects/my-house-of-horrors-hinglish/source_chapters",
+  "hinglish_chapters_dir": "/home/rai/Projects/my-house-of-horrors-hinglish/hinglish_chapters",
+  "tts_scripts_dir": "/home/rai/Projects/my-house-of-horrors-hinglish/tts_scripts_v2",
+  "audio_output_dir": "/home/rai/output/My_House_of_Horrors_Hinglish",
+  "audiobook_work_dirs": [
+    "/home/rai/Projects/audiobook-engine/audiobook_engine/projects/my_house_of_horrors/work",
+    "/home/rai/Projects/my-house-of-horrors-hinglish/work_v2"
+  ],
+  "asr_model": "Systran/faster-whisper-large-v3",
+  "asr_python": "/home/rai/Development/Envs/venv/bin/python",
+  "chapters": 10
+}

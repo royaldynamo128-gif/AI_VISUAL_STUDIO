@@ -1,0 +1,65 @@
+{
+  "character_id": "supporting_character_004",
+  "slug": "uncle_xu",
+  "canonical_name": "Uncle Xu",
+  "aliases": [
+    "Amusement Park Manager"
+  ],
+  "novel": "my_house_of_horrors",
+  "role": "supporting_recurring",
+  "gender": "male",
+  "age": {
+    "approximate_age": "45-55",
+    "apparent_age": "middle-aged",
+    "evidence": "Ch 1 & Ch 10: explicitly described as a middle-aged man wearing the New Century Park manager uniform."
+  },
+  "height_and_build": {
+    "height_cm_inferred": 174,
+    "build": "stocky sturdy middle-aged build (inferred)"
+  },
+  "face_and_eyes": {
+    "face_shape": "weathered square middle-aged face with furrowed brow lines",
+    "eye_color": "clear dark brown-black irises under tired creased eyelids",
+    "distinctive_features": "stern managerial frown mixed with reluctant empathy"
+  },
+  "hair": {
+    "style": "short neat middle-aged black hair with subtle grey at temples (inferred)",
+    "color": "dark salt-and-pepper"
+  },
+  "skin": {
+    "tone": "weathered warm tan"
+  },
+  "clothing_and_armor": {
+    "default_outfit_id": "park_manager_uniform",
+    "outfits": {
+      "park_manager_uniform": {
+        "description": "New Century Park management uniform — dark navy collared work jacket with park emblem patch, matching trousers, practical leather shoes",
+        "source_basis": "Ch 1 & Ch 10 explicit: wearing the uniform for New Century Park; rides electronic bike in Ch 10"
+      }
+    }
+  },
+  "weapons_and_accessories": [
+    "Electronic park scooter/bike (Ch 10)",
+    "Bottle of water (Ch 10)"
+  ],
+  "distinguishing_marks": [],
+  "personality_and_expressions": {
+    "traits": [
+      "stern about unpaid rent",
+      "kind-hearted beneath rough exterior",
+      "protective of Chen Ge"
+    ],
+    "typical_expressions": [
+      "serious",
+      "angry",
+      "sad",
+      "neutral"
+    ]
+  },
+  "special_abilities": [],
+  "appearance_changes": [],
+  "directory": "characters/supporting_character_004",
+  "master_origin": "characters/supporting_character_004/master_origin.png",
+  "master_sheet": "characters/supporting_character_004/master_sheet.png",
+  "status": "completed"
+}

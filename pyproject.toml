@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-visual-studio"
+version = "0.1.0"
+description = "Automated AI Character Design, ComfyUI Scene Generation, Audio Alignment, and Audiobook Video Production System"
+requires-python = ">=3.11"
+dependencies = [
+    "pillow>=10.0.0",
+    "numpy>=1.26.0",
+    "pyyaml>=6.0",
+    "aiohttp>=3.9.0",
+    "requests>=2.31.0",
+    "websocket-client>=1.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+ai-visual-studio = "ai_visual_studio.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

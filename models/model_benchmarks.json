@@ -1,0 +1,44 @@
+[
+  {
+    "workflow": "flux2_klein_ref",
+    "success": true,
+    "elapsed_sec": 27.54,
+    "output_image": "/home/rai/Projects/AI_VISUAL_STUDIO/models/benchmarks/bench_flux2_klein_ref.png",
+    "clip_similarity_to_origin": 0.6042,
+    "mean_luminance": 17.32,
+    "contrast_rms": 45.04,
+    "vram_after_mb": {
+      "used_mb": 898,
+      "free_mb": 4951,
+      "total_mb": 6144
+    }
+  },
+  {
+    "workflow": "flux2_klein_t2i",
+    "success": true,
+    "elapsed_sec": 20.17,
+    "output_image": "/home/rai/Projects/AI_VISUAL_STUDIO/models/benchmarks/bench_flux2_klein_t2i.png",
+    "clip_similarity_to_origin": 0.6068,
+    "mean_luminance": 15.65,
+    "contrast_rms": 42.76,
+    "vram_after_mb": {
+      "used_mb": 898,
+      "free_mb": 4951,
+      "total_mb": 6144
+    }
+  },
+  {
+    "workflow": "sdxl_ipadapter_scene",
+    "success": true,
+    "elapsed_sec": 37.9,
+    "output_image": "/home/rai/Projects/AI_VISUAL_STUDIO/models/benchmarks/bench_sdxl_ipadapter_scene.png",
+    "clip_similarity_to_origin": 0.7691,
+    "mean_luminance": 36.22,
+    "contrast_rms": 31.42,
+    "vram_after_mb": {
+      "used_mb": 1737,
+      "free_mb": 4112,
+      "total_mb": 6144
+    }
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "character_id": "main_character_001",
+  "slug": "chen_ge",
+  "canonical_name": "Chen Ge",
+  "aliases": [
+    "Boss",
+    "Xiao Chen"
+  ],
+  "novel": "my_house_of_horrors",
+  "role": "protagonist",
+  "gender": "male",
+  "age": {
+    "approximate_age": "22-24",
+    "apparent_age": "early 20s",
+    "evidence": "College Toy Design graduate; resigned day job 6 months ago to run parents' Haunted House; called 'young' by Uncle Xu and 'Xiao Chen' by carousel worker."
+  },
+  "height_and_build": {
+    "height_cm_inferred": 177,
+    "build": "lean, wiry athletic young man",
+    "evidence": "Ch 7: tall slender Gao Ru Xue in heels is practically the same height as Chen Ge; physically carries unconscious He San out of Haunted House in Ch 10."
+  },
+  "face_and_eyes": {
+    "face_shape": "sharp angular oval jawline, slightly hollow cheeks from late nights",
+    "eye_color": "deep dark obsidian-brown eyes, sharp observant gaze with faint dark under-eye shadows (inferred dark eye color consistent with East Asian protagonist)",
+    "distinctive_features": "composed poker-face expression; eerie calm slight smirk when planning haunted house scares; calm even under supernatural shock"
+  },
+  "hair": {
+    "style": "tousled medium-short layered dark hair with slight messy bangs falling near eyebrows (inferred)",
+    "color": "jet black"
+  },
+  "skin": {
+    "tone": "pale warm ivory skin, slightly pale from indoor night shifts (inferred)"
+  },
+  "clothing_and_armor": {
+    "default_outfit_id": "default_proprietor",
+    "outfits": {
+      "default_proprietor": {
+        "description": "worn dark charcoal utility zip-jacket with twin chest flap pockets and left-sleeve utility pocket over a muted dark grey Henley shirt, dark cargo work pants, scuffed dark sneakers",
+        "source_basis": "inferred practical Haunted House proprietor attire consistent with manual prop repair, climbing into dusty attic, and working day-to-night shifts"
+      },
+      "night_maintenance": {
+        "description": "dark charcoal utility jacket with rolled sleeves and faint smeared dark crimson theatrical fake-blood stains near cuffs, carrying heavy metal flashlight and maintenance toolbox",
+        "source_basis": "Ch 1-2: drags broken puppets, repairs mannequins in the dark with flashlight tucked under arm and bucket of fake blood"
+      }
+    }
+  },
+  "weapons_and_accessories": [
+    "Matte Black Cell Phone with glowing Haunted House doorway icon"
+  ],
+  "distinguishing_marks": [
+    "Faint dark under-eye shadows from sleepless nights at the Haunted House (inferred)"
+  ],
+  "personality_and_expressions": {
+    "traits": [
+      "calm under pressure",
+      "resourceful",
+      "pragmatic",
+      "morbidly clever",
+      "fiercely loyal to parents' memory"
+    ],
+    "typical_expressions": [
+      "neutral",
+      "serious",
+      "determined",
+      "eerie_smirk",
+      "shocked",
+      "happy",
+      "angry",
+      "sad",
+      "fearful"
+    ]
+  },
+  "special_abilities": [
+    "Toy Design & mechanical trap craftsmanship (college major, Ch 1)",
+    "Mortician's Make-up (Elementary Skill unlocked Ch 4, applied Ch 6 — uncanny knowledge of anatomy, bone structure, and dead-visage color blending)"
+  ],
+  "appearance_changes": [
+    {
+      "chapter_range": "1-10",
+      "version": "default_proprietor",
+      "notes": "Consistent core appearance; gains Black Phone activation (Ch 1), patchwork doll companion (Ch 4), and Mortician's Make-up skill aura (Ch 4/6)."
+    }
+  ],
+  "directory": "characters/main_character_001",
+  "master_origin": "characters/main_character_001/master_origin.png",
+  "master_sheet": "characters/main_character_001/master_sheet.png",
+  "status": "completed"
+}

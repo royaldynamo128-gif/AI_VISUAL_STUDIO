@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Upstream ComfyUI & downloaded multi-GB weights (regenerable via scripts/download_models.py)
+ComfyUI/
+models/checkpoints/
+models/diffusion_models/
+models/text_encoders/
+models/vae/
+models/ipadapter/
+models/clip_vision/
+models/controlnet/
+models/loras/
+models/benchmarks/*.png
+
+# Ephemeral render intermediates & bulky MP4 binaries (output stays on disk, not bloated in git)
+generated_images/**/_raw/
+generated_images/**/*.tmp
+videos/**/clips_*/
+videos/**/*.mp4
+storyboards/**/*_asr.json
+*.log

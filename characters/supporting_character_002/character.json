@@ -1,0 +1,87 @@
+{
+  "character_id": "supporting_character_002",
+  "slug": "gao_ru_xue",
+  "canonical_name": "Gao Ru Xue",
+  "aliases": [
+    "Senior"
+  ],
+  "novel": "my_house_of_horrors",
+  "role": "supporting_recurring",
+  "gender": "female",
+  "age": {
+    "approximate_age": "22-24",
+    "apparent_age": "early 20s",
+    "evidence": "Ch 7: Senior Forensic Science university student at Jiujiang Medical University."
+  },
+  "height_and_build": {
+    "height_cm_inferred": 170,
+    "build": "tall, slender, poised (Ch 7: 'tall, slender woman... in her heels, she was practically on the same level as Chen Ge')"
+  },
+  "face_and_eyes": {
+    "face_shape": "refined sculpted oval face, cold composed expression",
+    "eye_color": "sharp cold dark eyes (wintry glare, Ch 7)",
+    "distinctive_features": "ice-cold unapproachable aura until shattered by terror in Ch 10"
+  },
+  "hair": {
+    "style": "neat dark hair tucked beneath sun hat (Ch 7); disheveled messy hair in Ch 10 breakdown",
+    "color": "dark brown-black (inferred)"
+  },
+  "skin": {
+    "tone": "fair smooth skin (Ch 9: 'fair leg'), pale blanched in terror (Ch 10)"
+  },
+  "clothing_and_armor": {
+    "default_outfit_id": "composed_entrance",
+    "outfits": {
+      "composed_entrance": {
+        "description": "wide-brimmed elegant sun hat, crisp tailored white dress, modest high heels, structured handbag",
+        "source_basis": "Ch 7 explicit: 'tall, slender woman in a sun hat and a white dress... in her heels... bag'"
+      },
+      "traumatized_breakdown": {
+        "description": "same white dress now wrinkled and dusted, sun hat lost/askew, disheveled messy hair, pale tear-streaked face, clutching plastic water bottle with trembling hands",
+        "source_basis": "Ch 10 explicit: hair a mess, blanched face, drying tears, entangled in mosquito netting earlier, shaking hands holding water bottle"
+      }
+    }
+  },
+  "weapons_and_accessories": [
+    "Sun hat",
+    "Handbag (Ch 7)",
+    "Water bottle (Ch 10)"
+  ],
+  "distinguishing_marks": [],
+  "personality_and_expressions": {
+    "traits": [
+      "analytical",
+      "clinical",
+      "fearless forensic doctor",
+      "composed until psychological overload"
+    ],
+    "typical_expressions": [
+      "serious",
+      "neutral",
+      "cold_glare",
+      "determined",
+      "fearful",
+      "shocked",
+      "sad"
+    ]
+  },
+  "special_abilities": [
+    "Forensic observation & autopsy composure"
+  ],
+  "appearance_changes": [
+    {
+      "chapter_range": "7-9",
+      "version": "composed_entrance",
+      "notes": "Cool forensic student in sun hat and white dress."
+    },
+    {
+      "chapter_range": "10",
+      "version": "traumatized_breakdown",
+      "notes": "Hair disheveled, tear-streaked, pale after Minghun bridal chamber scare."
+    }
+  ],
+  "directory": "characters/supporting_character_002",
+  "master_origin": "characters/supporting_character_002/master_origin.png",
+  "master_sheet": "characters/supporting_character_002/master_sheet.png",
+  "status": "completed"
+}

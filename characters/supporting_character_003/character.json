@@ -1,0 +1,73 @@
+{
+  "character_id": "supporting_character_003",
+  "slug": "he_san",
+  "canonical_name": "He San",
+  "aliases": [
+    "Xiao San"
+  ],
+  "novel": "my_house_of_horrors",
+  "role": "supporting_recurring",
+  "gender": "male",
+  "age": {
+    "approximate_age": "19-21",
+    "apparent_age": "late teens to early 20s",
+    "evidence": "Ch 7: Junior Forensic Science university student."
+  },
+  "height_and_build": {
+    "height_cm_inferred": 173,
+    "build": "average slightly gangly student build (inferred)"
+  },
+  "face_and_eyes": {
+    "face_shape": "unassuming rounded-oval everyday face",
+    "eye_color": "clear dark brown eyes",
+    "distinctive_features": "thick bushy eyebrows (Ch 7 explicit)"
+  },
+  "hair": {
+    "style": "short clean crew cut (Ch 7 explicit)",
+    "color": "black"
+  },
+  "skin": {
+    "tone": "medium warm tone; drains pale white when terrified (Ch 8-9)"
+  },
+  "clothing_and_armor": {
+    "default_outfit_id": "college_casual",
+    "outfits": {
+      "college_casual": {
+        "description": "casual dark blue utility overshirt or windbreaker over plain tee, dark jeans, casual sneakers (inferred college student attire)",
+        "source_basis": "inferred student attire consistent with Jiujiang Medical University visit"
+      }
+    }
+  },
+  "weapons_and_accessories": [],
+  "distinguishing_marks": [
+    "Thick bushy eyebrows",
+    "Short crew cut"
+  ],
+  "personality_and_expressions": {
+    "traits": [
+      "boastful at first",
+      "jumpy",
+      "secretly cowardly",
+      "devoted junior to Gao Ru Xue"
+    ],
+    "typical_expressions": [
+      "happy",
+      "fearful",
+      "shocked",
+      "neutral",
+      "nervous_sweat"
+    ]
+  },
+  "special_abilities": [],
+  "appearance_changes": [
+    {
+      "chapter_range": "7-10",
+      "version": "college_casual",
+      "notes": "Goes from cocky smile to pale terror, fainting, and bloodshot shell-shock."
+    }
+  ],
+  "directory": "characters/supporting_character_003",
+  "master_origin": "characters/supporting_character_003/master_origin.png",
+  "master_sheet": "characters/supporting_character_003/master_sheet.png",
+  "status": "completed"
+}

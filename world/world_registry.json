@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0.0",
+  "novel": "my_house_of_horrors",
+  "locations": {
+    "haunted_house_exterior": {
+      "id": "haunted_house_exterior",
+      "name": "Western Jiujiang Haunted House Entrance (New Century Park)",
+      "visual_prompt": "three-story gloomy remodeled abandoned hospital haunted house facade inside a fading twilight amusement park, rusted iron gate, heavy black entrance drapes, weathered stone archway with rusted iron lanterns and no readable text signage, overgrown shadows, sunset or overcast mist",
+      "chapters": [
+        1,
+        5,
+        6,
+        7,
+        10
+      ],
+      "reference_image": "world/locations/haunted_house_exterior.png"
+    },
+    "maintenance_room": {
+      "id": "maintenance_room",
+      "name": "Haunted House Backstage Maintenance Room",
+      "visual_prompt": "dim cluttered horror workshop filled with half-repaired mannequins, broken theatrical puppets, sewing tools, open buckets of dark crimson fake blood, hanging bare work bulb casting stark chiaroscuro shadows",
+      "chapters": [
+        1,
+        2,
+        6
+      ],
+      "reference_image": "world/locations/maintenance_room.png"
+    },
+    "third_floor_attic": {
+      "id": "third_floor_attic",
+      "name": "Third-Floor Storeroom Attic",
+      "visual_prompt": "dusty wooden attic storeroom behind creaking door, swirling sawdust particles in narrow light shafts, stacked vintage wooden crates, old haunted props and masks in deep shadows, old keepsake wooden box",
+      "chapters": [
+        1
+      ],
+      "reference_image": "world/locations/third_floor_attic.png"
+    },
+    "first_floor_toilet": {
+      "id": "first_floor_toilet",
+      "name": "First-Floor Haunted House Bathroom (2:04 AM)",
+      "visual_prompt": "cramped cold dark tiled bathroom at midnight, cracked wall mirror reflecting flickering single white candle flame on sink counter, porcelain cistern, deep shadows in corners, damp ceiling and scratched wooden door",
+      "chapters": [
+        3,
+        4,
+        5
+      ],
+      "reference_image": "world/locations/first_floor_toilet.png"
+    },
+    "makeup_room": {
+      "id": "makeup_room",
+      "name": "Backstage Dressing & Make-up Room",
+      "visual_prompt": "narrow dim backstage vanity room with framed mirror, scattered theatrical makeup palettes, brushes, cherry-red and violet blushes, cold shadows and warm vanity bulb glow",
+      "chapters": [
+        6
+      ],
+      "reference_image": "world/locations/makeup_room.png"
+    },
+    "control_room": {
+      "id": "control_room",
+      "name": "Haunted House Surveillance Control Room",
+      "visual_prompt": "cramped shadowy monitoring room illuminated by cold blue-grey glow of multi-camera CCTV monitors and audio soundboard, dim desk lamp",
+      "chapters": [
+        7,
+        10
+      ],
+      "reference_image": "world/locations/control_room.png"
+    },
+    "minghun_siheyuan_courtyard": {
+      "id": "minghun_siheyuan_courtyard",
+      "name": "Minghun Traditional Siheyuan Courtyard",
+      "visual_prompt": "oppressive dark traditional Chinese Siheyuan courtyard inside a haunted attraction, grey tile eaves, Dao Zuo Wu and Chui Hua Men moon-gate archways, dead gnarled trees, pale white funerary paper money fluttering in cold mist",
+      "chapters": [
+        8,
+        9
+      ],
+      "reference_image": "world/locations/minghun_siheyuan_courtyard.png"
+    },
+    "left_ear_house": {
+      "id": "left_ear_house",
+      "name": "Left Ear House (Servant Quarters)",
+      "visual_prompt": "wrecked dark servant chamber with overturned wooden tables and chairs, shredded pillows with white cotton fluff suspended in stale air, white silk hanging cloth swaying eerily 1.5 meters above the dusty floor",
+      "chapters": [
+        8
+      ],
+      "reference_image": "world/locations/left_ear_house.png"
+    },
+    "main_house_coffin_hall": {
+      "id": "main_house_coffin_hall",
+      "name": "Main House Mourning & Coffin Hall",
+      "visual_prompt": "chilling traditional Chinese mourning hall, white funerary banners, painted lacquered red coffin in center bearing white paper-cut Double Happiness character, two neat rows of uncannily lifelike pale paper mannequins staring in dim lantern light",
+      "chapters": [
+        8,
+        9
+      ],
+      "reference_image": "world/locations/main_house_coffin_hall.png"
+    },
+    "west_house_bridal_chamber": {
+      "id": "west_house_bridal_chamber",
+      "name": "West House Funereal Bridal Chamber",
+      "visual_prompt": "eerie traditional Chinese bridal chamber inverted with pale funereal white drapes instead of celebratory red, swaying white paper lantern outside open window, antique wooden bed shrouded in layered gossamer mosquito netting, twin antique bronze mirrors facing each other by the dark wall",
+      "chapters": [
+        9,
+        10
+      ],
+      "reference_image": "world/locations/west_house_bridal_chamber.png"
+    }
+  },
+  "important_objects": {
+    "black_phone": {
+      "id": "black_phone",
+      "name": "The Black Phone",
+      "visual_prompt": "sleek matte pitch-black smartphone glowing with cold eerie pale light in darkness, minimalist haunted house doorway app icon and crimson blood-like Chinese/English text across black screen",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reference_image": "world/important_objects/black_phone.png"
+    },
+    "patchwork_doll": {
+      "id": "patchwork_doll",
+      "name": "Button-Eyed Patchwork Doll",
+      "visual_prompt": "small worn handmade childhood patchwork cloth doll stuffed with cotton, uneven stitches, eerily gleaming round black button eyes catching candlelight",
+      "chapters": [
+        1,
+        4,
+        5
+      ],
+      "reference_image": "world/important_objects/patchwork_doll.png"
+    },
+    "paper_mannequins": {
+      "id": "paper_mannequins",
+      "name": "Mortician-Painted Paper Mannequins",
+      "visual_prompt": "traditional Chinese funerary paper effigy figures wearing ornate paper clothes and hauntingly lifelike pale painted faces with delicate dark eyes and subtle red-violet blush",
+      "chapters": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "reference_image": "world/important_objects/paper_mannequins.png"
+    },
+    "twin_bronze_mirrors": {
+      "id": "twin_bronze_mirrors",
+      "name": "Twin Antique Bronze Mirrors",
+      "visual_prompt": "tall tarnished antique Chinese bronze mirrors etched with aged patterns facing one another in dim white lantern glow, blurred ominous reflections",
+      "chapters": [
+        9,
+        10
+      ],
+      "reference_image": "world/important_objects/twin_bronze_mirrors.png"
+    }
+  }
+}

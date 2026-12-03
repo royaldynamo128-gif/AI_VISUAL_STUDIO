@@ -1,0 +1,420 @@
+{
+  "schema_version": "1.0.0",
+  "active_novel": "my_house_of_horrors",
+  "style_direction": "cinematic, detailed, dark-fantasy anime; razor-sharp ink linework, painterly chiaroscuro lighting, rich shadows, no childish or cartoonish features",
+  "characters": {
+    "main_character_001": {
+      "character_id": "main_character_001",
+      "slug": "chen_ge",
+      "canonical_name": "Chen Ge",
+      "aliases": [
+        "Boss",
+        "Xiao Chen"
+      ],
+      "novel": "my_house_of_horrors",
+      "role": "protagonist",
+      "gender": "male",
+      "age": {
+        "approximate_age": "22-24",
+        "apparent_age": "early 20s",
+        "evidence": "College Toy Design graduate; resigned day job 6 months ago to run parents' Haunted House; called 'young' by Uncle Xu and 'Xiao Chen' by carousel worker."
+      },
+      "height_and_build": {
+        "height_cm_inferred": 177,
+        "build": "lean, wiry athletic young man",
+        "evidence": "Ch 7: tall slender Gao Ru Xue in heels is practically the same height as Chen Ge; physically carries unconscious He San out of Haunted House in Ch 10."
+      },
+      "face_and_eyes": {
+        "face_shape": "sharp angular oval jawline, slightly hollow cheeks from late nights",
+        "eye_color": "deep dark obsidian-brown eyes, sharp observant gaze with faint dark under-eye shadows (inferred dark eye color consistent with East Asian protagonist)",
+        "distinctive_features": "composed poker-face expression; eerie calm slight smirk when planning haunted house scares; calm even under supernatural shock"
+      },
+      "hair": {
+        "style": "tousled medium-short layered dark hair with slight messy bangs falling near eyebrows (inferred)",
+        "color": "jet black"
+      },
+      "skin": {
+        "tone": "pale warm ivory skin, slightly pale from indoor night shifts (inferred)"
+      },
+      "clothing_and_armor": {
+        "default_outfit_id": "default_proprietor",
+        "outfits": {
+          "default_proprietor": {
+            "description": "worn dark charcoal utility zip-jacket with twin chest flap pockets and left-sleeve utility pocket over a muted dark grey Henley shirt, dark cargo work pants, scuffed dark sneakers",
+            "source_basis": "inferred practical Haunted House proprietor attire consistent with manual prop repair, climbing into dusty attic, and working day-to-night shifts"
+          },
+          "night_maintenance": {
+            "description": "dark charcoal utility jacket with rolled sleeves and faint smeared dark crimson theatrical fake-blood stains near cuffs, carrying heavy metal flashlight and maintenance toolbox",
+            "source_basis": "Ch 1-2: drags broken puppets, repairs mannequins in the dark with flashlight tucked under arm and bucket of fake blood"
+          }
+        }
+      },
+      "weapons_and_accessories": [
+        "Matte Black Cell Phone with glowing Haunted House doorway icon"
+      ],
+      "distinguishing_marks": [
+        "Faint dark under-eye shadows from sleepless nights at the Haunted House (inferred)"
+      ],
+      "personality_and_expressions": {
+        "traits": [
+          "calm under pressure",
+          "resourceful",
+          "pragmatic",
+          "morbidly clever",
+          "fiercely loyal to parents' memory"
+        ],
+        "typical_expressions": [
+          "neutral",
+          "serious",
+          "determined",
+          "eerie_smirk",
+          "shocked",
+          "happy",
+          "angry",
+          "sad",
+          "fearful"
+        ]
+      },
+      "special_abilities": [
+        "Toy Design & mechanical trap craftsmanship (college major, Ch 1)",
+        "Mortician's Make-up (Elementary Skill unlocked Ch 4, applied Ch 6 — uncanny knowledge of anatomy, bone structure, and dead-visage color blending)"
+      ],
+      "appearance_changes": [
+        {
+          "chapter_range": "1-10",
+          "version": "default_proprietor",
+          "notes": "Consistent core appearance; gains Black Phone activation (Ch 1), patchwork doll companion (Ch 4), and Mortician's Make-up skill aura (Ch 4/6)."
+        }
+      ],
+      "directory": "characters/main_character_001",
+      "master_origin": "characters/main_character_001/master_origin.png",
+      "master_sheet": "characters/main_character_001/master_sheet.png",
+      "status": "completed"
+    },
+    "supporting_character_001": {
+      "character_id": "supporting_character_001",
+      "slug": "xu_wan",
+      "canonical_name": "Xu Wan",
+      "aliases": [
+        "Xiao Wan"
+      ],
+      "novel": "my_house_of_horrors",
+      "role": "supporting_lead",
+      "gender": "female",
+      "age": {
+        "approximate_age": "19-21",
+        "apparent_age": "late teens to early 20s",
+        "evidence": "Ch 5: 'radiated an aura of youthfulness'; Ch 1: called 'cute little zombie' and hired temporary actor."
+      },
+      "height_and_build": {
+        "height_cm_inferred": 162,
+        "build": "slender, lithe, petite figure (Ch 1: 'slender', Ch 5: 'slender and lithe figure that was disproportionate to her chest size')"
+      },
+      "face_and_eyes": {
+        "face_shape": "delicate oval East Asian features, expressive eyes, tiny mouth (Ch 5-6)",
+        "eye_color": "dark brown-black eyes (inferred; cold piercing gaze when in Minghun make-up)",
+        "distinctive_features": "youthful radiant features normally; hauntingly ethereal 'living corpse' beauty under Mortician's Make-up"
+      },
+      "hair": {
+        "style": "long straight dark hair long enough to conceal a Bluetooth earpiece beneath it (Ch 10)",
+        "color": "deep black"
+      },
+      "skin": {
+        "tone": "taut, supple warm apricot skin normally (Ch 5); porcelain pale death-visage under Mortician's Make-up (Ch 6, 9, 10)"
+      },
+      "clothing_and_armor": {
+        "default_outfit_id": "zombie_nurse",
+        "outfits": {
+          "zombie_nurse": {
+            "description": "distressed white nurse uniform costume with dark crimson bloodstain along the hem (real blood from punching a ruffian), tattered edges, zombie theatrical grime",
+            "source_basis": "Ch 1: runs out of Haunted House as a slender 'zombie' in a nurse outfit pointing to real bloodstain at the edge of her outfit"
+          },
+          "casual_daily": {
+            "description": "youthful casual jacket/top with practical backpack, warm morning sunlight look",
+            "source_basis": "Ch 5: arrives at 8:45 AM carrying a backpack"
+          },
+          "minghun_ghost_bride": {
+            "description": "traditional Chinese Minghun ghost-marriage bridal robes in haunting crimson silk and pale funereal white trim with intricate embroidery, ghostly pale Mortician's Make-up with frost-dark eyeshadow and layered cherry-purple cheek tint, hidden Bluetooth earpiece under dark hair",
+            "source_basis": "Ch 6-10: transformed by Chen Ge's Mortician's Make-up into a breathtakingly eerie 'dead beauty' in traditional wedding dress"
+          }
+        }
+      },
+      "weapons_and_accessories": [
+        "Hidden Bluetooth earpiece under hair (Ch 6, 10)",
+        "Backpack (Ch 5)"
+      ],
+      "distinguishing_marks": [
+        "Real bloodstain at edge of zombie nurse outfit (Ch 1)",
+        "Layered cherry-red and purple mortician blush + frosty eye shadow in Minghun mode (Ch 6)"
+      ],
+      "personality_and_expressions": {
+        "traits": [
+          "feisty",
+          "brave",
+          "loyal",
+          "expressive",
+          "playfully teasing toward Chen Ge",
+          "chillingly composed in ghost-bride persona"
+        ],
+        "typical_expressions": [
+          "neutral",
+          "happy",
+          "angry",
+          "shocked",
+          "serious",
+          "eerie_ghost_smile"
+        ]
+      },
+      "special_abilities": [
+        "Fearless self-defense (punches harassing visitors, Ch 1)",
+        "Convincing horror acting"
+      ],
+      "appearance_changes": [
+        {
+          "chapter_range": "1",
+          "version": "zombie_nurse",
+          "notes": "Nurse zombie outfit with real bloodstain."
+        },
+        {
+          "chapter_range": "5",
+          "version": "casual_daily",
+          "notes": "Arrives in morning casual attire with backpack."
+        },
+        {
+          "chapter_range": "6-10",
+          "version": "minghun_ghost_bride",
+          "notes": "Transformed via Mortician's Make-up + Chinese Ghost Marriage bridal dress."
+        }
+      ],
+      "directory": "characters/supporting_character_001",
+      "master_origin": "characters/supporting_character_001/master_origin.png",
+      "master_sheet": "characters/supporting_character_001/master_sheet.png",
+      "status": "completed"
+    },
+    "supporting_character_002": {
+      "character_id": "supporting_character_002",
+      "slug": "gao_ru_xue",
+      "canonical_name": "Gao Ru Xue",
+      "aliases": [
+        "Senior"
+      ],
+      "novel": "my_house_of_horrors",
+      "role": "supporting_recurring",
+      "gender": "female",
+      "age": {
+        "approximate_age": "22-24",
+        "apparent_age": "early 20s",
+        "evidence": "Ch 7: Senior Forensic Science university student at Jiujiang Medical University."
+      },
+      "height_and_build": {
+        "height_cm_inferred": 170,
+        "build": "tall, slender, poised (Ch 7: 'tall, slender woman... in her heels, she was practically on the same level as Chen Ge')"
+      },
+      "face_and_eyes": {
+        "face_shape": "refined sculpted oval face, cold composed expression",
+        "eye_color": "sharp cold dark eyes (wintry glare, Ch 7)",
+        "distinctive_features": "ice-cold unapproachable aura until shattered by terror in Ch 10"
+      },
+      "hair": {
+        "style": "neat dark hair tucked beneath sun hat (Ch 7); disheveled messy hair in Ch 10 breakdown",
+        "color": "dark brown-black (inferred)"
+      },
+      "skin": {
+        "tone": "fair smooth skin (Ch 9: 'fair leg'), pale blanched in terror (Ch 10)"
+      },
+      "clothing_and_armor": {
+        "default_outfit_id": "composed_entrance",
+        "outfits": {
+          "composed_entrance": {
+            "description": "wide-brimmed elegant sun hat, crisp tailored white dress, modest high heels, structured handbag",
+            "source_basis": "Ch 7 explicit: 'tall, slender woman in a sun hat and a white dress... in her heels... bag'"
+          },
+          "traumatized_breakdown": {
+            "description": "same white dress now wrinkled and dusted, sun hat lost/askew, disheveled messy hair, pale tear-streaked face, clutching plastic water bottle with trembling hands",
+            "source_basis": "Ch 10 explicit: hair a mess, blanched face, drying tears, entangled in mosquito netting earlier, shaking hands holding water bottle"
+          }
+        }
+      },
+      "weapons_and_accessories": [
+        "Sun hat",
+        "Handbag (Ch 7)",
+        "Water bottle (Ch 10)"
+      ],
+      "distinguishing_marks": [],
+      "personality_and_expressions": {
+        "traits": [
+          "analytical",
+          "clinical",
+          "fearless forensic doctor",
+          "composed until psychological overload"
+        ],
+        "typical_expressions": [
+          "serious",
+          "neutral",
+          "cold_glare",
+          "determined",
+          "fearful",
+          "shocked",
+          "sad"
+        ]
+      },
+      "special_abilities": [
+        "Forensic observation & autopsy composure"
+      ],
+      "appearance_changes": [
+        {
+          "chapter_range": "7-9",
+          "version": "composed_entrance",
+          "notes": "Cool forensic student in sun hat and white dress."
+        },
+        {
+          "chapter_range": "10",
+          "version": "traumatized_breakdown",
+          "notes": "Hair disheveled, tear-streaked, pale after Minghun bridal chamber scare."
+        }
+      ],
+      "directory": "characters/supporting_character_002",
+      "master_origin": "characters/supporting_character_002/master_origin.png",
+      "master_sheet": "characters/supporting_character_002/master_sheet.png",
+      "status": "completed"
+    },
+    "supporting_character_003": {
+      "character_id": "supporting_character_003",
+      "slug": "he_san",
+      "canonical_name": "He San",
+      "aliases": [
+        "Xiao San"
+      ],
+      "novel": "my_house_of_horrors",
+      "role": "supporting_recurring",
+      "gender": "male",
+      "age": {
+        "approximate_age": "19-21",
+        "apparent_age": "late teens to early 20s",
+        "evidence": "Ch 7: Junior Forensic Science university student."
+      },
+      "height_and_build": {
+        "height_cm_inferred": 173,
+        "build": "average slightly gangly student build (inferred)"
+      },
+      "face_and_eyes": {
+        "face_shape": "unassuming rounded-oval everyday face",
+        "eye_color": "clear dark brown eyes",
+        "distinctive_features": "thick bushy eyebrows (Ch 7 explicit)"
+      },
+      "hair": {
+        "style": "short clean crew cut (Ch 7 explicit)",
+        "color": "black"
+      },
+      "skin": {
+        "tone": "medium warm tone; drains pale white when terrified (Ch 8-9)"
+      },
+      "clothing_and_armor": {
+        "default_outfit_id": "college_casual",
+        "outfits": {
+          "college_casual": {
+            "description": "casual dark blue utility overshirt or windbreaker over plain tee, dark jeans, casual sneakers (inferred college student attire)",
+            "source_basis": "inferred student attire consistent with Jiujiang Medical University visit"
+          }
+        }
+      },
+      "weapons_and_accessories": [],
+      "distinguishing_marks": [
+        "Thick bushy eyebrows",
+        "Short crew cut"
+      ],
+      "personality_and_expressions": {
+        "traits": [
+          "boastful at first",
+          "jumpy",
+          "secretly cowardly",
+          "devoted junior to Gao Ru Xue"
+        ],
+        "typical_expressions": [
+          "happy",
+          "fearful",
+          "shocked",
+          "neutral",
+          "nervous_sweat"
+        ]
+      },
+      "special_abilities": [],
+      "appearance_changes": [
+        {
+          "chapter_range": "7-10",
+          "version": "college_casual",
+          "notes": "Goes from cocky smile to pale terror, fainting, and bloodshot shell-shock."
+        }
+      ],
+      "directory": "characters/supporting_character_003",
+      "master_origin": "characters/supporting_character_003/master_origin.png",
+      "master_sheet": "characters/supporting_character_003/master_sheet.png",
+      "status": "completed"
+    },
+    "supporting_character_004": {
+      "character_id": "supporting_character_004",
+      "slug": "uncle_xu",
+      "canonical_name": "Uncle Xu",
+      "aliases": [
+        "Amusement Park Manager"
+      ],
+      "novel": "my_house_of_horrors",
+      "role": "supporting_recurring",
+      "gender": "male",
+      "age": {
+        "approximate_age": "45-55",
+        "apparent_age": "middle-aged",
+        "evidence": "Ch 1 & Ch 10: explicitly described as a middle-aged man wearing the New Century Park manager uniform."
+      },
+      "height_and_build": {
+        "height_cm_inferred": 174,
+        "build": "stocky sturdy middle-aged build (inferred)"
+      },
+      "face_and_eyes": {
+        "face_shape": "weathered square middle-aged face with furrowed brow lines",
+        "eye_color": "clear dark brown-black irises under tired creased eyelids",
+        "distinctive_features": "stern managerial frown mixed with reluctant empathy"
+      },
+      "hair": {
+        "style": "short neat middle-aged black hair with subtle grey at temples (inferred)",
+        "color": "dark salt-and-pepper"
+      },
+      "skin": {
+        "tone": "weathered warm tan"
+      },
+      "clothing_and_armor": {
+        "default_outfit_id": "park_manager_uniform",
+        "outfits": {
+          "park_manager_uniform": {
+            "description": "New Century Park management uniform — dark navy collared work jacket with park emblem patch, matching trousers, practical leather shoes",
+            "source_basis": "Ch 1 & Ch 10 explicit: wearing the uniform for New Century Park; rides electronic bike in Ch 10"
+          }
+        }
+      },
+      "weapons_and_accessories": [
+        "Electronic park scooter/bike (Ch 10)",
+        "Bottle of water (Ch 10)"
+      ],
+      "distinguishing_marks": [],
+      "personality_and_expressions": {
+        "traits": [
+          "stern about unpaid rent",
+          "kind-hearted beneath rough exterior",
+          "protective of Chen Ge"
+        ],
+        "typical_expressions": [
+          "serious",
+          "angry",
+          "sad",
+          "neutral"
+        ]
+      },
+      "special_abilities": [],
+      "appearance_changes": [],
+      "directory": "characters/supporting_character_004",
+      "master_origin": "characters/supporting_character_004/master_origin.png",
+      "master_sheet": "characters/supporting_character_004/master_sheet.png",
+      "status": "completed"
+    }
+  }
+}
