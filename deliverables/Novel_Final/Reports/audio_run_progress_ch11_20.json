@@ -1,0 +1,16 @@
+{
+  "updated_at": "2026-12-05T09:29:22.095332+00:00",
+  "completed": [
+    {
+      "chapter": 18,
+      "duration_sec": 431.05,
+      "chunks": 51,
+      "cache_hits": 51,
+      "qa_passed": true,
+      "mp3": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Audio/Chapter_18_Final.mp3"
+    }
+  ],
+  "skipped": [],
+  "failures": [],
+  "chunk_failures": []
+}

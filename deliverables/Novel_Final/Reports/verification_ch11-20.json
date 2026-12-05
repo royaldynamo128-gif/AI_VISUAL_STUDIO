@@ -1,0 +1,412 @@
+[
+  {
+    "chapter": 11,
+    "file": "Chapter_11_Final.mp3",
+    "duration_sec": 469.74,
+    "tts_chars": 7733,
+    "chunks": 58,
+    "chunk_parity_ok": true,
+    "cps": 16.46,
+    "cps_dev_pct": 0.0,
+    "probe": {
+      "codec_name": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bit_rate": 256000,
+      "duration_sec": 469.74068
+    },
+    "format_match": true,
+    "loudnorm": {
+      "input_i_lufs": -16.2,
+      "input_tp_db": -4.5,
+      "input_lra_lu": 3.3,
+      "input_thresh": -26.5
+    },
+    "loudness_match": true,
+    "vol_silence": {
+      "mean_volume_db": -18.9,
+      "max_volume_db": -4.5,
+      "long_silences_gt_1_2s": [],
+      "max_silence_sec": 0.0
+    },
+    "qa_passed": true,
+    "asr_summary": {
+      "checked_chunks": 6,
+      "avg_hi_similarity": 0.941,
+      "error_count": 0,
+      "review_count": 0
+    },
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "chapter": 12,
+    "file": "Chapter_12_Final.mp3",
+    "duration_sec": 423.66,
+    "tts_chars": 6941,
+    "chunks": 46,
+    "chunk_parity_ok": true,
+    "cps": 16.38,
+    "cps_dev_pct": -0.5,
+    "probe": {
+      "codec_name": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bit_rate": 256000,
+      "duration_sec": 423.661723
+    },
+    "format_match": true,
+    "loudnorm": {
+      "input_i_lufs": -16.2,
+      "input_tp_db": -4.5,
+      "input_lra_lu": 3.1,
+      "input_thresh": -26.5
+    },
+    "loudness_match": true,
+    "vol_silence": {
+      "mean_volume_db": -18.9,
+      "max_volume_db": -4.5,
+      "long_silences_gt_1_2s": [],
+      "max_silence_sec": 0.0
+    },
+    "qa_passed": true,
+    "asr_summary": {
+      "checked_chunks": 6,
+      "avg_hi_similarity": 0.914,
+      "error_count": 0,
+      "review_count": 1
+    },
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "chapter": 13,
+    "file": "Chapter_13_Final.mp3",
+    "duration_sec": 435.1,
+    "tts_chars": 7145,
+    "chunks": 49,
+    "chunk_parity_ok": true,
+    "cps": 16.42,
+    "cps_dev_pct": -0.2,
+    "probe": {
+      "codec_name": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bit_rate": 256000,
+      "duration_sec": 435.096576
+    },
+    "format_match": true,
+    "loudnorm": {
+      "input_i_lufs": -16.2,
+      "input_tp_db": -4.5,
+      "input_lra_lu": 3.0,
+      "input_thresh": -26.5
+    },
+    "loudness_match": true,
+    "vol_silence": {
+      "mean_volume_db": -18.9,
+      "max_volume_db": -4.5,
+      "long_silences_gt_1_2s": [],
+      "max_silence_sec": 0.0
+    },
+    "qa_passed": true,
+    "asr_summary": {
+      "checked_chunks": 6,
+      "avg_hi_similarity": 0.918,
+      "error_count": 0,
+      "review_count": 1
+    },
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "chapter": 14,
+    "file": "Chapter_14_Final.mp3",
+    "duration_sec": 448.45,
+    "tts_chars": 7316,
+    "chunks": 52,
+    "chunk_parity_ok": true,
+    "cps": 16.31,
+    "cps_dev_pct": -0.9,
+    "probe": {
+      "codec_name": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bit_rate": 256000,
+      "duration_sec": 448.448005
+    },
+    "format_match": true,
+    "loudnorm": {
+      "input_i_lufs": -16.2,
+      "input_tp_db": -4.5,
+      "input_lra_lu": 3.4,
+      "input_thresh": -26.5
+    },
+    "loudness_match": true,
+    "vol_silence": {
+      "mean_volume_db": -18.9,
+      "max_volume_db": -4.5,
+      "long_silences_gt_1_2s": [],
+      "max_silence_sec": 0.0
+    },
+    "qa_passed": true,
+    "asr_summary": {
+      "checked_chunks": 6,
+      "avg_hi_similarity": 0.96,
+      "error_count": 0,
+      "review_count": 0
+    },
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "chapter": 15,
+    "file": "Chapter_15_Final.mp3",
+    "duration_sec": 433.39,
+    "tts_chars": 7266,
+    "chunks": 50,
+    "chunk_parity_ok": true,
+    "cps": 16.77,
+    "cps_dev_pct": 1.9,
+    "probe": {
+      "codec_name": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bit_rate": 256000,
+      "duration_sec": 433.393039
+    },
+    "format_match": true,
+    "loudnorm": {
+      "input_i_lufs": -16.2,
+      "input_tp_db": -4.5,
+      "input_lra_lu": 2.9,
+      "input_thresh": -26.5
+    },
+    "loudness_match": true,
+    "vol_silence": {
+      "mean_volume_db": -18.8,
+      "max_volume_db": -4.5,
+      "long_silences_gt_1_2s": [],
+      "max_silence_sec": 0.0
+    },
+    "qa_passed": true,
+    "asr_summary": {
+      "checked_chunks": 6,
+      "avg_hi_similarity": 0.919,
+      "error_count": 0,
+      "review_count": 0
+    },
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "chapter": 16,
+    "file": "Chapter_16_Final.mp3",
+    "duration_sec": 438.25,
+    "tts_chars": 7350,
+    "chunks": 48,
+    "chunk_parity_ok": true,
+    "cps": 16.77,
+    "cps_dev_pct": 1.9,
+    "probe": {
+      "codec_name": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bit_rate": 256000,
+      "duration_sec": 438.246417
+    },
+    "format_match": true,
+    "loudnorm": {
+      "input_i_lufs": -16.2,
+      "input_tp_db": -4.4,
+      "input_lra_lu": 3.1,
+      "input_thresh": -26.5
+    },
+    "loudness_match": true,
+    "vol_silence": {
+      "mean_volume_db": -18.9,
+      "max_volume_db": -4.5,
+      "long_silences_gt_1_2s": [],
+      "max_silence_sec": 0.0
+    },
+    "qa_passed": true,
+    "asr_summary": {
+      "checked_chunks": 6,
+      "avg_hi_similarity": 0.87,
+      "error_count": 0,
+      "review_count": 1
+    },
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "chapter": 17,
+    "file": "Chapter_17_Final.mp3",
+    "duration_sec": 466.46,
+    "tts_chars": 7733,
+    "chunks": 53,
+    "chunk_parity_ok": true,
+    "cps": 16.58,
+    "cps_dev_pct": 0.7,
+    "probe": {
+      "codec_name": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bit_rate": 256000,
+      "duration_sec": 466.457551
+    },
+    "format_match": true,
+    "loudnorm": {
+      "input_i_lufs": -16.2,
+      "input_tp_db": -4.5,
+      "input_lra_lu": 3.0,
+      "input_thresh": -26.5
+    },
+    "loudness_match": true,
+    "vol_silence": {
+      "mean_volume_db": -18.9,
+      "max_volume_db": -4.5,
+      "long_silences_gt_1_2s": [],
+      "max_silence_sec": 0.0
+    },
+    "qa_passed": true,
+    "asr_summary": {
+      "checked_chunks": 6,
+      "avg_hi_similarity": 0.947,
+      "error_count": 0,
+      "review_count": 0
+    },
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "chapter": 18,
+    "file": "Chapter_18_Final.mp3",
+    "duration_sec": 431.05,
+    "tts_chars": 7103,
+    "chunks": 51,
+    "chunk_parity_ok": true,
+    "cps": 16.48,
+    "cps_dev_pct": 0.1,
+    "probe": {
+      "codec_name": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bit_rate": 256000,
+      "duration_sec": 431.052766
+    },
+    "format_match": true,
+    "loudnorm": {
+      "input_i_lufs": -16.3,
+      "input_tp_db": -4.5,
+      "input_lra_lu": 3.2,
+      "input_thresh": -26.6
+    },
+    "loudness_match": true,
+    "vol_silence": {
+      "mean_volume_db": -19.0,
+      "max_volume_db": -4.5,
+      "long_silences_gt_1_2s": [],
+      "max_silence_sec": 0.0
+    },
+    "qa_passed": true,
+    "asr_summary": {
+      "checked_chunks": 6,
+      "avg_hi_similarity": 0.958,
+      "error_count": 0,
+      "review_count": 0
+    },
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "chapter": 19,
+    "file": "Chapter_19_Final.mp3",
+    "duration_sec": 437.22,
+    "tts_chars": 7137,
+    "chunks": 53,
+    "chunk_parity_ok": true,
+    "cps": 16.32,
+    "cps_dev_pct": -0.8,
+    "probe": {
+      "codec_name": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bit_rate": 256000,
+      "duration_sec": 437.21585
+    },
+    "format_match": true,
+    "loudnorm": {
+      "input_i_lufs": -16.2,
+      "input_tp_db": -4.5,
+      "input_lra_lu": 3.1,
+      "input_thresh": -26.5
+    },
+    "loudness_match": true,
+    "vol_silence": {
+      "mean_volume_db": -18.9,
+      "max_volume_db": -4.5,
+      "long_silences_gt_1_2s": [],
+      "max_silence_sec": 0.0
+    },
+    "qa_passed": true,
+    "asr_summary": {
+      "checked_chunks": 6,
+      "avg_hi_similarity": 0.885,
+      "error_count": 0,
+      "review_count": 1
+    },
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "chapter": 20,
+    "file": "Chapter_20_Final.mp3",
+    "duration_sec": 496.2,
+    "tts_chars": 8158,
+    "chunks": 60,
+    "chunk_parity_ok": true,
+    "cps": 16.44,
+    "cps_dev_pct": -0.1,
+    "probe": {
+      "codec_name": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bit_rate": 256000,
+      "duration_sec": 496.202766
+    },
+    "format_match": true,
+    "loudnorm": {
+      "input_i_lufs": -16.2,
+      "input_tp_db": -4.5,
+      "input_lra_lu": 2.8,
+      "input_thresh": -26.5
+    },
+    "loudness_match": true,
+    "vol_silence": {
+      "mean_volume_db": -18.9,
+      "max_volume_db": -4.5,
+      "long_silences_gt_1_2s": [],
+      "max_silence_sec": 0.0
+    },
+    "qa_passed": true,
+    "asr_summary": {
+      "checked_chunks": 6,
+      "avg_hi_similarity": 0.824,
+      "error_count": 0,
+      "review_count": 0
+    },
+    "status": "PASS",
+    "issues": []
+  }
+]

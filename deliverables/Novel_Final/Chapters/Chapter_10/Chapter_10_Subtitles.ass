@@ -1,0 +1,51 @@
+[Script Info]
+Title: My House of Horrors - Chapter 10
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,34,&H00FFFFFF,&H000000FF,&H00141414,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1.2,2,120,120,52,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:14.53,Default,,0,0,0,,Chapter 10: Mirror Mirror. Breathing unevenly,\NGao Ru Xue tried to calm her racing heart.
+Dialogue: 0,0:00:14.91,0:00:24.63,Default,,0,0,0,,Then her pupils shrank—in the mirror, the mosquito
+Dialogue: 0,0:00:24.63,0:00:35.56,Default,,0,0,0,,net behind her parted, revealing\Na smiling paper mannequin!
+Dialogue: 0,0:00:35.94,0:00:49.42,Default,,0,0,0,,"Who's there?!" Lunging at the empty bed, she got
+Dialogue: 0,0:00:49.42,0:01:02.91,Default,,0,0,0,,both arms hopelessly entangled\Nin the layered mosquito netting.
+Dialogue: 0,0:01:03.29,0:01:29.90,Default,,0,0,0,,Footsteps closed in inside the tiny room—her legs turned
+Dialogue: 0,0:01:29.90,0:01:56.52,Default,,0,0,0,,to jelly as panic finally broke her iron composure.
+Dialogue: 0,0:01:56.90,0:02:17.23,Default,,0,0,0,,As the lantern swayed dim, her\Nreflection vanished—replaced by
+Dialogue: 0,0:02:17.23,0:02:37.56,Default,,0,0,0,,an eerie, breathtaking woman in a crimson wedding dress!
+Dialogue: 0,0:02:37.94,0:02:51.12,Default,,0,0,0,,From dozens of autopsies, Gao Ru Xue knew that
+Dialogue: 0,0:02:51.12,0:03:04.30,Default,,0,0,0,,lifeless visage—the Haunted\NHouse was hiding a real corpse!
+Dialogue: 0,0:03:04.68,0:03:21.57,Default,,0,0,0,,The footsteps stopped. Turning blindly, Gao Ru Xue met\Nthe smiling bride in dead-man's makeup inches away!
+Dialogue: 0,0:03:21.95,0:03:33.23,Default,,0,0,0,,"Aaaah!" Her piercing scream shattered the silence as
+Dialogue: 0,0:03:33.23,0:03:45.92,Default,,0,0,0,,Gao Ru Xue collapsed weeping and dry-heaving in terror.
+Dialogue: 0,0:03:46.30,0:03:54.20,Default,,0,0,0,,"Xiao Wan, bring her out!" Removing her hidden Bluetooth
+Dialogue: 0,0:03:54.20,0:04:02.10,Default,,0,0,0,,earpiece, Xu Wan squatted gently:\N"The experience ends here."
+Dialogue: 0,0:04:02.48,0:04:19.49,Default,,0,0,0,,"Where's the other one?" "He\Nfainted at the two mirrors—I hid
+Dialogue: 0,0:04:19.49,0:04:36.50,Default,,0,0,0,,him under the bed so he wouldn't spoil the next group."
+Dialogue: 0,0:04:37.06,0:04:48.66,Default,,0,0,0,,Chen Ge hauled unconscious He San into the fresh
+Dialogue: 0,0:04:48.66,0:05:00.27,Default,,0,0,0,,air, kicking the gate open: "Clear some space, please!"
+Dialogue: 0,0:05:00.83,0:05:22.16,Default,,0,0,0,,Onlookers gasped as Chen Ge tended\Nunconscious He San: "Scared until he fainted?!
+Dialogue: 0,0:05:22.16,0:05:30.37,Default,,0,0,0,,And reviews called it tame!"
+Dialogue: 0,0:05:30.93,0:05:43.06,Default,,0,0,0,,Soon Xu Wan helped out a shattered Gao
+Dialogue: 0,0:05:43.06,0:05:56.72,Default,,0,0,0,,Ru Xue—hair messy, face blanched with\Ntears, completely unrecognizable.
+Dialogue: 0,0:05:57.10,0:06:02.86,Default,,0,0,0,,Seated weakly on the steps, Gao Ru Xue clutched
+Dialogue: 0,0:06:02.86,0:06:08.62,Default,,0,0,0,,a bottle of water with hands still visibly trembling.
+Dialogue: 0,0:06:09.00,0:06:16.71,Default,,0,0,0,,"Give them air!" Chen Ge sighed—understanding Gao Ru
+Dialogue: 0,0:06:16.71,0:06:25.39,Default,,0,0,0,,Xue's tears, yet baffled by the guy who fainted.
+Dialogue: 0,0:06:25.77,0:06:42.38,Default,,0,0,0,,"Xiao Chen, why is a visitor\Nfainted on the ground?!" Uncle
+Dialogue: 0,0:06:42.38,0:07:00.50,Default,,0,0,0,,Xu dismissed his heatstroke excuse\Nand loaded He San onto his bike.
+Dialogue: 0,0:07:01.06,0:07:16.53,Default,,0,0,0,,Waking up muttering "Mirror, Mirror...", He San turned
+Dialogue: 0,0:07:16.53,0:07:32.00,Default,,0,0,0,,beet-red scratching his head under the staring crowd.
+Dialogue: 0,0:07:32.38,0:07:46.48,Default,,0,0,0,,Accepting water from Uncle Xu,\Nconfused He San recalled: "A
+Dialogue: 0,0:07:46.48,0:08:00.60,Default,,0,0,0,,bronze mirror on the wall, and\Nsomeone calling my name..."
+Dialogue: 0,0:08:00.98,0:08:05.04,Default,,0,0,0,,Uncle Xu turned sharply toward pale-looking Chen Ge:
+Dialogue: 0,0:08:05.04,0:08:09.61,Default,,0,0,0,,"Wait—is there some mirror scenario\Ninside your Haunted House?!"

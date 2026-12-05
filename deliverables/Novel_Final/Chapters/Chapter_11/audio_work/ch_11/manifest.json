@@ -1,0 +1,466 @@
+[
+  {
+    "idx": 1,
+    "block_idx": 0,
+    "cache_key": "1aca2e2b35118343e86d91e7",
+    "duration_sec": 2.16,
+    "text": "चैप्टर ग्यारह: रात को नींद कैसे आती है?",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0001.wav"
+  },
+  {
+    "idx": 2,
+    "block_idx": 1,
+    "cache_key": "864a2369ca4f70bd370bddd1",
+    "duration_sec": 13.291,
+    "text": "जब हे सान ने बताया कि उसके बेहोश होने का ताल्लुक़ मिरर से था, तो चेन गे का दिल एक पल के लिए रुक सा गया। उसे तुरंत पिछली रात का वो गेम याद आ गया और याद आया कि कैसे उस डॉल ने मिरर के अंदर की चीज़ को बाहर निकलने से रोका था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0002.wav"
+  },
+  {
+    "idx": 3,
+    "block_idx": 2,
+    "cache_key": "e533acdfb1bc8edf7dc3a46f",
+    "duration_sec": 5.108,
+    "text": "देखने से लग रहा था कि वो चीज़ अभी तक गई नहीं थी, और हॉन्टेड हाउस के मिरर्स में ही छुपी हुई थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0003.wav"
+  },
+  {
+    "idx": 4,
+    "block_idx": 3,
+    "cache_key": "0ca94c1f4137424b9c22d6df",
+    "duration_sec": 9.035,
+    "text": "\"बॉस, क्या ये कोई नई चीज़ हॉन्टेड हाउस में जोड़ी गई है? मुझे इसके बारे में पहले क्यूँ नहीं बताया?\" शू वान भी वहाँ चली आई, और उसके साथ भीड़ की नज़र भी उस पर जा टिकी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0004.wav"
+  },
+  {
+    "idx": 5,
+    "block_idx": 3,
+    "cache_key": "028f443ffabe81ec48009608",
+    "duration_sec": 13.556,
+    "text": "चेन गे एक अजीब सी उलझन में फँस गया; वो खुलेआम ये तो नहीं कह सकता था कि उसके हॉन्टेड हाउस में एक असली भूत रहता है, है न? अगर उसने ऐसा किया, तो हॉन्टेड हाउस पर ताला लग जाएगा, और उससे भी बुरा, उसे मेंटल हॉस्पिटल में डाल दिया जाएगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0005.wav"
+  },
+  {
+    "idx": 6,
+    "block_idx": 4,
+    "cache_key": "a12f122cb53d94830f56e0d6",
+    "duration_sec": 11.357,
+    "text": "\"हाँ, आप ऐसा कह सकते हैं। ये उस शॉर्ट वीडियो से जुड़ा है जो मैंने कल रात अपलोड किया था, लेकिन बिना प्रोफ़ेशनल गाइडेंस के मैं ये गेम खेलने की सलाह नहीं दूँगा।\" चेन गे ने हे सान के कंधे को हल्के से थपथपाया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0006.wav"
+  },
+  {
+    "idx": 7,
+    "block_idx": 4,
+    "cache_key": "21b277fc87c9eddabed1d03b",
+    "duration_sec": 11.866,
+    "text": "\"अगर मेरी बात नहीं मानोगे, तो तुम्हारा हाल भी इस नौजवान जैसा हो सकता है। ख़ैर, अब कौन कौन हॉन्टेड हाउस देखना चाहता है? चिंता मत करो, हॉन्टेड हाउस में ऐसे हादसे होते रहते हैं; इसी से तो मज़ा आता है, सही कहा न?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0007.wav"
+  },
+  {
+    "idx": 8,
+    "block_idx": 5,
+    "cache_key": "35de8c4641ef27627b7a960a",
+    "duration_sec": 6.352,
+    "text": "\"ख़ाक मज़ा आता है! एक आदमी बेहोश हो गया! ये हॉन्टेड हाउस घूमने की जगह है, हम अपनी जान ख़तरे में क्यूँ डालें?!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0008.wav"
+  },
+  {
+    "idx": 9,
+    "block_idx": 6,
+    "cache_key": "9625f5e760e26ef7e960a14e",
+    "duration_sec": 6.61,
+    "text": "\"बिल्कुल सही कहा! मैं अपने टूटे हुए फ़ोन को भी भूल जाऊँगा, बस आप आगे से आधी रात को ऐसे अजीब वीडियोज़ मत डालना।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0009.wav"
+  },
+  {
+    "idx": 10,
+    "block_idx": 7,
+    "cache_key": "ad23fad399a17567a1a225a6",
+    "duration_sec": 1.532,
+    "text": "\"शुक्रिया, पर हमें नहीं जाना!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0010.wav"
+  },
+  {
+    "idx": 11,
+    "block_idx": 8,
+    "cache_key": "98b2e10c5fb6db9c4659c0e3",
+    "duration_sec": 9.264,
+    "text": "जैसे ही चेन गे ने इनवाइट किया, पूरी भीड़ एक साथ पीछे हट गई। वो थोड़ा झेंप कर हँसा। \"आप सब ऐसा क्यूँ कर रहे हैं? मेरा हॉन्टेड हाउस सच में इतना डरावना नहीं है।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0011.wav"
+  },
+  {
+    "idx": 12,
+    "block_idx": 9,
+    "cache_key": "f50b30737e4348179e5683f5",
+    "duration_sec": 11.582,
+    "text": "\"भाई, यहाँ दो फ़ॉरेंसिक साइंस के स्टूडेंट्स हैं जो रोज़ लाशों के साथ काम करते हैं; एक रो रही है, और दूसरा बेहोश हो गया। और अब तुम हमें कह रहे हो कि तुम्हारा हॉन्टेड हाउस डरावना नहीं है? किसे उल्लू बना रहे हो?",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0012.wav"
+  },
+  {
+    "idx": 13,
+    "block_idx": 9,
+    "cache_key": "0bd8b35fe518239bb598bb54",
+    "duration_sec": 2.661,
+    "text": "बिना पलक झपकाये इतना झूठ कैसे बोल लेते हो?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0013.wav"
+  },
+  {
+    "idx": 14,
+    "block_idx": 10,
+    "cache_key": "6ebbe81434b4efa0f1d3f6ee",
+    "duration_sec": 1.349,
+    "text": "\"हाँ, थोड़ी तो शर्म करो!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0014.wav"
+  },
+  {
+    "idx": 15,
+    "block_idx": 11,
+    "cache_key": "e0dc234526573d73a836ab32",
+    "duration_sec": 13.273,
+    "text": "भीड़ की बातें सुनकर चेन गे की बोलती बंद हो गई। शुरुआत में जब हॉन्टेड हाउस डरावना नहीं था, तो कोई अंदर नहीं आना चाहता था क्योंकि वो बोरिंग लगता था। अब जब वो आख़िरकार डरावना बन गया, तो असर ज़रूरत से कुछ ज़्यादा ही हो गया लगता था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0015.wav"
+  },
+  {
+    "idx": 16,
+    "block_idx": 11,
+    "cache_key": "bd65f4088fc891a17a447d99",
+    "duration_sec": 11.992,
+    "text": "\"लेकिन आप सब इतनी दूर दूर से सिर्फ़ गेट पर खड़े हो कर तमाशा देखने थोड़ी आए हैं? हिम्मत तो कोशिश करने से ही बढ़ती है; कभी कभी थोड़ा डर लगने से हार्ट रेट बढ़ता है और ब्लड सर्कुलेशन बेहतर होता है।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0016.wav"
+  },
+  {
+    "idx": 17,
+    "block_idx": 12,
+    "cache_key": "37d9e6cb36da42b68890f5c2",
+    "duration_sec": 14.011,
+    "text": "\"चाहे तुम हमें पैसे दे दो, तब भी हम अंदर नहीं जाएँगे। और ब्लड सर्कुलेशन बेहतर होता है? अब तो ये भी कह दो कि तुम्हारा हॉन्टेड हाउस कैंसर भी ठीक कर सकता है।\" जिस आदमी का फ़ोन टूटा था उसने पलट कर जवाब दिया और जाने के लिए मुड़ गया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0017.wav"
+  },
+  {
+    "idx": 18,
+    "block_idx": 13,
+    "cache_key": "905b9cde14190c519b41881b",
+    "duration_sec": 5.645,
+    "text": "लेकिन तभी, उसके बग़ल में खड़े एक अधेड़ उम्र के अंकल ने अचानक आवाज़ लगाई, \"बॉस, मुझे एक टिकट दो!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0018.wav"
+  },
+  {
+    "idx": 19,
+    "block_idx": 14,
+    "cache_key": "665eb95d55f223919a459f99",
+    "duration_sec": 4.562,
+    "text": "उनकी आवाज़ में ऐसा भरोसा था जैसे उन्होंने बहुत सोच समझकर ये फ़ैसला लिया हो।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0019.wav"
+  },
+  {
+    "idx": 20,
+    "block_idx": 15,
+    "cache_key": "7d17a5f4f167cf64004da73a",
+    "duration_sec": 2.45,
+    "text": "\"साला, यहाँ हर जगह ख़तरों के खिलाड़ी मिल जाते हैं।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0020.wav"
+  },
+  {
+    "idx": 21,
+    "block_idx": 16,
+    "cache_key": "8944872527d855668df30d75",
+    "duration_sec": 6.833,
+    "text": "\"अंकल, जोश में होश मत खोइये। दूसरे हॉन्टेड हाउस आपके पैसे लेते हैं, लेकिन इसका हॉन्टेड हाउस तो आपकी जान ही ले लेता है!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0021.wav"
+  },
+  {
+    "idx": 22,
+    "block_idx": 17,
+    "cache_key": "ad23aae9c97a814b66e4f101",
+    "duration_sec": 7.185,
+    "text": "\"अंकल, आपकी हिम्मत देख कर तो दिल ख़ुश हो गया! जाइये, चिंता मत कीजिए, अपनी बीवी और बेटी की ज़िम्मेदारी मुझ पर छोड़ जाइये!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0022.wav"
+  },
+  {
+    "idx": 23,
+    "block_idx": 18,
+    "cache_key": "27a0d4cacc81831d0688bf19",
+    "duration_sec": 8.093,
+    "text": "वो अंकल चालीस साल से ज़्यादा के लग रहे थे, और उनके सर के बाल झड़ रहे थे। वो भीड़ से आगे आए और चेन गे को दस डॉलर दिए। \"एक टिकट दीजिए।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0023.wav"
+  },
+  {
+    "idx": 24,
+    "block_idx": 19,
+    "cache_key": "2f6f21ccdcb17b4da473e2ec",
+    "duration_sec": 7.305,
+    "text": "\"आप अकेले अंदर जाएँगे?\" ख़ुद चेन गे भी इस आदमी की हिम्मत देख कर हैरान था। ये सब देखने के बाद भी उनमें अकेले जाने का जिगरा था?!",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0024.wav"
+  },
+  {
+    "idx": 25,
+    "block_idx": 20,
+    "cache_key": "7d856e0fad7b911e49d55d00",
+    "duration_sec": 8.53,
+    "text": "पैसे लेने के बाद चेन गे ने अंकल को टिकट दे दिया। वो अभी रूल्स समझाने ही वाला था कि अंकल ने टिकट लिया और हॉन्टेड हाउस के गेट से दूसरी दिशा में चल दिए।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0025.wav"
+  },
+  {
+    "idx": 26,
+    "block_idx": 21,
+    "cache_key": "6cda3c6077d6cc10b923093c",
+    "duration_sec": 1.701,
+    "text": "\"अंकल, दरवाज़ा इस तरफ़ है...\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0026.wav"
+  },
+  {
+    "idx": 27,
+    "block_idx": 22,
+    "cache_key": "2e15908d57c8f18f310fb16f",
+    "duration_sec": 11.647,
+    "text": "\"मुझे पता है।\" अंकल ने पीछे मुड़ कर नहीं देखा और सीधे एक अच्छी फ़ोटो वाली जगह पर जा खड़े हुए। उन्होंने अपना फ़ोन निकाला और कैमरा ऐंगल सेट करने लगे ताकि पूरी हॉन्टेड हाउस बिल्डिंग फ़्रेम में आ सके।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0027.wav"
+  },
+  {
+    "idx": 28,
+    "block_idx": 22,
+    "cache_key": "02e51bcc66f0aa84870c1411",
+    "duration_sec": 13.786,
+    "text": "उन्होंने दो तस्वीरें खींचें और सीधे फ़ेसबुक पर पोस्ट कर दीं। \"आज का मौसम घूमने के लिए बिल्कुल शानदार है। मैं सबको वेस्टर्न ज्यूज्यांग सिटी का ये हाउस ऑफ़ हॉरर्स ज़रूर सजेस्ट करूँगा। अंदर घूमते वक़्त मेरी तो जान ही निकल गई थी, ज़रूर आएँ।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0028.wav"
+  },
+  {
+    "idx": 29,
+    "block_idx": 23,
+    "cache_key": "7c9c68e0f054587ca9d4d146",
+    "duration_sec": 6.686,
+    "text": "ये देख कर भीड़ ने अपनी आँखें घुमाईं। आप गेट पर बीस मिनट खड़े रहे और एक टिकट ख़रीदा, क्या इसे घूमना कहते हैं?",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0029.wav"
+  },
+  {
+    "idx": 30,
+    "block_idx": 24,
+    "cache_key": "f5288849b64707bf3ee07b7b",
+    "duration_sec": 6.277,
+    "text": "इससे पहले की भीड़ कुछ कह पाती, अंकल की पोस्ट पर उनके दोस्तों के लाइक्स और कॉमेंट्स आने शुरू हो गए।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0030.wav"
+  },
+  {
+    "idx": 31,
+    "block_idx": 25,
+    "cache_key": "59cb61fda61462ed31ad24ac",
+    "duration_sec": 9.09,
+    "text": "ह्यूमन रिसोर्सेज़ डिपार्टमेंट से श्याओ ली ने रिप्लाई किया, \"ब्रदर झांग, आप तो एक छोटे से चूहे से भी डर जाते हैं, और आज हॉन्टेड हाउस घूम आए? क्या बात है, शाबाश!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0031.wav"
+  },
+  {
+    "idx": 32,
+    "block_idx": 26,
+    "cache_key": "b553fc02be753f9a32f6118e",
+    "duration_sec": 9.407,
+    "text": "\"इसका मतलब अगर ओल्ड झांग भी वहाँ जाने की हिम्मत कर सकता है, तो वो हॉन्टेड हाउस ज़्यादा डरावना नहीं है,\" वांग दा योउ ने शरारत भरी स्माइल के साथ रिप्लाई किया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0032.wav"
+  },
+  {
+    "idx": 33,
+    "block_idx": 27,
+    "cache_key": "27482d362c796ecb6a5cb94c",
+    "duration_sec": 4.143,
+    "text": "\"खाना लग गया है, जल्दी घर आओ!\" उनकी बीवी का कॉमेंट बात से बिल्कुल अलग ही था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0033.wav"
+  },
+  {
+    "idx": 34,
+    "block_idx": 28,
+    "cache_key": "d9dbea73e38df1c39f948a46",
+    "duration_sec": 7.252,
+    "text": "उनकी प्यारी बेटी वांग जिंग ने हँस कर लिखा, \"हाहा, डैड, हमें आपकी हिम्मत का अच्छे से पता है, इसलिए बेकार का दिखावा मत कीजिए।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0034.wav"
+  },
+  {
+    "idx": 35,
+    "block_idx": 29,
+    "cache_key": "073b452b675dcda543e30d28",
+    "duration_sec": 12.792,
+    "text": "गंजी खोपड़ी वाले अंकल को उन कॉमेंट्स से कोई फ़र्क़ नहीं पड़ा, बल्कि वो एक शरारती मुस्कान के साथ बोले, \"ख़ुद आ कर देख लो न। जब तुम सब ख़ुद को मुझसे ज़्यादा बहादुर समझते हो, तो यक़ीनन ये चैलेंज लेने से भी नहीं डरोगे, है न?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0035.wav"
+  },
+  {
+    "idx": 36,
+    "block_idx": 30,
+    "cache_key": "de37f7a61327ba6f550b5146",
+    "duration_sec": 2.518,
+    "text": "उनकी ये चाल देख कर पूरी भीड़ दंग रह गई।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0036.wav"
+  },
+  {
+    "idx": 37,
+    "block_idx": 31,
+    "cache_key": "593c2ed4a56b882e2b2b6d2c",
+    "duration_sec": 13.144,
+    "text": "\"अंकल, आप तो बड़े चालाक निकले! ख़ुद को डरपोक न साबित करने के लिए अपनी ही बीवी और बेटी को जाल में फँसा रहे हैं...\" टूटे फ़ोन वाला आदमी अंकल के पास खड़ा ये सब देख रहा था। फिर वो दौड़ कर चेन गे के पास गया और बोला, \"मुझे भी एक टिकट दो!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0037.wav"
+  },
+  {
+    "idx": 38,
+    "block_idx": 32,
+    "cache_key": "04380bd11471f5ffb58a0539",
+    "duration_sec": 6.617,
+    "text": "चेन गे को समझ नहीं आ रहा था कि ये सब क्या हो रहा है, लेकिन वो धंधा कर रहा था इसलिए ग्राहकों को मना नहीं कर सकता था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0038.wav"
+  },
+  {
+    "idx": 39,
+    "block_idx": 32,
+    "cache_key": "15583920cf8a411f34457ed5",
+    "duration_sec": 9.372,
+    "text": "उस नौजवान को टिकट देने के बाद चेन गे ने देखा कि उसने अपने टूटे फ़ोन से एक फ़ोटो खींची और इंस्टाग्राम पर डाल दी, कैप्शन के साथ: \"भगवान, ये मैंने क्या कर दिया?",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0039.wav"
+  },
+  {
+    "idx": 40,
+    "block_idx": 32,
+    "cache_key": "703ff718413039e81e51a46e",
+    "duration_sec": 6.764,
+    "text": "मुझे एहसास हो गया की मैं बहुत डरपोक हूँ, कौन मेरा हाथ पकड़ कर मेरे साथ इस हॉन्टेड हाउस का चैलेंज पूरा करेगा?!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0040.wav"
+  },
+  {
+    "idx": 41,
+    "block_idx": 33,
+    "cache_key": "7553a6ea6ca4765904ad2d5b",
+    "duration_sec": 5.533,
+    "text": "अपनी फ़ोटो के नीचे ढेर सारे कॉमेंट्स पढ़ कर उस नौजवान के चेहरे पर एक शैतानी मुस्कान आ गई।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0041.wav"
+  },
+  {
+    "idx": 42,
+    "block_idx": 34,
+    "cache_key": "e1b72e7e769b304ca6521380",
+    "duration_sec": 1.598,
+    "text": "\"मुझे भी एक टिकट दो।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0042.wav"
+  },
+  {
+    "idx": 43,
+    "block_idx": 35,
+    "cache_key": "a4ccefb4b205a7fcc4a1c3d0",
+    "duration_sec": 0.506,
+    "text": "\"मुझे भी!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0043.wav"
+  },
+  {
+    "idx": 44,
+    "block_idx": 36,
+    "cache_key": "7735d052094da68805fab520",
+    "duration_sec": 2.627,
+    "text": "\"पचास परसेंट डिस्काउंट है क्या? तो मुझे दो दे दो!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0044.wav"
+  },
+  {
+    "idx": 45,
+    "block_idx": 37,
+    "cache_key": "639b4946eb7ff4a8e3e40b4b",
+    "duration_sec": 12.955,
+    "text": "हॉन्टेड हाउस के अंदर एक भी विज़िटर नहीं था, लेकिन चेन गे के हाथ में रखी सारी टिकट्स देखते ही देखते बिक गईं। कुछ ही मिनट में आधे से ज़्यादा बंडल ख़त्म हो गया। भीड़ धीरे धीरे छँट गई, और चेन गे ख़ुशी ख़ुशी दिन की कमाई गिनने लगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0045.wav"
+  },
+  {
+    "idx": 46,
+    "block_idx": 38,
+    "cache_key": "8bd7958b94921a81282f77d6",
+    "duration_sec": 9.302,
+    "text": "\"बॉस, आज सुबह जितनी टिकट्स बिक गई हैं, उतनी तो हमने पूरे महीने में नहीं बेची थीं।\" शू वान चेन गे के पास बैठ गई, और उसकी आँखों की चमक छुपाए नहीं छुप रही थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0046.wav"
+  },
+  {
+    "idx": 47,
+    "block_idx": 39,
+    "cache_key": "96031d2cffd45e75084a50f8",
+    "duration_sec": 11.149,
+    "text": "\"आज बस क़िस्मत ने साथ दे दिया, लेकिन लगातार विज़िटर्स आते रहें इसके लिए हमें पहले अपना कॉन्टेंट बेहतर करना होगा।\" चेन गे ने पैसे जेब में रखे और हॉन्टेड हाउस के अंदर जाने के लिए मुड़ा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0047.wav"
+  },
+  {
+    "idx": 48,
+    "block_idx": 39,
+    "cache_key": "ae2849abc636d12fda6ac982",
+    "duration_sec": 5.004,
+    "text": "तभी उसने देखा कि आज के उसके दो शिकार, गाओ रू श्वे और हे सान, अभी तक वहीं बैठे थे।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0048.wav"
+  },
+  {
+    "idx": 49,
+    "block_idx": 40,
+    "cache_key": "b039639d7746b84ca43052f4",
+    "duration_sec": 8.718,
+    "text": "\"अब तुम दोनों पहले से बेहतर महसूस कर रहे हो?\" चेन गे पानी की बोतल लेकर उनके पास गया। आख़िर आज की इतनी अच्छी कमाई में उन्हीं दोनों का बड़ा हाथ था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0049.wav"
+  },
+  {
+    "idx": 50,
+    "block_idx": 41,
+    "cache_key": "c5845658157aafd837f8319c",
+    "duration_sec": 4.905,
+    "text": "\"हाँ, शुक्रिया, और परेशानी के लिए माफ़ी चाहता हूँ,\" सीढ़ियों पर बैठे हे सान ने झेंपते हुए कहा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0050.wav"
+  },
+  {
+    "idx": 51,
+    "block_idx": 42,
+    "cache_key": "fe8576168fe7a6af8c46d9a6",
+    "duration_sec": 8.811,
+    "text": "उसके बग़ल में गाओ रू श्वे के चेहरे पर अभी भी रंग नहीं लौटा था। उसकी नज़र चेन गे और शू वान के बीच घूमी, फिर वो बोली, \"मुझे दो सवाल पूछने हैं, पूछ सकती हूँ?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0051.wav"
+  },
+  {
+    "idx": 52,
+    "block_idx": 43,
+    "cache_key": "e25177886311e9ae4939fd3d",
+    "duration_sec": 2.256,
+    "text": "\"बिल्कुल।\" चेन गे ने तुरंत हाँ में सर हिलाया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0052.wav"
+  },
+  {
+    "idx": 53,
+    "block_idx": 44,
+    "cache_key": "03ff2d4455abede5f4a22560",
+    "duration_sec": 12.34,
+    "text": "\"पहला सवाल, वेस्ट हाउस के अंदर मैंने साफ़ इस लड़की का चेहरा मिरर में देखा था, तो वो अचानक मेरे पीछे कैसे आ गई?\" गाओ रू श्वे सच्चाई की तह तक जाना चाहती थी। उसे ये बात हज़म नहीं हो रही थी कि वो इतना डर कर रो पड़ी थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0053.wav"
+  },
+  {
+    "idx": 54,
+    "block_idx": 45,
+    "cache_key": "9a05affd2f319d07801076df",
+    "duration_sec": 11.163,
+    "text": "\"आप जिसे आम मिरर समझ रही थीं, वो असल में एक तिकोना खंभा है जिसके तीनों तरफ़ मिरर्स लगे हैं, बस दूसरी दो साइडें आम तौर पर दीवार के पीछे छुपी रहती हैं। हल्का सा धक्का देने पर वो घूम जाता है।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0054.wav"
+  },
+  {
+    "idx": 55,
+    "block_idx": 45,
+    "cache_key": "1937a3e0880ad1d8983bd295",
+    "duration_sec": 14.654,
+    "text": "मिंगहुन सिनारियो का एग्ज़िट दरअसल उसी मिरर के पीछे है। और जो औरत आपको मिरर में दिखी, वो बस एक ख़ास ऐंगल पर चिपकायी गई तस्वीर थी। लाइटिंग इफ़ेक्ट्स, दूसरे मिरर और ऑप्टिकल इल्यूज़न की मदद से ऐसा लगता है जैसे सामने कोई असली इंसान खड़ा हो।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0055.wav"
+  },
+  {
+    "idx": 56,
+    "block_idx": 45,
+    "cache_key": "20994c8172e0750e05175c52",
+    "duration_sec": 5.917,
+    "text": "श्याओ वान असल में मिरर के पीछे छुपी थी। और जो क़दमों की आवाज़ आपने सुनी, वो बस एक साउंड इफ़ेक्ट था।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0056.wav"
+  },
+  {
+    "idx": 57,
+    "block_idx": 46,
+    "cache_key": "f480699ecd2f1a63502de463",
+    "duration_sec": 4.047,
+    "text": "चेन गे की बात सुनकर गाओ रू श्वे ने सर हिलाया। \"ठीक है, अब दूसरा सवाल।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0057.wav"
+  },
+  {
+    "idx": 58,
+    "block_idx": 47,
+    "cache_key": "646faeb71b78f1ff2d7cca55",
+    "duration_sec": 8.198,
+    "text": "उसने शू वान की तरफ़ इशारा किया। \"ये लड़की साफ़ ज़िंदा है, लेकिन इसकी तरफ़ देख कर मुझे ऐसा एहसास क्यूँ हो रहा है जैसे मैं किसी मुर्दे को देख रही हूँ?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_11/audio_work/ch_11/chunk_0058.wav"
+  }
+]

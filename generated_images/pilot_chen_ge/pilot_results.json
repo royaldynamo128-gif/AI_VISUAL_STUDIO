@@ -1,0 +1,110 @@
+[
+  {
+    "scene_id": "pilot_01_exterior_flyers",
+    "accepted": true,
+    "clip_sim": 0.615,
+    "lum": 19.37,
+    "contrast": 37.48,
+    "min_hamming": null,
+    "path": "/home/rai/Projects/AI_VISUAL_STUDIO/generated_images/pilot_chen_ge/pilot_01_exterior_flyers.png"
+  },
+  {
+    "scene_id": "pilot_02_smoking_twilight",
+    "accepted": true,
+    "clip_sim": 0.5599,
+    "lum": 17.01,
+    "contrast": 31.8,
+    "min_hamming": 35,
+    "path": "/home/rai/Projects/AI_VISUAL_STUDIO/generated_images/pilot_chen_ge/pilot_02_smoking_twilight.png"
+  },
+  {
+    "scene_id": "pilot_03_maintenance_repair",
+    "accepted": true,
+    "clip_sim": 0.5949,
+    "lum": 16.8,
+    "contrast": 40.63,
+    "min_hamming": 20,
+    "path": "/home/rai/Projects/AI_VISUAL_STUDIO/generated_images/pilot_chen_ge/pilot_03_maintenance_repair.png"
+  },
+  {
+    "scene_id": "pilot_04_attic_dust",
+    "accepted": true,
+    "clip_sim": 0.5628,
+    "lum": 19.9,
+    "contrast": 60.69,
+    "min_hamming": 27,
+    "path": "/home/rai/Projects/AI_VISUAL_STUDIO/generated_images/pilot_chen_ge/pilot_04_attic_dust.png"
+  },
+  {
+    "scene_id": "pilot_05_attic_doll_box",
+    "accepted": true,
+    "clip_sim": 0.512,
+    "lum": 18.71,
+    "contrast": 42.01,
+    "min_hamming": 27,
+    "path": "/home/rai/Projects/AI_VISUAL_STUDIO/generated_images/pilot_chen_ge/pilot_05_attic_doll_box.png"
+  },
+  {
+    "scene_id": "pilot_06_phone_blood_text",
+    "accepted": true,
+    "clip_sim": 0.561,
+    "lum": 17.8,
+    "contrast": 44.79,
+    "min_hamming": 28,
+    "path": "/home/rai/Projects/AI_VISUAL_STUDIO/generated_images/pilot_chen_ge/pilot_06_phone_blood_text.png"
+  },
+  {
+    "scene_id": "pilot_07_toilet_corridor_walk",
+    "accepted": true,
+    "clip_sim": 0.5639,
+    "lum": 17.74,
+    "contrast": 42.78,
+    "min_hamming": 26,
+    "path": "/home/rai/Projects/AI_VISUAL_STUDIO/generated_images/pilot_chen_ge/pilot_07_toilet_corridor_walk.png"
+  },
+  {
+    "scene_id": "pilot_08_candle_mirror_chant",
+    "accepted": true,
+    "clip_sim": 0.5415,
+    "lum": 17.75,
+    "contrast": 45.83,
+    "min_hamming": 23,
+    "path": "/home/rai/Projects/AI_VISUAL_STUDIO/generated_images/pilot_chen_ge/pilot_08_candle_mirror_chant.png"
+  },
+  {
+    "scene_id": "pilot_09_cold_draft_shiver",
+    "accepted": true,
+    "clip_sim": 0.6242,
+    "lum": 17.78,
+    "contrast": 37.46,
+    "min_hamming": 23,
+    "path": "/home/rai/Projects/AI_VISUAL_STUDIO/generated_images/pilot_chen_ge/pilot_09_cold_draft_shiver.png"
+  },
+  {
+    "scene_id": "pilot_10_cracked_mirror_terror",
+    "accepted": true,
+    "clip_sim": 0.5868,
+    "lum": 16.28,
+    "contrast": 37.67,
+    "min_hamming": 24,
+    "path": "/home/rai/Projects/AI_VISUAL_STUDIO/generated_images/pilot_chen_ge/pilot_10_cracked_mirror_terror.png"
+  },
+  {
+    "scene_id": "pilot_11_control_room_cctv",
+    "accepted": true,
+    "clip_sim": 0.57,
+    "lum": 17.77,
+    "contrast": 50.58,
+    "min_hamming": 23,
+    "path": "/home/rai/Projects/AI_VISUAL_STUDIO/generated_images/pilot_chen_ge/pilot_11_control_room_cctv.png"
+  },
+  {
+    "scene_id": "pilot_12_park_crisis_sprint",
+    "accepted": true,
+    "clip_sim": 0.5792,
+    "lum": 19.94,
+    "contrast": 39.24,
+    "min_hamming": 19,
+    "path": "/home/rai/Projects/AI_VISUAL_STUDIO/generated_images/pilot_chen_ge/pilot_12_park_crisis_sprint.png"
+  }
+]

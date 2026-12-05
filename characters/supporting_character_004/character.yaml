@@ -1,0 +1,94 @@
+character_id: supporting_character_004
+slug: uncle_xu
+canonical_name: Uncle Xu
+aliases:
+- Amusement Park Manager
+novel: my_house_of_horrors
+role: supporting_recurring
+gender: male
+age:
+  approximate_age: 45-55
+  apparent_age: middle-aged
+  physical_summary: sturdy weathered middle-aged amusement park manager
+  evidence: 'Ch 1 & Ch 10: middle-aged man wearing the New Century Park uniform.'
+height_and_build:
+  height_cm_inferred: 174
+  body_type: stocky sturdy middle-aged build with solid shoulders
+  build: stocky sturdy middle-aged build
+face_and_eyes:
+  face_shape: weathered square-oval middle-aged face with realistic brow creases and
+    laugh/frown lines
+  facial_proportions: sharp appealing anime facial proportions suited to character
+    age, expressive anime eyes, clean stylized anime nose, natural anime mouth
+  eye_shape: deep-set weathered steady eyes under creased upper lids
+  eye_color: dark brown-black irises
+  distinctive_features: stern managerial frown softened by reluctant paternal empathy
+hair:
+  style: short neat parted middle-aged hair with subtle silver-grey at temples
+  length: short neat
+  color: dark salt-and-pepper
+skin:
+  tone: weathered warm tan (#D3AC8F) evenly matched on face, neck, and hands
+  hex_reference: '#D3AC8F'
+clothing_and_armor:
+  default_outfit_id: park_manager_uniform
+  outfits:
+    park_manager_uniform:
+      description: New Century Park management uniform — dark navy collared zip work
+        jacket with small green-and-gold park emblem patch on left chest and sleeve
+        badge, matching dark navy trousers, practical brown leather shoes
+      source_basis: 'Ch 1 & Ch 10 explicit: New Century Park manager uniform; rides
+        electric park bike in Ch 10'
+weapons_and_accessories:
+- Electric park bike/scooter (Ch 10)
+- Bottle of water (Ch 10)
+color_palette:
+  primary:
+  - '#1D293D'
+  - '#273142'
+  secondary:
+  - '#D3AC8F'
+  - '#4A4F57'
+  accent:
+  - '#4D7C4D'
+  - '#C29B48'
+  - '#5B3E2B'
+hands_and_nails:
+  appearance: 'proportional male anime hands with defined angular knuckles and practical
+    sturdy build, preserving exact character skin tone (weathered warm tan #D3AC8F);
+    naturally shaped clean neutral skin-toned nails with zero pink tint'
+distinguishing_marks:
+- Subtle greying temples
+- New Century Park chest emblem
+personality_and_expressions:
+  traits:
+  - stern about unpaid rent
+  - kind-hearted beneath rough exterior
+  - protective of Chen Ge
+  selected_universal_expressions:
+  - neutral
+  - serious
+  - angry
+  - sad
+  typical_expressions:
+  - neutral
+  - serious
+  - angry
+  - sad
+  expression_notes: Practical sternness when demanding overdue rent, genuine worry
+    during emergencies, and quiet sadness recalling Chen Ge's missing parents.
+special_abilities: []
+appearance_changes: []
+reference_views:
+  front: characters/supporting_character_004/front.png
+  back: characters/supporting_character_004/back.png
+  left_side: characters/supporting_character_004/left_side.png
+  right_side: characters/supporting_character_004/right_side.png
+  face_front: characters/supporting_character_004/face/front.png
+  face_three_quarter: characters/supporting_character_004/face/three_quarter.png
+  face_side_profile: characters/supporting_character_004/face/side_profile.png
+  hands: characters/supporting_character_004/hands/hands_and_props.png
+directory: characters/supporting_character_004
+master_origin: characters/supporting_character_004/master_origin.png
+master_sheet: characters/supporting_character_004/master_sheet.png
+status: completed

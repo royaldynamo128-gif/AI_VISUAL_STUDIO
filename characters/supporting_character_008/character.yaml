@@ -1,0 +1,99 @@
+character_id: supporting_character_008
+slug: minghun_specter
+canonical_name: Minghun Ghost Bride
+aliases:
+- Red Shadow
+- Minghun Folklore Specter
+novel: my_house_of_horrors
+role: supernatural_folklore
+gender: female
+age:
+  approximate_age: 19-22
+  apparent_age: early 20s (timeless apparition)
+  physical_summary: tragic breathtakingly ethereal bride buried alive in the Minghun
+    legend
+  evidence: 'Ch 7, 9, 10: murdered bride forced into Nether World Marriage; haunting
+    red-robed figure and bronze mirror apparition.'
+height_and_build:
+  height_cm_inferred: 165
+  body_type: slender hauntingly graceful silhouette
+  build: slender, graceful, ethereal
+face_and_eyes:
+  face_shape: classical delicate East Asian oval face with tragic symmetry
+  facial_proportions: clean elegant anime facial proportions, expressive anime eyes,
+    delicate stylized anime nose, soft illustrated lips
+  eye_shape: long graceful sorrowful almond eyes
+  eye_color: deep abyssal dark irises reflecting pale cold white lantern light
+  distinctive_features: hauntingly tragic ethereal beauty under pale white funereal
+    lantern glow
+hair:
+  style: flowing silky raven hair framed with antique silver floral hairpins and delicate
+    pearl tassels
+  length: waist-length
+  color: raven black
+skin:
+  tone: pale spectral moonlight porcelain (#ECE8EE) evenly matched across face, neck,
+    and hands
+  hex_reference: '#ECE8EE'
+clothing_and_armor:
+  default_outfit_id: folklore_bridal_specter
+  outfits:
+    folklore_bridal_specter:
+      description: antique traditional Chinese Minghun wedding gown in deep blood-crimson
+        embroidered silk layered with pale funereal white inner collar, sash, and
+        wide sleeve trim, silver floral hairpins, holding a single pale white paper
+        lantern by its handle in her left hand
+      source_basis: 'Ch 7 & Ch 9: red and white bridal mourning fusion wandering the
+        Ping halls at midnight'
+weapons_and_accessories:
+- Antique silver bridal hairpins
+- Pale white funerary paper lantern
+color_palette:
+  primary:
+  - '#7A1723'
+  - '#E6E2E8'
+  secondary:
+  - '#101116'
+  - '#ECE8EE'
+  accent:
+  - '#C4C8D0'
+  - '#991B1B'
+hands_and_nails:
+  appearance: 'elegant slightly slender young female anime hands with softer tapered
+    fingers and smooth delicate joints, preserving exact character skin tone (pale
+    spectral moonlight porcelain #ECE8EE); naturally shaped nails with subtle translucent
+    very light rosy-pinkish nail beds (no bright opaque pink polish)'
+distinguishing_marks:
+- Pale white funereal mourning trim over crimson wedding silk
+personality_and_expressions:
+  traits:
+  - tragic
+  - haunting
+  - silent
+  - vengeful toward her oppressors
+  selected_universal_expressions:
+  - emotionless_cold
+  - sad
+  - eerie_unsettling
+  typical_expressions:
+  - emotionless_cold
+  - sad
+  - eerie_unsettling
+  expression_notes: Never displays casual humor; expresses icy deadpan stillness,
+    silent tragic grief, or eerie phantom smile.
+special_abilities:
+- Supernatural mirror manifestation & chill aura
+appearance_changes: []
+reference_views:
+  front: characters/supporting_character_008/front.png
+  back: characters/supporting_character_008/back.png
+  left_side: characters/supporting_character_008/left_side.png
+  right_side: characters/supporting_character_008/right_side.png
+  face_front: characters/supporting_character_008/face/front.png
+  face_three_quarter: characters/supporting_character_008/face/three_quarter.png
+  face_side_profile: characters/supporting_character_008/face/side_profile.png
+  hands: characters/supporting_character_008/hands/hands_and_props.png
+directory: characters/supporting_character_008
+master_origin: characters/supporting_character_008/master_origin.png
+master_sheet: characters/supporting_character_008/master_sheet.png
+status: completed

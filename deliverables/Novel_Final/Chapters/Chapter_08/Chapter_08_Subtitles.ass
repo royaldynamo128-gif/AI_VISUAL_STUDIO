@@ -1,0 +1,46 @@
+[Script Info]
+Title: My House of Horrors - Chapter 8
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,34,&H00FFFFFF,&H000000FF,&H00141414,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1.2,2,120,120,52,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:07.83,Default,,0,0,0,,Chapter 8: Black Friday.
+Dialogue: 0,0:00:07.83,0:00:35.23,Default,,0,0,0,,Gao Ru Xue marveled at the authentic Siheyuan\Narchitecture as pale paper money drifted.
+Dialogue: 0,0:00:35.61,0:01:02.59,Default,,0,0,0,,"We're here to savor it!" Gao Ru Xue stayed poised
+Dialogue: 0,0:01:02.59,0:01:32.27,Default,,0,0,0,,while jumpy He San glanced back\Nnervously at every dark corner.
+Dialogue: 0,0:01:32.65,0:02:05.99,Default,,0,0,0,,Walking down the Hugging Corridor, Gao Ru Xue\Npushed open the servant wing—the Left Ear House.
+Dialogue: 0,0:02:06.37,0:02:12.19,Default,,0,0,0,,Inside lay overturned furniture, shredded pillows with
+Dialogue: 0,0:02:12.19,0:02:18.85,Default,,0,0,0,,floating cotton, and a white cloth swaying midair.
+Dialogue: 0,0:02:19.23,0:02:26.80,Default,,0,0,0,,Before He San could stay by the door, Gao Ru
+Dialogue: 0,0:02:26.80,0:02:35.14,Default,,0,0,0,,Xue dragged him inside—his face\Npaling at the swaying white cloth.
+Dialogue: 0,0:02:35.51,0:03:07.94,Default,,0,0,0,,"Too low for hanging—staged to look\Nlike forced suicide in servant quarters.
+Dialogue: 0,0:03:07.94,0:03:16.05,Default,,0,0,0,,Impressive psychological detail."
+Dialogue: 0,0:03:16.43,0:03:24.38,Default,,0,0,0,,Pulling off the bedcover, she\Nfound a paper doll underneath
+Dialogue: 0,0:03:24.38,0:03:33.13,Default,,0,0,0,,and tossed it aside: "A paper doll in a living bed?"
+Dialogue: 0,0:03:33.51,0:03:50.72,Default,,0,0,0,,Left alone for a second, He San swore the paper
+Dialogue: 0,0:03:50.72,0:04:09.66,Default,,0,0,0,,doll on the floor winked at\Nhim—and bolted after his Senior!
+Dialogue: 0,0:04:10.04,0:04:21.99,Default,,0,0,0,,"Quit screaming!" she snapped—yet He San whispered:
+Dialogue: 0,0:04:21.99,0:04:33.94,Default,,0,0,0,,"Something here keeps amplifying our deepest fear."
+Dialogue: 0,0:04:34.32,0:04:52.39,Default,,0,0,0,,Gao Ru Xue realized her calm had just cracked—why
+Dialogue: 0,0:04:52.39,0:05:10.47,Default,,0,0,0,,was she afraid when everything around her was fake?
+Dialogue: 0,0:05:10.85,0:05:28.48,Default,,0,0,0,,"Our morgue is scarier!" she snapped—yet her hurried
+Dialogue: 0,0:05:28.48,0:05:48.31,Default,,0,0,0,,voice revealed growing unease\Namid the drifting paper money.
+Dialogue: 0,0:05:48.69,0:05:55.80,Default,,0,0,0,,Too distracted to notice, neither heard the
+Dialogue: 0,0:05:55.80,0:06:03.91,Default,,0,0,0,,looping background track—Black\NFriday—seeping silently into their minds.
+Dialogue: 0,0:06:04.29,0:06:28.92,Default,,0,0,0,,"Negative suggestions plus an unexplained\N15-minute deadline—he wants our
+Dialogue: 0,0:06:28.92,0:06:53.54,Default,,0,0,0,,minds to invent the worst," Gao Ru Xue analyzed.
+Dialogue: 0,0:06:53.92,0:07:15.80,Default,,0,0,0,,"No actors jumping out—just\Nfreedom and the unknown." Frowning
+Dialogue: 0,0:07:15.80,0:07:40.12,Default,,0,0,0,,slightly, Gao Ru Xue led them toward the next hall.
+Dialogue: 0,0:07:40.50,0:07:45.98,Default,,0,0,0,,Pushing open the Main House door revealed mourning
+Dialogue: 0,0:07:45.98,0:07:51.47,Default,,0,0,0,,garments—and a painted red coffin sitting dead center.
+Dialogue: 0,0:07:51.85,0:08:03.25,Default,,0,0,0,,A white Double Happiness cut-out\Nmarked the red coffin—flanked
+Dialogue: 0,0:08:03.25,0:08:15.92,Default,,0,0,0,,by rows of lifelike paper\Nmannequins staring straight at them.

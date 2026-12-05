@@ -1,0 +1,95 @@
+character_id: supporting_character_007
+slug: ping_jianghou
+canonical_name: Ping Jianghou
+aliases: []
+novel: my_house_of_horrors
+role: folklore_antagonist
+gender: female
+age:
+  approximate_age: 55-65
+  apparent_age: stately older matriarch
+  physical_summary: ruthless aristocratic matriarch from the Minghun local legend
+  evidence: 'Ch 7 & GLOSSARY.md: plotted forced Minghun ghost marriage for her deceased
+    son, murdering the bride''s lover and coercing her family.'
+height_and_build:
+  height_cm_inferred: 163
+  body_type: upright poised slender older aristocratic build
+  build: upright dignified older build
+face_and_eyes:
+  face_shape: sharp aristocratic diamond-oval bone structure, high cheekbones, stern
+    thin mouth
+  facial_proportions: clean elegant anime facial proportions, expressive anime eyes,
+    delicate stylized anime nose, soft illustrated lips
+  eye_shape: cold piercing narrow phoenix eyes
+  eye_color: dark obsidian-slate irises with merciless calculating glint
+  distinctive_features: chilling aristocratic superiority and ruthless coldness
+hair:
+  style: tightly swept formal traditional chignon pinned with a dark carved jade and
+    antique gold hairpin
+  length: updo (long when unbound)
+  color: silver-streaked jet black
+skin:
+  tone: pale alabaster-ivory (#E6D6CA) evenly matched across face and hands
+  hex_reference: '#E6D6CA'
+clothing_and_armor:
+  default_outfit_id: aristocratic_matriarch
+  outfits:
+    aristocratic_matriarch:
+      description: traditional deep plum-and-black Chinese aristocratic silk robes
+        layered with ornate tarnished-gold cloud brocade borders along collar and
+        wide sleeves, carved jade pendant
+      source_basis: Ch 7 folklore matriarch from wealthy traditional Ping household
+weapons_and_accessories:
+- Carved dark jade and antique gold hairpin
+- Jade pendant
+color_palette:
+  primary:
+  - '#2B1B24'
+  - '#15161A'
+  secondary:
+  - '#E6D6CA'
+  - '#9EA4AE'
+  accent:
+  - '#3E6B5C'
+  - '#B8974A'
+hands_and_nails:
+  appearance: 'elegant slightly slender young female anime hands with softer tapered
+    fingers and smooth delicate joints, preserving exact character skin tone (pale
+    alabaster-ivory #E6D6CA); naturally shaped nails with subtle translucent very
+    light rosy-pinkish nail beds (no bright opaque pink polish)'
+distinguishing_marks:
+- Carved jade hairpin
+- Silver streaks at temples
+personality_and_expressions:
+  traits:
+  - calculating
+  - merciless
+  - controlling
+  - aristocratic
+  selected_universal_expressions:
+  - emotionless_cold
+  - confident
+  - angry
+  - sarcastic
+  typical_expressions:
+  - emotionless_cold
+  - confident
+  - angry
+  - sarcastic
+  expression_notes: Austere cold stillness, arrogant superiority, merciless anger,
+    and disdainful sneer.
+special_abilities: []
+appearance_changes: []
+reference_views:
+  front: characters/supporting_character_007/front.png
+  back: characters/supporting_character_007/back.png
+  left_side: characters/supporting_character_007/left_side.png
+  right_side: characters/supporting_character_007/right_side.png
+  face_front: characters/supporting_character_007/face/front.png
+  face_three_quarter: characters/supporting_character_007/face/three_quarter.png
+  face_side_profile: characters/supporting_character_007/face/side_profile.png
+  hands: characters/supporting_character_007/hands/hands_and_props.png
+directory: characters/supporting_character_007
+master_origin: characters/supporting_character_007/master_origin.png
+master_sheet: characters/supporting_character_007/master_sheet.png
+status: completed

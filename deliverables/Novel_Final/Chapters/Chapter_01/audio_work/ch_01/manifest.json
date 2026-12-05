@@ -1,0 +1,842 @@
+[
+  {
+    "idx": 1,
+    "block_idx": 0,
+    "cache_key": "43e381c5655a544a1c40e473",
+    "duration_sec": 2.181,
+    "text": "चैप्टर एक: दम तोड़ता हाउस ऑफ़ हॉरर्स",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0001.wav"
+  },
+  {
+    "idx": 2,
+    "block_idx": 1,
+    "cache_key": "d6660b037be31e2d93b218c8",
+    "duration_sec": 4.51,
+    "text": "\"पहली बार मैं किसी ऐसे हॉन्टेड हाउस में गया हूँ जिसमें बिल्कुल भी डर नहीं लगता।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0002.wav"
+  },
+  {
+    "idx": 3,
+    "block_idx": 2,
+    "cache_key": "f0c1689ee79b1423c34e405e",
+    "duration_sec": 5.242,
+    "text": "\"सारे प्रॉप्स बिल्कुल नक़ली हैं; ज़रा भी डर नहीं लगा। उल्टा मुझे तो ये सब एक मज़ाक़ जैसा लगा।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0003.wav"
+  },
+  {
+    "idx": 4,
+    "block_idx": 3,
+    "cache_key": "e5baf658adcd179f2f61cb45",
+    "duration_sec": 5.244,
+    "text": "\"हम जैसे मटीरियलिस्ट लोगों को तो वैसे भी किसी चीज़ से डर नहीं लगता! भूत वूत कुछ नहीं होते!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0004.wav"
+  },
+  {
+    "idx": 5,
+    "block_idx": 4,
+    "cache_key": "8e6bbb2a46bafecda3b4517c",
+    "duration_sec": 7.82,
+    "text": "\"बुरा मत मानना, पर मैंने तो पहले ही कहा था। हमें डॉर्म में ही रुकना चाहिए था; मैं अपनी ऑनलाइन गेम में बस एक और लेवल अप करने ही वाला था।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0005.wav"
+  },
+  {
+    "idx": 6,
+    "block_idx": 5,
+    "cache_key": "00b8432d534d4b21de73dcf5",
+    "duration_sec": 8.511,
+    "text": "वेस्टर्न ज्यूज्यांग सिटी के हाउस ऑफ़ हॉरर्स के बाहर स्टूडेंट्स का एक ग्रुप मायूसी से बुदबुदाता हुआ अपनी मोटरबाइक्स पर बैठकर चला गया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0006.wav"
+  },
+  {
+    "idx": 7,
+    "block_idx": 5,
+    "cache_key": "64452a3f87ac70eb2654a2e9",
+    "duration_sec": 7.53,
+    "text": "हाथ में हॉन्टेड हाउस के एड्वर्टाइज़मेंट फ़्लायर्स का बंडल लिए खड़े चेन गे ने जब ये देखा, तो उसने उदासी से अपना सिर हिला दिया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0007.wav"
+  },
+  {
+    "idx": 8,
+    "block_idx": 6,
+    "cache_key": "08f19bdd7b9ab4961357a7b4",
+    "duration_sec": 11.529,
+    "text": "डराने की कला भी एक स्किल होती है, लेकिन हॉरर मूवीज़ आने के बाद आजकल के लोगों की डरने की लिमिट काफ़ी बढ़ गई थी। अब हॉन्टेड हाउस घूमना लोगों के लिए अपने ही घर के बैकयार्ड में टहलने जैसा हो गया था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0008.wav"
+  },
+  {
+    "idx": 9,
+    "block_idx": 7,
+    "cache_key": "e93ecc310e2618af02a5f9e3",
+    "duration_sec": 0.561,
+    "text": "\"बॉस!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0009.wav"
+  },
+  {
+    "idx": 10,
+    "block_idx": 8,
+    "cache_key": "be4967237a999d7649959232",
+    "duration_sec": 9.606,
+    "text": "उसके पीछे से एक लड़की की साफ़ आवाज़ गूँजी। चेन गे ने मुड़कर देखा तो नर्स के आउटफ़िट में एक दुबली पतली ज़ॉम्बी ग़ुस्से में हॉन्टेड हाउस से भागती हुई बाहर आ रही थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0010.wav"
+  },
+  {
+    "idx": 11,
+    "block_idx": 9,
+    "cache_key": "6c5958865bf29a5c85fb8fe7",
+    "duration_sec": 7.268,
+    "text": "\"क्या हुआ, श्याओ वान?\" उस ज़ॉम्बी का नाम शू वान था; वो उन टेम्पररी ऐक्टर्स में से एक थी जिन्हें हॉन्टेड हाउस ने हायर किया हुआ था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0011.wav"
+  },
+  {
+    "idx": 12,
+    "block_idx": 10,
+    "cache_key": "2aaa0d1470963edcd5a7b8d4",
+    "duration_sec": 7.757,
+    "text": "\"अभी जो वो कुछ गुंडे आए थे न, उन्होंने मेरे साथ बदतमीज़ी करने की कोशिश की!\" उस लड़की ने दाँत पीसते हुए, अपनी मुट्ठियाँ ज़ोर से भींचकर कहा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0012.wav"
+  },
+  {
+    "idx": 13,
+    "block_idx": 11,
+    "cache_key": "029b96a2173f1a3a90eb3df9",
+    "duration_sec": 1.89,
+    "text": "अच्छा, तो सिर्फ़ शिकायत करने आई है...",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0013.wav"
+  },
+  {
+    "idx": 14,
+    "block_idx": 12,
+    "cache_key": "cf1658dc8950becdd70346c1",
+    "duration_sec": 10.493,
+    "text": "\"ये तो हद हो गई; एक ज़ॉम्बी को भी चैन से नहीं छोड़ते।\" बॉस होने के नाते, चेन गे नैचरली श्याओ वान की साइड था। \"बाद में मैं अम्यूज़मेंट पार्क के मैनेजर से कहकर सरवेलंस फ़ुटेज निकलवाता हूँ।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0014.wav"
+  },
+  {
+    "idx": 15,
+    "block_idx": 13,
+    "cache_key": "ef9550e4bd5ace7e42bb06e7",
+    "duration_sec": 12.799,
+    "text": "\"इसकी कोई ज़रूरत नहीं है। जैसे ही मुझे उनके इरादों का पता चला, मेरा मुक्का सीधा उस लड़के के चेहरे पर जा पड़ा।\" शू वान ने अपने कपड़ों के किनारे लगे ख़ून के दाग़ की तरफ़ इशारा किया और बड़े गर्व से बोली, \"देखो, ये नक़ली ख़ून नहीं है।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0015.wav"
+  },
+  {
+    "idx": 16,
+    "block_idx": 14,
+    "cache_key": "be55f8ab7f509e8d27f4248c",
+    "duration_sec": 11.096,
+    "text": "\"शाबाश, बहुत बढ़िया, एक लड़की को अपनी हिफ़ाज़त करनी आनी ही चाहिए।\" चेन गे ने अपने माथे से ठंडा पसीना पोंछा। डूबते हुए सूरज की तरफ़ देखकर वो बोला, \"लगता है आज का काम यहीं ख़त्म करना पड़ेगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0016.wav"
+  },
+  {
+    "idx": 17,
+    "block_idx": 14,
+    "cache_key": "7814842fa2e32f46f89baa82",
+    "duration_sec": 5.505,
+    "text": "अब शायद और विज़िटर्स नहीं आएँगे, तो जाके सबको बता दो कि आज हम लोग जल्दी छुट्टी कर सकते हैं।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0017.wav"
+  },
+  {
+    "idx": 18,
+    "block_idx": 15,
+    "cache_key": "d5d9f3dc7ce8e63860583784",
+    "duration_sec": 3.904,
+    "text": "लेकिन उसने देखा कि ज़ॉम्बी मेकअप में खड़ी वो लड़की वहाँ से हिली तक नहीं।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0018.wav"
+  },
+  {
+    "idx": 19,
+    "block_idx": 16,
+    "cache_key": "58a1306d9847d49d97910478",
+    "duration_sec": 0.932,
+    "text": "\"क्या कोई और बात है?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0019.wav"
+  },
+  {
+    "idx": 20,
+    "block_idx": 17,
+    "cache_key": "c337b36366ee1db157d5e8f5",
+    "duration_sec": 7.322,
+    "text": "\"बॉस...\" शू वान थोड़ा हिचकिचाई और फिर धीरे से अपनी जेब से दो लेटर्स निकाले। \"ये ताओ मिंग और श्याओ वेई के रेज़िग्नेशन लेटर्स हैं।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0020.wav"
+  },
+  {
+    "idx": 21,
+    "block_idx": 17,
+    "cache_key": "250565fc5849ec74f3a1c90e",
+    "duration_sec": 7.371,
+    "text": "आप उनके लिए बहुत अच्छे बॉस रहे हैं, इसलिए उनमें हिम्मत नहीं हुई कि वो ख़ुद आकर आपको ये दें, तो उन्होंने मुझे आपको देने को कहा।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0021.wav"
+  },
+  {
+    "idx": 22,
+    "block_idx": 18,
+    "cache_key": "40bbad0d222d6e957c0d4f72",
+    "duration_sec": 11.197,
+    "text": "\"वो लोग छोड़ रहे हैं?\" चेन गे ने लेटर्स हाथ में लेते हुए ये ज़ाहिर सा सवाल पूछा, फिर कहा, \"हर किसी के अपने सपने होते हैं पूरे करने के लिए, तो ठीक है। श्याओ वान, अगर और कुछ न हो तो अब तुम जा सकती हो।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0022.wav"
+  },
+  {
+    "idx": 23,
+    "block_idx": 19,
+    "cache_key": "01c6d63b74e7111ef15370c6",
+    "duration_sec": 1.695,
+    "text": "\"ओके, मैं जाकर मेकअप उतारती हूँ।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0023.wav"
+  },
+  {
+    "idx": 24,
+    "block_idx": 20,
+    "cache_key": "4109bd0ba68bc6bb9c42a4ef",
+    "duration_sec": 12.003,
+    "text": "उस क्यूट सी छोटी ज़ॉम्बी के जाने के बाद, चेन गे ने चुपचाप एक सिगरेट जलाई। आधा साल पहले, जब उसके पेरेंट्स अचानक रहस्यमयी तरीक़े से ग़ायब हो गए थे, तो उन्होंने उसके लिए बस यही एक हॉन्टेड हाउस छोड़ा था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0024.wav"
+  },
+  {
+    "idx": 25,
+    "block_idx": 20,
+    "cache_key": "b846b38140143031b399752b",
+    "duration_sec": 7.835,
+    "text": "उनकी यादों को ज़िंदा रखने के लिए, चेन गे ने अपनी रेग्युलर जॉब से रिज़ाइन कर दिया था ताकि वो पूरा ध्यान इस हॉन्टेड हाउस को चलाने में लगा सके।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0025.wav"
+  },
+  {
+    "idx": 26,
+    "block_idx": 21,
+    "cache_key": "fdc136c419e8d831e4cceca8",
+    "duration_sec": 8.849,
+    "text": "लेकिन अफ़सोस, वक़्त बदल रहा था। भले ही ये एक अलग और ख़ास जॉनर था, फिर भी हॉन्टेड हाउसेज़ के बीच बहुत कॉम्पिटिशन था, और इसमें काफ़ी लिमिटेशंस भी थीं।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0026.wav"
+  },
+  {
+    "idx": 27,
+    "block_idx": 21,
+    "cache_key": "30bd9e019d7c4137c5c5a746",
+    "duration_sec": 9.313,
+    "text": "कोई भी डरावना सिनारियो एक बार देखने के बाद अपना डर खो देता था, लेकिन लगातार नए अपडेट्स लाने के लिए बहुत सारे रिसोर्सेज़ और पैसे की ज़रूरत पड़ती थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0027.wav"
+  },
+  {
+    "idx": 28,
+    "block_idx": 22,
+    "cache_key": "ce6104319f21f708c3ad1466",
+    "duration_sec": 8.6,
+    "text": "पिछले कुछ हफ़्तों से हॉन्टेड हाउस घाटे में चल रहा था; रोज़ की टिकट सेल्स से जो कमाई होती थी, उससे बिजली और पानी का ख़र्च भी मुश्किल से निकल पाता था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0028.wav"
+  },
+  {
+    "idx": 29,
+    "block_idx": 23,
+    "cache_key": "ef1e47909f6849cbf3db7df3",
+    "duration_sec": 2.291,
+    "text": "\"पता नहीं मैं और कितने दिन टिक पाऊँगा।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0029.wav"
+  },
+  {
+    "idx": 30,
+    "block_idx": 24,
+    "cache_key": "1cd7cdef5f62a0197f679527",
+    "duration_sec": 10.253,
+    "text": "सिगरेट बुझाने के बाद, जब चेन गे वापस हॉन्टेड हाउस के अंदर जाने की तैयारी कर रहा था, तभी न्यू सेंचुरी पार्क की यूनिफ़ॉर्म पहने एक अधेड़ उम्र का आदमी उसकी तरफ़ आता दिखा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0030.wav"
+  },
+  {
+    "idx": 31,
+    "block_idx": 24,
+    "cache_key": "2d39db16f0c00d9cce7a2ea5",
+    "duration_sec": 5.022,
+    "text": "उसे देखते ही चेन गे ने अपनी चाल ऐसे तेज़ कर ली जैसे बिल्ली को देखकर चूहा भागता है।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0031.wav"
+  },
+  {
+    "idx": 32,
+    "block_idx": 25,
+    "cache_key": "7e6728d22e491193a43a95b4",
+    "duration_sec": 13.1,
+    "text": "\"तुम्हें क्या लगता है, तुम मुझे न देखने का नाटक करके निकल जाओगे?\" उस अधेड़ उम्र के आदमी ने चेन गे के कंधों पर अपना हाथ कस कर रख दिया। \"आज तो बात करके ही रहेंगे। तुम पर पिछले दो महीने का किराया और बिजली पानी का बिल बाक़ी है।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0032.wav"
+  },
+  {
+    "idx": 33,
+    "block_idx": 25,
+    "cache_key": "c566514872a0143e57b318b0",
+    "duration_sec": 3.709,
+    "text": "ऊपर वाले मेरे पीछे पड़े हुए हैं कि पैसा वसूलो, तो अब हिसाब चुकाओ!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0033.wav"
+  },
+  {
+    "idx": 34,
+    "block_idx": 26,
+    "cache_key": "f341d96db9e17ebf9b09ac09",
+    "duration_sec": 8.941,
+    "text": "\"अंकल शू, ऐसा नहीं है कि मैं आपको पैसे देना नहीं चाहता, पर सच में अभी मेरे पास देने के लिए कुछ भी नहीं है। क्या आप प्लीज़ मुझे एक महीने की मोहलत और दे सकते हैं?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0034.wav"
+  },
+  {
+    "idx": 35,
+    "block_idx": 27,
+    "cache_key": "1ded0448df5691da6f75fd76",
+    "duration_sec": 2.567,
+    "text": "\"पिछले महीने भी तुमने बिल्कुल यही कहा था!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0035.wav"
+  },
+  {
+    "idx": 36,
+    "block_idx": 28,
+    "cache_key": "6e3fcbaf1eb76d3cf5425c2b",
+    "duration_sec": 5.881,
+    "text": "\"मैं प्रॉमिस करता हूँ, ये पक्का आख़िरी बार है!\" चेन गे ने पूरी ईमानदारी से अपनी छाती थपथपाते हुए वादा किया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0036.wav"
+  },
+  {
+    "idx": 37,
+    "block_idx": 29,
+    "cache_key": "a3d8347e96795243ae3eb861",
+    "duration_sec": 13.517,
+    "text": "\"लोग अब हॉन्टेड हाउसेज़ से आगे बढ़ चुके हैं। मेरी बात मानो, इतनी ज़िद करने से कोई फ़ायदा नहीं है।\" जब अंकल शू नाम के उस अधेड़ उम्र के आदमी ने चेन गे के हाथ में वो लेटर्स देखे, तो चेन गे के कंधों पर उनकी पकड़ धीरे धीरे ढीली पड़ गई।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0037.wav"
+  },
+  {
+    "idx": 38,
+    "block_idx": 29,
+    "cache_key": "5e400cc35ae287108cc1ca9e",
+    "duration_sec": 6.778,
+    "text": "\"तुम अभी इतने जवान हो; तुम किसी और करियर के साथ नई शुरुआत कर सकते हो, तो ख़ुद को इतनी तकलीफ़ क्यूँ दे रहे हो?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0038.wav"
+  },
+  {
+    "idx": 39,
+    "block_idx": 30,
+    "cache_key": "d7e344bd1d2cbe638bdd1a01",
+    "duration_sec": 5.76,
+    "text": "\"अंकल शू, मैं जानता हूँ आप मेरा भला ही चाहते हैं, पर मेरे लिए इस हॉन्टेड हाउस के मायने कुछ और हैं।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0039.wav"
+  },
+  {
+    "idx": 40,
+    "block_idx": 30,
+    "cache_key": "646a84b2118dccc4e18e4f0c",
+    "duration_sec": 9.109,
+    "text": "शायद मैं अभी भी अपने पेरेंट्स की आख़िरी निशानी को जाने देने के लिए तैयार नहीं हूँ,\" चेन गे ने अपनी आवाज़ धीमी करके कहा, जैसे उसे डर हो कि कहीं कोई और सुन न ले।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0040.wav"
+  },
+  {
+    "idx": 41,
+    "block_idx": 31,
+    "cache_key": "1f7a3031a3d0d2504fda24c1",
+    "duration_sec": 8.394,
+    "text": "अम्यूज़मेंट पार्क का मैनेजर होने के नाते, वो अधेड़ उम्र का आदमी चेन गे के पेरेंट्स के ग़ायब होने के बारे में जानता था। उन्होंने तुरंत जवाब नहीं दिया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0041.wav"
+  },
+  {
+    "idx": 42,
+    "block_idx": 31,
+    "cache_key": "c489cd2a97035ec91a5d11cf",
+    "duration_sec": 12.901,
+    "text": "कुछ सेकंड्स बाद, उन्होंने एक गहरी साँस छोड़ी और बोले, \"ठीक है, मैं समझ सकता हूँ तुम कैसा महसूस कर रहे हो। मैं तुम्हारी तरफ़ से मैनेजमेंट से बात करने की पूरी कोशिश करूँगा और देखूँगा कि क्या वो तुम्हें कुछ हफ़्ते और दे सकते हैं।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0042.wav"
+  },
+  {
+    "idx": 43,
+    "block_idx": 32,
+    "cache_key": "5a16e02eeaeb2d279e150147",
+    "duration_sec": 1.035,
+    "text": "\"थैंक यू, अंकल शू!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0043.wav"
+  },
+  {
+    "idx": 44,
+    "block_idx": 33,
+    "cache_key": "7340d7645de282984980f498",
+    "duration_sec": 6.626,
+    "text": "\"इतनी जल्दी थैंक यू मत बोलो, बेहतर होगा तुम टिकट सेल्स बढ़ाने का कोई तरीक़ा ढूँढो, वरना आख़िर में नतीजा वही निकलेगा।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0044.wav"
+  },
+  {
+    "idx": 45,
+    "block_idx": 34,
+    "cache_key": "44e03e1b9d6f63e086d95653",
+    "duration_sec": 10.478,
+    "text": "अम्यूज़मेंट पार्क मैनेजर को विदा करने के बाद, चेन गे वापस हॉन्टेड हाउस के अंदर आया और इक्विपमेंट चेक करने, सामान ठीक करने और सफ़ाई करने का अपना रोज़ का रूटीन शुरू कर दिया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0045.wav"
+  },
+  {
+    "idx": 46,
+    "block_idx": 35,
+    "cache_key": "b3fb96f2555671391a353baf",
+    "duration_sec": 4.445,
+    "text": "\"मेंटेनेंस रूम में नक़ली ख़ून लगभग ख़त्म हो गया है; मुझे नया स्टॉक ख़रीदना पड़ेगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0046.wav"
+  },
+  {
+    "idx": 47,
+    "block_idx": 36,
+    "cache_key": "6d87e389e47c42a3223d1036",
+    "duration_sec": 7.161,
+    "text": "\"अगर इस कॉरिडोर को एक तरफ़ से थोड़ा और टेढ़ा कर दिया जाए, तो विज़िटर्स को डराने के लिए एक बेहतर ब्लाइंड स्पॉट बन जाएगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0047.wav"
+  },
+  {
+    "idx": 48,
+    "block_idx": 37,
+    "cache_key": "dbb8ff250114369de4137964",
+    "duration_sec": 4.33,
+    "text": "\"ओह नो, ये पपेट तो पहले ही टूट चुका है; मुझे बाद में इसे रिपेयर करना पड़ेगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0048.wav"
+  },
+  {
+    "idx": 49,
+    "block_idx": 38,
+    "cache_key": "b1647911926951afde9406bf",
+    "duration_sec": 4.758,
+    "text": "\"साला! पिछले हफ़्ते मैंने यहाँ जो लाइटबल्ब लगाया था, उसको क्या हुआ? किसने चुरा लिया?!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0049.wav"
+  },
+  {
+    "idx": 50,
+    "block_idx": 39,
+    "cache_key": "6c3c166a84ee824239300146",
+    "duration_sec": 13.322,
+    "text": "बाहर वालों की नज़र में वो एक हॉन्टेड हाउस का मालिक था, एक जवान ऑन्ट्रप्रन्योर, पर सिर्फ़ चेन गे ही समझ सकता था कि एक हॉन्टेड हाउस को चलाने और सँभालने में कितनी मुश्किलें आती हैं। हॉन्टेड हाउसेज़ एक तरह का एंटरटेनमेंट होते थे।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0050.wav"
+  },
+  {
+    "idx": 51,
+    "block_idx": 39,
+    "cache_key": "a5d0ecbe2126a5bb8821daf4",
+    "duration_sec": 12.659,
+    "text": "एक डरावने माहौल में फँसे रहने पर इंसान का शरीर और दिमाग़ एकदम हाई अलर्ट पर रहते थे, और जब वो स्ट्रेस अचानक रिलीज़ होता था, तो एक अजीब सा सुकून और सैटिस्फ़ैक्शन मिलता था; ये किसी मसाज से कम नहीं था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0051.wav"
+  },
+  {
+    "idx": 52,
+    "block_idx": 40,
+    "cache_key": "1ab152e268623c21175bbc8e",
+    "duration_sec": 12.202,
+    "text": "साथ ही, ज़्यादातर हॉन्टेड हाउसेज़ एक ही तरह के ट्रिक्स पर चलते थे। किसी हॉन्टेड हाउस के लिए सबसे असरदार बिज़नेस तरीक़ा ये होता था कि वो मोबाइल हो, ताकि वो लगातार नए नए विज़िटर्स को अट्रैक्ट कर सके।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0052.wav"
+  },
+  {
+    "idx": 53,
+    "block_idx": 40,
+    "cache_key": "cd0915d164c25a260e276781",
+    "duration_sec": 11.166,
+    "text": "चेन गे के हॉन्टेड हाउस की तरह जो जगह एक ही ठिकाने पर टिकी हुई थी, उसे भीड़ खींचने के लिए ज़बरदस्त पॉप्युलैरिटी चाहिए होती थी, वरना ऐसे हॉन्टेड हाउसेज़ ज़्यादा लंबे समय तक टिक नहीं पाते थे।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0053.wav"
+  },
+  {
+    "idx": 54,
+    "block_idx": 40,
+    "cache_key": "029f740d4934a9b2535b7fb4",
+    "duration_sec": 4.289,
+    "text": "ये भी एक तरह का चमत्कार ही था कि वो अब तक इसे किसी तरह सँभाले हुए था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0054.wav"
+  },
+  {
+    "idx": 55,
+    "block_idx": 41,
+    "cache_key": "7105e5decc4ec63e0991e68b",
+    "duration_sec": 11.158,
+    "text": "टूटे हुए पपेट को घसीटते हुए, चेन गे मेंटेनेंस रूम के अंदर गया। उसने कॉलेज में टॉय डिज़ाइन की पढ़ाई की थी, और हॉन्टेड हाउस में लगी सारी मशीनरी और ट्रैप्स उसने ख़ुद डिज़ाइन और तैयार किए थे।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0055.wav"
+  },
+  {
+    "idx": 56,
+    "block_idx": 41,
+    "cache_key": "42be96b27a57fec6fcc86731",
+    "duration_sec": 5.795,
+    "text": "सिलाई करने और दोबारा पेंट करने का ये मेंटेनेंस का काम बड़ा ही बोरिंग और बार बार दोहराने वाला था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0056.wav"
+  },
+  {
+    "idx": 57,
+    "block_idx": 42,
+    "cache_key": "c2cf2a1f1438edab4497c2a8",
+    "duration_sec": 13.358,
+    "text": "\"अभी भी थोड़ा नक़ली ख़ून कम पड़ रहा है। अगर मुझे सही याद है, तो ऊपर ऐटिक में अभी भी थोड़ा स्टॉक रखा है।\" हॉन्टेड हाउस तीन फ़्लोर्स में बँटा हुआ था; पहला और दूसरा फ़्लोर डरावने सिनारियोज़ के लिए थे, जबकि तीसरा फ़्लोर एक स्टोररूम था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0057.wav"
+  },
+  {
+    "idx": 58,
+    "block_idx": 43,
+    "cache_key": "508c678d9a5180342538c872",
+    "duration_sec": 12.249,
+    "text": "लकड़ी के दरवाज़े को धक्का देकर खोलने पर, लकड़ी के बुरादे और धूल के धुंधलके के पीछे, वहाँ कई तरह का सामान और बेकार पड़ा मटीरियल रखा हुआ था जो चेन गे के पेरेंट्स ने तब छोड़ा था जब वो हॉन्टेड हाउस चलाते थे।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0058.wav"
+  },
+  {
+    "idx": 59,
+    "block_idx": 44,
+    "cache_key": "f578f540b96bfcd5c36d8a3d",
+    "duration_sec": 5.719,
+    "text": "अपने बीते हुए कल का सामना न करना पड़े, इसलिए चेन गे इस जगह पर शायद ही कभी ऊपर आता था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0059.wav"
+  },
+  {
+    "idx": 60,
+    "block_idx": 45,
+    "cache_key": "181819b805c778d921e307b0",
+    "duration_sec": 2.528,
+    "text": "\"अब सोचता हूँ तो लगभग आधा साल बीत ही चुका है।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0060.wav"
+  },
+  {
+    "idx": 61,
+    "block_idx": 46,
+    "cache_key": "07fd4d17a33b3e3252882d76",
+    "duration_sec": 12.247,
+    "text": "वहाँ रखे अलग अलग इक्विपमेंट्स को देखकर चेन गे को अपना बचपन याद आ गया। उस वक़्त उसका परिवार एक मोबाइल हॉन्टेड हाउस चलाता था, इसलिए उसे अपने पेरेंट्स के साथ पूरे देश में घूमने का मौक़ा मिला था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0061.wav"
+  },
+  {
+    "idx": 62,
+    "block_idx": 46,
+    "cache_key": "001244468fc7aea9b376352e",
+    "duration_sec": 9.977,
+    "text": "जब दोनों बड़े काम में बिज़ी होते थे, तो वो चेन गे को बैकस्टेज उन अलग अलग भूतों के साथ अकेला छोड़ देते थे, इसीलिए चेन गे की ये ग़ैर मामूली हिम्मत बचपन से ही मज़बूत हो गई थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0062.wav"
+  },
+  {
+    "idx": 63,
+    "block_idx": 47,
+    "cache_key": "3f691c7ce33f87b583abffd4",
+    "duration_sec": 8.142,
+    "text": "आख़िर, जब उसकी उम्र के बाक़ी दोस्त ब्लॉक्स और पज़ल्स से खेलते थे, तब वो एक नक़ली इंसानी सिर हाथ में लेकर इधर उधर भागता रहता था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0063.wav"
+  },
+  {
+    "idx": 64,
+    "block_idx": 48,
+    "cache_key": "24f43bc6de0962eafb5748c1",
+    "duration_sec": 1.553,
+    "text": "\"ये सब कितनी क़ीमती यादें हैं।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0064.wav"
+  },
+  {
+    "idx": 65,
+    "block_idx": 49,
+    "cache_key": "7e767eb7709bf76848134ac8",
+    "duration_sec": 12.454,
+    "text": "चेन गे बिना किसी मक़सद के इधर उधर टहलते हुए आख़िरकार उस लकड़ी के बॉक्स के पास आ रुका जिसमें उसके पेरेंट्स की बची हुई कुछ निशानियाँ रखी थीं। उसके अंदर एक काला सेल फ़ोन और एक अजीब सी रफ़ लुकिंग डॉल रखी थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0065.wav"
+  },
+  {
+    "idx": 66,
+    "block_idx": 49,
+    "cache_key": "3736f5aefd13f44124edf959",
+    "duration_sec": 6.064,
+    "text": "वो डॉल वो पहला खिलौना था जो चेन गे ने बचपन में ख़ुद बनाया था, लेकिन उसे उस फ़ोन के बारे में कुछ भी याद नहीं था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0066.wav"
+  },
+  {
+    "idx": 67,
+    "block_idx": 49,
+    "cache_key": "2a173c23e88b73f78fe5cd04",
+    "duration_sec": 8.933,
+    "text": "ये दोनों चीज़ें शहर से दूर गाँव के एक वीरान हॉस्पिटल में मिली थीं, और चेन गे के पेरेंट्स आधी रात को वहाँ क्यूँ गए थे, इसका जवाब तो पुलिस भी उसे नहीं दे पाई थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0067.wav"
+  },
+  {
+    "idx": 68,
+    "block_idx": 50,
+    "cache_key": "43de1a89fb423467a5559cda",
+    "duration_sec": 9.046,
+    "text": "\"आप दोनों कहाँ हो?\" चेन गे ने वो डॉल उठाई और उसके गोलू मोलू गालों को प्यार से दबाया। फिर एक ठंडी साँस लेकर उसने ख़ुद से कहा, \"बेहतर होगा मैं वो नक़ली ख़ून ढूँढ लूँ।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0068.wav"
+  },
+  {
+    "idx": 69,
+    "block_idx": 50,
+    "cache_key": "677de57f079cfec37e9e8cd1",
+    "duration_sec": 5.712,
+    "text": "अगर मैं इस ऑफ़ सीज़न में नहीं टिक पाया, तो मुझे सच में इस हॉन्टेड हाउस को अलविदा कहना पड़ेगा।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0069.wav"
+  },
+  {
+    "idx": 70,
+    "block_idx": 51,
+    "cache_key": "1adee8de640aed7a738336ea",
+    "duration_sec": 8.949,
+    "text": "चेन गे अपने आप से ही बात कर रहा था, लेकिन जैसे ही उसने ये कहा, उस बॉक्स में चुपचाप पड़ा वो ब्लैक फ़ोन अचानक एक हल्की, ठंडी रोशनी के साथ जल उठा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0070.wav"
+  },
+  {
+    "idx": 71,
+    "block_idx": 52,
+    "cache_key": "73ec2b638e27e635b9a3a7c6",
+    "duration_sec": 13.296,
+    "text": "\"ये क्या हो रहा है? कोई डार्क टेक्नोलॉजी है या सुपरनैचरल फ़ेनॉमेनॉन?\" अगर ऐसा किसी और के साथ हुआ होता, तो अब तक वो जान बचाकर चीख़ता चिल्लाता हुआ बाहर भाग गया होता, लेकिन उसके मुक़ाबले चेन गे का रिएक्शन कहीं ज़्यादा शांत था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0071.wav"
+  },
+  {
+    "idx": 72,
+    "block_idx": 52,
+    "cache_key": "d5b9279758163c17a02de470",
+    "duration_sec": 3.01,
+    "text": "उसने फ़ोन उठाया और उसे पास से ग़ौर से देखने लगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0072.wav"
+  },
+  {
+    "idx": 73,
+    "block_idx": 53,
+    "cache_key": "cb546a7dc89f012fb14b5900",
+    "duration_sec": 7.71,
+    "text": "\"ये तो बड़ा अजीब है। पहले मैंने इस फ़ोन को सौ से भी ज़्यादा बार खोलने की कोशिश की थी, पर ये चलता ही नहीं था, तो आज ये अपने आप कैसे ऑन हो गया?",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0073.wav"
+  },
+  {
+    "idx": 74,
+    "block_idx": 53,
+    "cache_key": "6597b7b9f36ffd14a0961bdf",
+    "duration_sec": 8.21,
+    "text": "ये फ़ोन वहीं मिला था जहाँ मेरे पेरेंट्स ग़ायब हुए थे, तो क्या उन्हें पता चल गया है कि मैं मुश्किल में हूँ और वो मेरी मदद के लिए मुझसे कॉन्टैक्ट कर रहे हैं?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0074.wav"
+  },
+  {
+    "idx": 75,
+    "block_idx": 54,
+    "cache_key": "e203ef747ed92989bf17e8f0",
+    "duration_sec": 8.789,
+    "text": "चेन गे ने फ़ोन को स्वाइप करके खोला, और काले बैकग्राउंड वाले फ़्रंट पेज पर सिर्फ़ एक ही ऐप दिख रहा था। उसके आइकॉन की शक्ल एक हॉन्टेड हाउस जैसी थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0075.wav"
+  },
+  {
+    "idx": 76,
+    "block_idx": 55,
+    "cache_key": "e1afc94fe74a8c95a6a5f19a",
+    "duration_sec": 5.271,
+    "text": "\"रुको... ये तो बहुत देखा हुआ लग रहा है, बिल्कुल मेरे अपने हॉन्टेड हाउस के फ़्रंट एंट्रेंस जैसा!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0076.wav"
+  },
+  {
+    "idx": 77,
+    "block_idx": 56,
+    "cache_key": "e0944e17aba6c2e87b65e6b9",
+    "duration_sec": 11.563,
+    "text": "माथे पर शिकन डालते हुए चेन गे ने उस ऐप पर क्लिक करके उसे खोला, और स्क्रीन पर ऐसे अक्षरों की एक लाइन उभरी जो देखने में ख़ून से लिखी लग रही थी: क्या तुम मानते हो कि इस दुनिया में भूत होते हैं?",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0077.wav"
+  },
+  {
+    "idx": 78,
+    "block_idx": 57,
+    "cache_key": "a75c141d2c746a265275b592",
+    "duration_sec": 7.459,
+    "text": "ये एक मेटाफ़िज़िकल और फ़िलॉसॉफ़िकल सवाल था; चेन गे जैसे एक इंजीनियरिंग स्टूडेंट के लिए इसका जवाब देना लगभग नामुमकिन था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0078.wav"
+  },
+  {
+    "idx": 79,
+    "block_idx": 58,
+    "cache_key": "4d47fb689588612739d18454",
+    "duration_sec": 5.884,
+    "text": "\"होने तो चाहिए,\" चेन गे ने धीरे से बुदबुदाया, और कुछ ही सेकंड्स बाद स्क्रीन पर एक नया सेंटेंस उभर आया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0079.wav"
+  },
+  {
+    "idx": 80,
+    "block_idx": 59,
+    "cache_key": "17fc3086b7db86eee6dea315",
+    "duration_sec": 8.14,
+    "text": "\"जो तुम मानते हो, वही इसका जवाब है। इस पल से, तुम ऑफ़िशियली इस हॉन्टेड हाउस के नए मालिक बन चुके हो। बेशक, ये कोई जश्न मनाने वाली बात नहीं है।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0080.wav"
+  },
+  {
+    "idx": 81,
+    "block_idx": 59,
+    "cache_key": "4f1642c0ac641f3c29c36f31",
+    "duration_sec": 8.643,
+    "text": "ट्यूटोरियल्स ख़त्म होने से पहले, मेरी आख़िरी सलाह ध्यान से सुन लो: ख़ुदकुशी करना सबसे बड़ी कायरता है, और अपनी तरफ़ से ज़िंदा बचने की पूरी कोशिश करना!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0081.wav"
+  },
+  {
+    "idx": 82,
+    "block_idx": 60,
+    "cache_key": "4886439d435aff6e95c7f608",
+    "duration_sec": 5.028,
+    "text": "\"ये क्या और कैसी बातें हैं? लेकिन ये भारी भरकम बोलने का अंदाज़ बिल्कुल मेरे पापा से मिलता है।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0082.wav"
+  },
+  {
+    "idx": 83,
+    "block_idx": 61,
+    "cache_key": "c4d57e61a84ed70d8be1e562",
+    "duration_sec": 3.727,
+    "text": "चेन गे ने ऐप पर दोबारा क्लिक किया, और एक नई विंडो खुल गई।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0083.wav"
+  },
+  {
+    "idx": 84,
+    "block_idx": 62,
+    "cache_key": "c7c25d99b7d204ec70c15f1c",
+    "duration_sec": 1.701,
+    "text": "स्क्रीन पर कुछ इस तरह लिखा था:",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0084.wav"
+  },
+  {
+    "idx": 85,
+    "block_idx": 63,
+    "cache_key": "ded1c404764091a5871d1eb0",
+    "duration_sec": 2.129,
+    "text": "वेस्टर्न ज्यूज्यांग हॉन्टेड हाउस",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0085.wav"
+  },
+  {
+    "idx": 86,
+    "block_idx": 64,
+    "cache_key": "c9d195fda531003e89ca722b",
+    "duration_sec": 1.838,
+    "text": "स्टेटस: बंद होने की कगार पर",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0086.wav"
+  },
+  {
+    "idx": 87,
+    "block_idx": 65,
+    "cache_key": "b5a141bbc614b9f78e2ccdcc",
+    "duration_sec": 1.343,
+    "text": "गुड रेप्युटेशन: ज़ीरो",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0087.wav"
+  },
+  {
+    "idx": 88,
+    "block_idx": 66,
+    "cache_key": "c74b4fd663c3c7300822e7ea",
+    "duration_sec": 1.38,
+    "text": "डेली विज़िटर नंबर: चार",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0088.wav"
+  },
+  {
+    "idx": 89,
+    "block_idx": 67,
+    "cache_key": "2ef62de81814df95abfd8697",
+    "duration_sec": 1.528,
+    "text": "मंथली विज़िटर नंबर: दस",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0089.wav"
+  },
+  {
+    "idx": 90,
+    "block_idx": 68,
+    "cache_key": "c51bb2ce7d1bd0745c9668b3",
+    "duration_sec": 2.232,
+    "text": "मेरी घोस्ट्स और गूल्स की टीम: कोई नहीं",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0090.wav"
+  },
+  {
+    "idx": 91,
+    "block_idx": 69,
+    "cache_key": "29d39a2f75738520d752144c",
+    "duration_sec": 1.531,
+    "text": "मेरा आइटम स्टोरेज: कुछ नहीं",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0091.wav"
+  },
+  {
+    "idx": 92,
+    "block_idx": 70,
+    "cache_key": "7a484cd5bf190aa3360e8147",
+    "duration_sec": 1.618,
+    "text": "अनलॉक्ड अचीवमेंट: कोई नहीं",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0092.wav"
+  },
+  {
+    "idx": 93,
+    "block_idx": 71,
+    "cache_key": "604b3762305d9a03f31569db",
+    "duration_sec": 2.074,
+    "text": "अभी अवेलेबल सिनारियोज़ (सेट पीसेज़):",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0093.wav"
+  },
+  {
+    "idx": 94,
+    "block_idx": 72,
+    "cache_key": "c6acdb6218f1b2b24308f07d",
+    "duration_sec": 8.181,
+    "text": "नाइट ऑफ़ द लिविंग डेड, बेहद घटिया प्रॉप्स, अनट्रेन्ड ऐक्टर्स, और प्लॉट में न कोई ढंग की कहानी है न कोई लॉजिक। स्क्रीम फ़ैक्टर: शून्य स्टार",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0094.wav"
+  },
+  {
+    "idx": 95,
+    "block_idx": 73,
+    "cache_key": "b6c9ca4f14424f825f878bc7",
+    "duration_sec": 11.18,
+    "text": "मिंगहुन (नेदर वर्ल्ड मैरिज), जीते जी इस दुनिया में एक दूसरे से बिछड़ा हुआ जोड़ा, जो अब उस पार की दुनिया में हमेशा के लिए एक बंधन में बंध गया है; एक ही क़ब्र बाँटते हुए, मौत में अपनी ख़ुशी ढूँढ रहा है।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0095.wav"
+  },
+  {
+    "idx": 96,
+    "block_idx": 73,
+    "cache_key": "256f337459c61c6fbf3fca78",
+    "duration_sec": 2.275,
+    "text": "स्क्रीम फ़ैक्टर: ज़ीरो पॉइंट फ़ाइव स्टार्स",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0096.wav"
+  },
+  {
+    "idx": 97,
+    "block_idx": 74,
+    "cache_key": "3a8960eb22fe4b2fc87d6343",
+    "duration_sec": 1.605,
+    "text": "अनलॉक होने वाले सिनारियोज़:",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0097.wav"
+  },
+  {
+    "idx": 98,
+    "block_idx": 75,
+    "cache_key": "855cae638a3472cb16087349",
+    "duration_sec": 11.783,
+    "text": "मर्डर बाय मिडनाइट, एक ख़तरनाक पागल मरीज़ एक टूटे फूटे अपार्टमेंट में भटक रहा है। हाथों की जगह कैंची और हथौड़ा लिए, वो बिल्कुल तुम्हारे कमरे के बाहर ही घूम रहा है। स्क्रीम फ़ैक्टर: एक स्टार",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0098.wav"
+  },
+  {
+    "idx": 99,
+    "block_idx": 76,
+    "cache_key": "d36fd82b656294d055c20483",
+    "duration_sec": 12.962,
+    "text": "द थर्ड सिक हॉल, इस वीरान हॉस्पिटल की बिल्डिंग से हर रात अजीब ओ ग़रीब आवाज़ें आती हैं जिन्हें समझा नहीं जा सकता। एक न्यूज़पेपर रिपोर्टर होने के नाते, तुम्हें इस काले राज़ की तह तक पहुँचना है। स्क्रीम फ़ैक्टर: तीन स्टार्स",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0099.wav"
+  },
+  {
+    "idx": 100,
+    "block_idx": 77,
+    "cache_key": "6c7f5453d165d2a860634dcf",
+    "duration_sec": 10.685,
+    "text": "द हॉन्टेड हर्स, ताबूत ले जाने वाली हर्स के साथ निकलने के बाद, अगर तुम एक घंटे के अंदर भाग नहीं पाए, तो तुम हमेशा के लिए इस हर्स के अंदर ही रह जाओगे। स्क्रीम फ़ैक्टर: दो स्टार्स",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0100.wav"
+  },
+  {
+    "idx": 101,
+    "block_idx": 78,
+    "cache_key": "e4da729ba1689bdc92af71c8",
+    "duration_sec": 8.914,
+    "text": "डेली मिशन: और भी डरावने सिनारियोज़ अनलॉक करने के लिए हॉन्टेड हाउस के दिए हुए डेली मिशंस पूरे करो। रिवॉर्ड्स मिशन की डिफ़िकल्टी के हिसाब से मिलेंगे।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0101.wav"
+  },
+  {
+    "idx": 102,
+    "block_idx": 79,
+    "cache_key": "6b954fe3c1b387fb05f699ce",
+    "duration_sec": 12.687,
+    "text": "हॉन्टेड हाउस एक्सपैंशन की शर्तें: मंथली विज़िटर नंबर्स एक सौ से ज़्यादा होने चाहिए। गुड रेप्युटेशन साठ परसेंट से ऊपर होनी चाहिए। (तीन एक्सपैंशंस के बाद, हॉन्टेड हाउस अपग्रेड होकर द शिवरिंग मेज़ बन जाएगा।)",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0102.wav"
+  },
+  {
+    "idx": 103,
+    "block_idx": 80,
+    "cache_key": "64efbb9ab136ac200f2158fd",
+    "duration_sec": 13.48,
+    "text": "हॉन्टेड व्हील ऑफ़ मिसफ़ॉर्च्यून (इस व्हील को घुमाने के लिए हॉन्टेड हाउस के विज़िटर्स से मिले फ़्राइट पॉइंट्स ख़र्च करो): ज़िंदगी और मौत का फ़ैसला कभी इंसान के हाथ में नहीं होता; क़िस्मत और बदक़िस्मती में बस एक इंच का फ़ासला होता है।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0103.wav"
+  },
+  {
+    "idx": 104,
+    "block_idx": 80,
+    "cache_key": "6abbee907dfac9e51d7df592",
+    "duration_sec": 5.856,
+    "text": "यहाँ तुम्हारी उम्र बढ़ाने वाले स्पिरिट फ़्रूट्स भी हैं और नफ़रत से भरे हुए बेलफ़ुल स्पेक्टर्स भी!",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0104.wav"
+  },
+  {
+    "idx": 105,
+    "block_idx": 81,
+    "cache_key": "f2594973af4fbe219bc15a65",
+    "duration_sec": 2.072,
+    "text": "बाक़ी फ़ंक्शंस: अभी अनलॉक होने बाक़ी हैं",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0105.wav"
+  }
+]

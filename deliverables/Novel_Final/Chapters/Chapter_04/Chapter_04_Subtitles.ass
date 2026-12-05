@@ -1,0 +1,53 @@
+[Script Info]
+Title: My House of Horrors - Chapter 4
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,34,&H00FFFFFF,&H000000FF,&H00141414,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1.2,2,120,120,52,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.86,Default,,0,0,0,,Chapter 4: Surprise Reward
+Dialogue: 0,0:00:02.46,0:00:14.68,Default,,0,0,0,,A freezing draft brushed across Chen Ge's cheek as
+Dialogue: 0,0:00:14.68,0:00:28.27,Default,,0,0,0,,cubicle doors creaked and ceiling\Nwater dripped onto wet tiles.
+Dialogue: 0,0:00:28.65,0:00:39.17,Default,,0,0,0,,Every noise amplified in the silence, yet steady-nerved
+Dialogue: 0,0:00:39.17,0:00:51.01,Default,,0,0,0,,Chen Ge cleared his mind and focused on counting.
+Dialogue: 0,0:00:51.39,0:01:26.83,Default,,0,0,0,,Twenty minutes passed; the air turned freezing cold, and\NChen Ge clenched his fists tight to keep himself calm.
+Dialogue: 0,0:01:27.21,0:01:33.40,Default,,0,0,0,,With five minutes left, the candle went out—and
+Dialogue: 0,0:01:33.40,0:01:40.36,Default,,0,0,0,,another presence in the dark began calling his name.
+Dialogue: 0,0:01:40.74,0:01:51.63,Default,,0,0,0,,"Chen Ge..." An urgent voice called from just outside
+Dialogue: 0,0:01:51.63,0:02:02.52,Default,,0,0,0,,the door—tempting him to break the rules and look.
+Dialogue: 0,0:02:02.90,0:02:32.90,Default,,0,0,0,,"I'm the one playing—why do you sound so\Ndesperate? Clearly a trap!" he thought skeptically.
+Dialogue: 0,0:02:33.28,0:02:38.61,Default,,0,0,0,,During the final three minutes,\Nshrill scratching and gnawing
+Dialogue: 0,0:02:38.61,0:02:44.52,Default,,0,0,0,,echoed against the door as if it might burst open.
+Dialogue: 0,0:02:44.90,0:02:52.25,Default,,0,0,0,,1,800 seconds passed and silence returned.
+Dialogue: 0,0:02:52.25,0:03:08.17,Default,,0,0,0,,Counting an extra three hundred for\Nsafety, Chen Ge slowly opened his eyes.
+Dialogue: 0,0:03:08.55,0:03:21.40,Default,,0,0,0,,Clicking on his flashlight, Chen Ge froze—the
+Dialogue: 0,0:03:21.40,0:03:36.08,Default,,0,0,0,,mirror was spiderwebbed with\Ncracks, multiplying his reflection.
+Dialogue: 0,0:03:36.64,0:03:47.83,Default,,0,0,0,,Worse still—leaning against the cracked mirror sat his
+Dialogue: 0,0:03:47.83,0:04:00.42,Default,,0,0,0,,childhood patchwork doll, as if\Nholding something back inside!
+Dialogue: 0,0:04:00.80,0:04:13.60,Default,,0,0,0,,"The door was locked—how did you get inside and move on
+Dialogue: 0,0:04:13.60,0:04:26.40,Default,,0,0,0,,your own?!" His worldview\Nshattered as he stared at the doll.
+Dialogue: 0,0:04:26.78,0:04:35.02,Default,,0,0,0,,Feeling its button eyes tracking him, Chen Ge edged
+Dialogue: 0,0:04:35.02,0:04:43.26,Default,,0,0,0,,carefully past the doll to grab his recording phone.
+Dialogue: 0,0:04:43.64,0:04:53.19,Default,,0,0,0,,He duplicated the file and hit\Nplay: flickering candlelight
+Dialogue: 0,0:04:53.19,0:05:02.73,Default,,0,0,0,,showed cautious Chen Ge—and his\Neerily relaxed mirror double.
+Dialogue: 0,0:05:03.11,0:05:16.32,Default,,0,0,0,,At eleven minutes, the cubicle door swung visibly in
+Dialogue: 0,0:05:16.32,0:05:31.00,Default,,0,0,0,,the footage before static white\Nnoise tore through the frame.
+Dialogue: 0,0:05:31.38,0:05:44.37,Default,,0,0,0,,At 25 minutes on video, though\Nhe swore he hadn't moved, his
+Dialogue: 0,0:05:44.37,0:05:57.36,Default,,0,0,0,,body bent 70 degrees forward until\Nhis nose nearly touched the glass.
+Dialogue: 0,0:05:57.74,0:06:09.23,Default,,0,0,0,,Spidery cracks erupted—and the Chen Ge inside the
+Dialogue: 0,0:06:09.23,0:06:20.71,Default,,0,0,0,,mirror grinned wickedly, slamming\Nwildly against the glass!
+Dialogue: 0,0:06:21.09,0:06:31.55,Default,,0,0,0,,"Did you stop it and save me?
+Dialogue: 0,0:06:31.55,0:06:53.94,Default,,0,0,0,,Do you know what happened to my parents?"\NThe doll stayed silent, button eyes gleaming.
+Dialogue: 0,0:06:54.32,0:07:00.86,Default,,0,0,0,,Too wary to step outside the scratched door, he crouched
+Dialogue: 0,0:07:00.86,0:07:07.40,Default,,0,0,0,,beneath the window cradling\Nthe doll and checked his phone.
+Dialogue: 0,0:07:07.78,0:07:31.54,Default,,0,0,0,,Mission complete! Reward: Elementary Skill—Mortician's\NMake-up, breathing everlasting beauty into death visages.
+Dialogue: 0,0:07:31.92,0:07:51.74,Default,,0,0,0,,Unlocked title 'Newcomer at Nightmare Town'\Nand Trial Mission 'Murder by Midnight'—with
+Dialogue: 0,0:07:51.74,0:08:11.55,Default,,0,0,0,,real mortician make-up, his actors and\Nprops would finally feel terrifyingly real!

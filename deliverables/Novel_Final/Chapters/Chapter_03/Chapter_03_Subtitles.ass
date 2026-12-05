@@ -1,0 +1,59 @@
+[Script Info]
+Title: My House of Horrors - Chapter 3
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,34,&H00FFFFFF,&H000000FF,&H00141414,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1.2,2,120,120,52,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.66,Default,,0,0,0,,Chapter 3: Nightmare Mission
+Dialogue: 0,0:00:02.26,0:00:07.78,Default,,0,0,0,,"Not fully convinced ghosts exist?
+Dialogue: 0,0:00:07.78,0:00:21.01,Default,,0,0,0,,Let's play a little game—the truth\Nappears when you open your eyes."
+Dialogue: 0,0:00:21.39,0:00:31.14,Default,,0,0,0,,Exhausted from hours of fixing mannequins, Chen Ge
+Dialogue: 0,0:00:31.14,0:00:42.12,Default,,0,0,0,,toyed with his phone as curiosity quietly took root.
+Dialogue: 0,0:00:42.50,0:01:00.70,Default,,0,0,0,,The Haunted House would fold if it\Ncouldn't survive the off-season;
+Dialogue: 0,0:01:00.70,0:01:12.28,Default,,0,0,0,,Nightmare Missions offered his only real lifeline.
+Dialogue: 0,0:01:12.66,0:01:22.95,Default,,0,0,0,,"Why wait?" Chen Ge tapped "Yes" to accept
+Dialogue: 0,0:01:22.95,0:01:34.53,Default,,0,0,0,,the Nightmare Mission, and the\Ntrue instructions flashed onscreen.
+Dialogue: 0,0:01:34.91,0:01:41.26,Default,,0,0,0,,"Another You in the Mirror":\Nenter the bathroom alone at 2:04
+Dialogue: 0,0:01:41.26,0:01:48.19,Default,,0,0,0,,AM, turn off the lights, and\Nlight a candle before the mirror.
+Dialogue: 0,0:01:48.19,0:02:01.47,Default,,0,0,0,,"Close your eyes, focus, and begin\Nslowly chanting your own name."
+Dialogue: 0,0:02:01.85,0:02:12.76,Default,,0,0,0,,Unfamiliar mirror faces, hidden\Neyes, or dripping blood—keep
+Dialogue: 0,0:02:12.76,0:02:25.03,Default,,0,0,0,,your eyes shut silently for thirty minutes to succeed.
+Dialogue: 0,0:02:25.41,0:02:33.59,Default,,0,0,0,,Chen Ge's heart twinged with dread: "Could there\Nreally be a world hidden from ordinary eyes?"
+Dialogue: 0,0:02:33.97,0:02:46.59,Default,,0,0,0,,With time left before 2:04 AM, Chen Ge
+Dialogue: 0,0:02:46.59,0:03:00.78,Default,,0,0,0,,searched online—only to find cursed\Nstories and missing-person accounts.
+Dialogue: 0,0:03:01.16,0:03:13.16,Default,,0,0,0,,Instead of panicking, the Haunted House boss
+Dialogue: 0,0:03:13.16,0:03:26.88,Default,,0,0,0,,grew excited—midnight horror\Ninspiration inside his own building!
+Dialogue: 0,0:03:27.44,0:03:34.59,Default,,0,0,0,,He checked his battery, intending to record the
+Dialogue: 0,0:03:34.59,0:03:42.63,Default,,0,0,0,,entire ritual—both as backup and\Npotential Haunted House inspiration.
+Dialogue: 0,0:03:43.19,0:03:48.60,Default,,0,0,0,,At 2:00 AM sharp, he gathered a candle
+Dialogue: 0,0:03:48.60,0:03:54.69,Default,,0,0,0,,and lighter and headed quietly\Ntoward the first-floor bathroom.
+Dialogue: 0,0:03:55.07,0:04:08.00,Default,,0,0,0,,He deliberately chose the\Nfirst-floor bathroom—if real danger
+Dialogue: 0,0:04:08.00,0:04:20.92,Default,,0,0,0,,struck, he could leap straight out the window.
+Dialogue: 0,0:04:21.30,0:04:38.88,Default,,0,0,0,,Cramped darkness, mirrors, and cisterns—the game used
+Dialogue: 0,0:04:38.88,0:04:56.46,Default,,0,0,0,,mundane everyday objects to magnify human fear.
+Dialogue: 0,0:04:56.84,0:05:09.17,Default,,0,0,0,,"Real terror heightens inner\Nanxiety." Chen Ge took a breath
+Dialogue: 0,0:05:09.17,0:05:22.72,Default,,0,0,0,,and started recording—hoping the video\Nwould hold clues if anything happened.
+Dialogue: 0,0:05:23.10,0:05:27.36,Default,,0,0,0,,He propped the phone beside the cistern, adjusting
+Dialogue: 0,0:05:27.36,0:05:32.16,Default,,0,0,0,,its angle to capture both himself and the mirror.
+Dialogue: 0,0:05:32.54,0:05:40.82,Default,,0,0,0,,"2:01 AM—three minutes left."\NWaiting in dead silence amplified
+Dialogue: 0,0:05:40.82,0:05:49.10,Default,,0,0,0,,every sound as Chen Ge's heart began to race.
+Dialogue: 0,0:05:49.48,0:05:55.06,Default,,0,0,0,,At 2:04 AM, he switched off his flashlight, lit the
+Dialogue: 0,0:05:55.06,0:06:00.63,Default,,0,0,0,,candle, and set it directly\Nbetween himself and the mirror.
+Dialogue: 0,0:06:01.01,0:06:08.33,Default,,0,0,0,,The flickering candle became the room's sole light—a
+Dialogue: 0,0:06:08.33,0:06:16.58,Default,,0,0,0,,beacon between reality and\Nwhatever lurked inside the mirror.
+Dialogue: 0,0:06:16.96,0:06:22.73,Default,,0,0,0,,Staring at his reflection in the mirror, an uncanny\Nuneasiness washed over him. "Has the game begun?"
+Dialogue: 0,0:06:23.11,0:06:30.57,Default,,0,0,0,,He bowed his head, shut his eyes, and began\Nchanting softly: "Chen Ge, Chen Ge, Chen Ge..."
+Dialogue: 0,0:06:31.13,0:06:48.81,Default,,0,0,0,,Spacing three seconds between every chant, he counted
+Dialogue: 0,0:06:48.81,0:07:06.48,Default,,0,0,0,,down thirty minutes—never daring to open his eyes.
+Dialogue: 0,0:07:06.86,0:07:24.96,Default,,0,0,0,,Standing alone before a candlelit mirror at 2 AM
+Dialogue: 0,0:07:24.96,0:07:43.06,Default,,0,0,0,,was psychological torture—safe\Nonly while his eyes stayed shut.
+Dialogue: 0,0:07:43.44,0:07:49.10,Default,,0,0,0,,Easier said than done—ten minutes into the\Nritual, something in the dark truly began to stir.

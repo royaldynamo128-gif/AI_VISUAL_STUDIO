@@ -8,7 +8,7 @@ from pathlib import Path
 from PIL import Image
 
 from ai_visual_studio.audio_aligner import AudioAligner, write_english_ass
-from ai_visual_studio.character_memory import CharacterMemory
+from ai_visual_studio.character_memory import CharacterMemory, load_universal_expressions
 from ai_visual_studio.config import NovelConfig, StudioConfig
 from ai_visual_studio.consistency_validator import ConsistencyValidator
 from ai_visual_studio.prompt_engine import PromptEngine
@@ -45,9 +45,10 @@ def test_prompt_engine_never_uses_bare_name_only() -> None:
     res = engine.compose_scene_prompt(scene, chapter_num=3)
     assert "Chen Ge" in res.positive
     assert "jet black" in res.positive
-    assert "dark-fantasy anime" in res.positive
+    assert "anime illustration with subtle painterly" in res.positive
     assert "cracked wall mirror" in res.positive
-    assert "childish" in res.negative
+    assert "chibi" in res.negative and "photorealistic" in res.negative
+    assert "selected_universal_expressions" in engine.memory.get_character("main_character_001").raw["personality_and_expressions"]
 
 
 def test_storyboard_and_audio_alignment_chapter_1() -> None:
@@ -170,3 +171,30 @@ def test_character_extractor_and_anti_duplication_prompt(tmp_path: Path) -> None
     assert "over-the-shoulder" not in dres.positive.lower()
     assert "stay at the dorm" not in dres.positive.lower()
     assert "i hate to say it" not in dres.positive.lower()
+
+
+def test_universal_expressions_and_ten_character_roster() -> None:
+    studio = StudioConfig()
+    mem = CharacterMemory(studio)
+    expected_ids = ["main_character_001", *(f"supporting_character_00{i}" for i in range(1, 10))]
+    actual_ids = [c.character_id for c in mem.list_characters()]
+    assert sorted(actual_ids) == sorted(expected_ids)
+
+    for cid in expected_ids:
+        char = mem.get_character(cid)
+        assert char.novel == "my_house_of_horrors"
+        assert (char.directory / "master_origin.png").exists()
+        assert (char.directory / "master_sheet.png").exists()
+        assert (char.directory / "hands" / "hands_and_props.png").exists()
+        assert char.selected_expressions()
+
+    # Episode-specific Ch1 bloodstain/zombie marks must not bleed onto casual_daily turnarounds
+    xu_casual = mem.get_character("supporting_character_001").build_visual_descriptor(outfit_id="casual_daily")
+    assert "bloodstain" not in xu_casual.lower()
+
+    exprs = load_universal_expressions(studio)
+    assert len(exprs) >= 11
+    for req_expr in ("neutral", "happy", "angry", "sad", "shocked", "embarrassed", "fearful", "confident", "sarcastic", "painful", "serious"):
+        assert req_expr in exprs
+    assert (studio.characters_dir / "universal_expressions" / "universal_expressions_male_board.png").exists()
+    assert (studio.characters_dir / "universal_expressions" / "universal_expressions_female_board.png").exists()

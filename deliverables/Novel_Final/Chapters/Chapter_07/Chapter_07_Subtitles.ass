@@ -1,0 +1,45 @@
+[Script Info]
+Title: My House of Horrors - Chapter 7
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,34,&H00FFFFFF,&H000000FF,&H00141414,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1.2,2,120,120,52,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:16.38,Default,,0,0,0,,Chapter 7: Ghost Marriage. The angry crowd\Nlingered outside, refusing to step past the gate.
+Dialogue: 0,0:00:16.94,0:00:56.45,Default,,0,0,0,,"Nobody dares try? Check the reviews—all of them say\Nit's not scary, just a pretty ghost actress inside."
+Dialogue: 0,0:00:57.01,0:01:12.02,Default,,0,0,0,,A bushy-browed student stepped\Nforth boasting: "I've seen
+Dialogue: 0,0:01:12.02,0:01:27.03,Default,,0,0,0,,plenty of human carcasses—scared of a Haunted House?"
+Dialogue: 0,0:01:27.59,0:01:41.82,Default,,0,0,0,,"He's not lying—facing cadavers\Nis our daily work." A tall,
+Dialogue: 0,0:01:41.82,0:01:57.47,Default,,0,0,0,,ice-cold beauty in a white\Ndress and sun hat walked over.
+Dialogue: 0,0:01:57.85,0:02:18.75,Default,,0,0,0,,"Senior!" Flustered by her wintry\Nglare, He San introduced them:
+Dialogue: 0,0:02:18.75,0:02:39.65,Default,,0,0,0,,"We're Forensic Science students—I'm\NHe San, she's Gao Ru Xue."
+Dialogue: 0,0:02:40.03,0:03:09.55,Default,,0,0,0,,"She's operated on more bodies than girls you've held
+Dialogue: 0,0:03:09.55,0:03:39.08,Default,,0,0,0,,hands with!" Instantly, a two-meter\Ncircle cleared around her.
+Dialogue: 0,0:03:39.46,0:04:13.53,Default,,0,0,0,,Standing nearly as tall as Chen Ge in her heels,\Nshe asked impatiently: "Can we go in now?"
+Dialogue: 0,0:04:13.91,0:04:43.55,Default,,0,0,0,,"Fifty years ago this was Jiujiang's largest mass
+Dialogue: 0,0:04:43.55,0:05:16.89,Default,,0,0,0,,grave, later the ill-fated City\NHospital—now my Haunted House."
+Dialogue: 0,0:05:17.27,0:05:29.60,Default,,0,0,0,,After stating the health warning, Chen Ge parted the
+Dialogue: 0,0:05:29.60,0:05:43.30,Default,,0,0,0,,heavy black drapes, closed\Nthe gate, and led them inside.
+Dialogue: 0,0:05:43.68,0:05:56.02,Default,,0,0,0,,Folklore legend: ruthless\Nmatriarch Ping Jianghou sought a
+Dialogue: 0,0:05:56.02,0:06:09.90,Default,,0,0,0,,living bride for her dead son's Minghun ghost marriage.
+Dialogue: 0,0:06:10.28,0:06:18.19,Default,,0,0,0,,Ping Jianghou murdered the\Ngirl's lover and threatened her
+Dialogue: 0,0:06:18.19,0:06:26.10,Default,,0,0,0,,parents—forcing her to marry a corpse to save them.
+Dialogue: 0,0:06:26.48,0:06:31.46,Default,,0,0,0,,Red and white candles burned side by side—wedding fused
+Dialogue: 0,0:06:31.46,0:06:36.44,Default,,0,0,0,,with death—before she was\Nsealed alive inside the coffin.
+Dialogue: 0,0:06:36.82,0:06:41.98,Default,,0,0,0,,Bronze chicks bled, paper dolls blinked, and at every
+Dialogue: 0,0:06:41.98,0:06:47.13,Default,,0,0,0,,midnight a bridal specter\Nwandered the silent Ping halls.
+Dialogue: 0,0:06:47.51,0:07:08.89,Default,,0,0,0,,"Find the exit within fifteen minutes—or\Nscream beneath any camera to surrender. Enjoy."
+Dialogue: 0,0:07:09.27,0:07:23.35,Default,,0,0,0,,Gao Ru Xue walked straight\Ninside wordlessly while boasting
+Dialogue: 0,0:07:23.35,0:07:37.43,Default,,0,0,0,,He San trailed nervously behind: "Senior, wait for me!"
+Dialogue: 0,0:07:37.99,0:07:43.47,Default,,0,0,0,,Locking the entrance, Chen Ge called Xu Wan:
+Dialogue: 0,0:07:43.47,0:07:49.63,Default,,0,0,0,,"Guests are inside—get ready and put your earpieces in."
+Dialogue: 0,0:07:50.01,0:08:09.02,Default,,0,0,0,,In the control room, Chen Ge set Black Friday on
+Dialogue: 0,0:08:09.02,0:08:28.03,Default,,0,0,0,,repeat and watched his two forensic\Nchallengers on the monitors.

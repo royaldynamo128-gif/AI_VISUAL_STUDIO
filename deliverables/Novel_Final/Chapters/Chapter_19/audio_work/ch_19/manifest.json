@@ -1,0 +1,426 @@
+[
+  {
+    "idx": 1,
+    "block_idx": 0,
+    "cache_key": "3bbc24e64cf6841e1028f3b6",
+    "duration_sec": 1.694,
+    "text": "चैप्टर उन्नीस: बढ़ती मशहूरी",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0001.wav"
+  },
+  {
+    "idx": 2,
+    "block_idx": 1,
+    "cache_key": "62d92bc78f023d5c0a23f920",
+    "duration_sec": 13.233,
+    "text": "इस डर से की बग़ल वाले कमरे में बैठा लैंडलॉर्ड कहीं सुन न ले, चेन गे ने अपनी आवाज़ बेहद धीमी सरगोशी में रखी, जिससे अपने आप एक तनाव भरा माहौल बन गया। जब उसकी बात पूरी हुई, तो फ़ोन के दूसरी तरफ़ हे सान सन्न रह गया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0002.wav"
+  },
+  {
+    "idx": 3,
+    "block_idx": 1,
+    "cache_key": "29744929b53618c57c8ddb35",
+    "duration_sec": 9.4,
+    "text": "गाँव से शहर मेडिकल की पढ़ाई करने आए इस सीधे सादे नौजवान ने कभी नहीं सोचा था कि किसी ऑनलाइन दोस्त के साथ उसकी पहली बात चीत इतनी ज़्यादा रोमांचक होगी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0003.wav"
+  },
+  {
+    "idx": 4,
+    "block_idx": 2,
+    "cache_key": "1a160a743217c3b0789ad2d2",
+    "duration_sec": 2.807,
+    "text": "\"आप इस वक़्त उसी श्रापित अपार्टमेंट में हैं?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0004.wav"
+  },
+  {
+    "idx": 5,
+    "block_idx": 3,
+    "cache_key": "ccafaf01be511f22dc774d9e",
+    "duration_sec": 0.417,
+    "text": "\"हाँ।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0005.wav"
+  },
+  {
+    "idx": 6,
+    "block_idx": 4,
+    "cache_key": "3bd0c75654f1f0596518912b",
+    "duration_sec": 4.508,
+    "text": "\"और बग़ल वाले कमरे का लैंडलॉर्ड ही कुछ साल पहले वाला क़ातिल हो सकता है?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0006.wav"
+  },
+  {
+    "idx": 7,
+    "block_idx": 5,
+    "cache_key": "ccafaf01be511f22dc774d9e",
+    "duration_sec": 0.417,
+    "text": "\"हाँ।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0007.wav"
+  },
+  {
+    "idx": 8,
+    "block_idx": 6,
+    "cache_key": "5471518bf29568601a027a7a",
+    "duration_sec": 5.336,
+    "text": "\"एक मिनट रुकिये, ये एक साथ पचाने के लिए कुछ ज़्यादा ही बड़ा है, मुझे पहले थोड़ा सोचने दीजिए।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0008.wav"
+  },
+  {
+    "idx": 9,
+    "block_idx": 7,
+    "cache_key": "165f5f907fac079f73d7c939",
+    "duration_sec": 13.653,
+    "text": "इससे फ़ोन के दोनों तरफ़ की हालत में एक मज़ेदार अंतर साफ़ दिख रहा था; एक तरफ़ वो गरम कंबल में लिपटा, के एफ़ सी चबाते हुए ऑनलाइन वीडियोज़ देख रहा था, तो दूसरी तरफ़ वो ग़म और अंधेरे से भरे एक भूतिया अपार्टमेंट में फँसा हुआ था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0009.wav"
+  },
+  {
+    "idx": 10,
+    "block_idx": 8,
+    "cache_key": "00e9119d2b689c4a521a0fdc",
+    "duration_sec": 9.466,
+    "text": "\"बॉस, मुझे अभी भी लगता है आपको पुलिस में ख़बर करनी चाहिए। माना कि आपके पास कोई पक्का सबूत नहीं है, लेकिन झूठी रिपोर्ट करने के जुर्म से आपकी जान ज़्यादा क़ीमती है।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0010.wav"
+  },
+  {
+    "idx": 11,
+    "block_idx": 9,
+    "cache_key": "3af732d741fab931cb6519e0",
+    "duration_sec": 11.254,
+    "text": "हे सान सिर्फ़ उसकी भलाई के बारे में सोच रहा था, लेकिन चेन गे की अपनी मजबूरियाँ थीं। ये मर्डर बाय मिडनाइट ब्लैक फ़ोन की तरफ़ से दिया गया मिशन था। मिशन पूरा करने के लिए उसे वहीं पूरी रात रुकना ही था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0011.wav"
+  },
+  {
+    "idx": 12,
+    "block_idx": 9,
+    "cache_key": "f559f90a0416cd27f65cb8d6",
+    "duration_sec": 12.423,
+    "text": "पुलिस की दख़ल अंदाज़ी से शायद उसका पूरा मिशन बर्बाद हो जाता। क्योंकि इससे एक नया सिनारियो अनलॉक होने वाला था, इसलिए ऐसे ही हार मान लेना बहुत बड़ी बर्बादी लगती। \"अभी पुलिस को बीच में लाने का वक़्त नहीं आया है।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0012.wav"
+  },
+  {
+    "idx": 13,
+    "block_idx": 10,
+    "cache_key": "1a9a1419b5e65655fdff45c9",
+    "duration_sec": 11.22,
+    "text": "\"असल चिंता तो आपकी सुरक्षा की है... बॉस, एक काम करें तो कैसा रहेगा?\" हे सान थोड़ा रुका और फिर बोला, \"अपने फ़ोन का जी पी एस लोकेशन ऑन कर दीजिए और पूरी रात अपना फ़ोन चालू रखने की कोशिश कीजियेगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0013.wav"
+  },
+  {
+    "idx": 14,
+    "block_idx": 10,
+    "cache_key": "fce84da140ca5fd84dc2475d",
+    "duration_sec": 6.344,
+    "text": "मैं आपकी तरफ़ से आने वाली आवाज़ों पर ध्यान रखूँगा, और अगर कुछ भी अजीब लगा, तो मैं तुरंत पुलिस को कॉल कर दूँगा।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0014.wav"
+  },
+  {
+    "idx": 15,
+    "block_idx": 11,
+    "cache_key": "e6c32fd109364f9d9d4a617a",
+    "duration_sec": 9.454,
+    "text": "ये बुरा ख़याल नहीं था। चेन गे ने अपने फ़ोन की तरफ़ देखा। उसने अभी तक वीडियो शेयरिंग ऐप बंद नहीं किया था, और उस पर एक मकबैंग स्ट्रीम का विज्ञापन चल रहा था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0015.wav"
+  },
+  {
+    "idx": 16,
+    "block_idx": 12,
+    "cache_key": "98b8bb930e3b0d5644745682",
+    "duration_sec": 5.836,
+    "text": "अचानक चेन गे के दिमाग़ में एक आइडिया आया। \"क्यूँ न मैं इस भूतिया अपार्टमेंट में एक लाइवस्ट्रीम शुरू कर दूँ?",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0016.wav"
+  },
+  {
+    "idx": 17,
+    "block_idx": 12,
+    "cache_key": "7be7d7932c3375116fd87441",
+    "duration_sec": 9.402,
+    "text": "अगर मेरे साथ कोई ख़तरनाक हादसा होता है, तो व्यूअर्स पुलिस को ख़बर करने में मेरी मदद कर पाएँगे, और लाइवस्ट्रीम की रिकॉर्डिंग सबसे पक्का सबूत बन जाएगी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0017.wav"
+  },
+  {
+    "idx": 18,
+    "block_idx": 12,
+    "cache_key": "dc6ba32149605174fe253c03",
+    "duration_sec": 7.918,
+    "text": "बेशक मैं चाहता हूँ कि सब ठीक रहे, और इस तरीक़े से मैं अपने पेज पर ज़्यादा व्यूअर्स भी ला पाऊँगा और अपने हॉन्टेड हाउस का प्रचार भी कर लूँगा।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0018.wav"
+  },
+  {
+    "idx": 19,
+    "block_idx": 13,
+    "cache_key": "3bec9e105e350b4b5e49853b",
+    "duration_sec": 11.713,
+    "text": "कल रात के शॉर्ट वीडियो से चेन गे को क़रीब एक हज़ार नए फ़ॉलोअर्स मिले थे और नतीजे में अगले ही दिन उसके हॉन्टेड हाउस में आने वाले विज़िटर्स की गिनती दुगनी हो गई थी। ये एक काम करने वाला तरीक़ा था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0019.wav"
+  },
+  {
+    "idx": 20,
+    "block_idx": 13,
+    "cache_key": "c8a03c2e72a242be662df2ae",
+    "duration_sec": 7.762,
+    "text": "इसके अलावा, उसके इस भूतिया अपार्टमेंट में आने का आख़िरी मक़सद मिशन का रिवॉर्ड जीत कर अपने हॉन्टेड हाउस को बेहतर बनाना ही तो था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0020.wav"
+  },
+  {
+    "idx": 21,
+    "block_idx": 13,
+    "cache_key": "44198c3014be59eab5311917",
+    "duration_sec": 7.903,
+    "text": "अगर लाइवस्ट्रीम शुरू करने से मिशन के दौरान उसकी सुरक्षा बनी रहती है और साथ ही उसकी मशहूरी और व्यूज़ भी बढ़ते हैं, तो क्यूँ न करें?",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0021.wav"
+  },
+  {
+    "idx": 22,
+    "block_idx": 14,
+    "cache_key": "fe4fc155033fcca5713fb8a2",
+    "duration_sec": 8.898,
+    "text": "\"भले ही मेरे पास हर जगह प्रचार करने का बजट नहीं है, लेकिन लोगों का ध्यान खींचने के लिए मैं लाइवस्ट्रीम्स और शॉर्ट वीडियोज़ का सहारा तो ले ही सकता हूँ।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0022.wav"
+  },
+  {
+    "idx": 23,
+    "block_idx": 15,
+    "cache_key": "f023852a50670c1c88de61c2",
+    "duration_sec": 11.602,
+    "text": "चेन गे के पास जिस चीज़ की कमी थी वो थी प्लैटफ़ॉर्म, चैनल्स और तजुर्बा; जहाँ तक कॉन्टेंट की बात थी, उसे ज़रा भी चिंता नहीं थी। भले ही थोड़ी देर पहले स्टूडियो वाला इंसान चिढ़ाने वाला था, लेकिन वो सही कह रहा था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0023.wav"
+  },
+  {
+    "idx": 24,
+    "block_idx": 15,
+    "cache_key": "b7b8c14e2a7b106d6461c4da",
+    "duration_sec": 10.131,
+    "text": "आजकल का मनोरंजन तुरंत मज़ा पाने के बारे में है। एक भूतिया अपार्टमेंट में रात गुज़रने और एक पागल क़ातिल से आमने सामने टकराने से ज़्यादा रोमांचक और तेज़ और क्या हो सकता था?",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0024.wav"
+  },
+  {
+    "idx": 25,
+    "block_idx": 16,
+    "cache_key": "8027afb002847d1f5d9bb286",
+    "duration_sec": 6.689,
+    "text": "कॉन्टेंट अच्छा हो तो व्यूअर्स अपने आप आते हैं, और दूसरे स्ट्रीमर्स के मुक़ाबले चेन गे के पास एक अनोखा फ़ायदा था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0025.wav"
+  },
+  {
+    "idx": 26,
+    "block_idx": 16,
+    "cache_key": "23c77d5ee453644d9cfb8fdd",
+    "duration_sec": 13.234,
+    "text": "उसका सारा कॉन्टेंट और जो कुछ वो झेल रहा था वो सब असली था; वहाँ कोई नक़ली प्लॉट या स्क्रिप्ट नहीं थी, और ख़ुद उसे भी अंदाज़ा नहीं था कि आगे क्या होने वाला है। लाइवस्ट्रीम बस ब्लैक फ़ोन के दिए मिशन को पूरा करने की एक रिकॉर्डिंग थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0026.wav"
+  },
+  {
+    "idx": 27,
+    "block_idx": 17,
+    "cache_key": "9d949375fddc4096c6a1ef7d",
+    "duration_sec": 6.133,
+    "text": "\"हे सान, मैं कॉल काट रहा हूँ। सीधा मेरे लाइवस्ट्रीम पर आ जाओ, स्ट्रीम की आई डी मेरे पर्सनल पेज जैसी ही होगी।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0027.wav"
+  },
+  {
+    "idx": 28,
+    "block_idx": 18,
+    "cache_key": "79f0437f0f0264c084d0fd25",
+    "duration_sec": 11.681,
+    "text": "फ़ोन रखने के बाद चेन गे ने अपने फ़ोन का लोकेशन सिस्टम चालू किया और इमरजेंसी नंबर को क्विक डायल पर सेट कर दिया। सब कुछ तैयार होने के बाद उसने वीडियो शेयरिंग ऐप पर लाइवस्ट्रीम का ऑप्शन चुना।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0028.wav"
+  },
+  {
+    "idx": 29,
+    "block_idx": 19,
+    "cache_key": "5a542fdc193295367bff37a3",
+    "duration_sec": 6.689,
+    "text": "आजकल वीडियोज़ आम तौर पर सिर्फ़ कुछ दस सेकंड लंबे होते थे, जिसका मतलब था कि उनसे कमाई करना मुश्किल होता था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0029.wav"
+  },
+  {
+    "idx": 30,
+    "block_idx": 19,
+    "cache_key": "8b9b2e32c859ea3993d03991",
+    "duration_sec": 9.683,
+    "text": "इसलिए फ़ैन्स की वफ़ादारी बढ़ाने और फ़ॉलोअर्स से सीधे कमाई करने के लिए ज़्यादातर क्रिएटर्स जब नया वीडियो तैयार नहीं कर रहे होते थे तब लाइवस्ट्रीम करते थे।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0030.wav"
+  },
+  {
+    "idx": 31,
+    "block_idx": 20,
+    "cache_key": "88100c5be220d07c820a6f53",
+    "duration_sec": 13.412,
+    "text": "क्योंकि शॉर्ट वीडियोज़ आसानी से शेयर हो जाते हैं, इसलिए उनसे आम व्यूअर्स का ध्यान खींचा जा सकता था। फिर लाइवस्ट्रीम्स के ज़रिये, अगर स्ट्रीमर का कॉन्टेंट दिलचस्प हो, तो उन्हीं व्यूअर्स को पक्के फ़ॉलोअर्स में बदला जा सकता था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0031.wav"
+  },
+  {
+    "idx": 32,
+    "block_idx": 20,
+    "cache_key": "c5911560b532ab8f2c0e8a99",
+    "duration_sec": 4.609,
+    "text": "इत्तेफ़ाक़ से चेन गे को अपना ऑनलाइन ब्रैंड बनाने का सबसे सही तरीक़ा मिल गया था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0032.wav"
+  },
+  {
+    "idx": 33,
+    "block_idx": 21,
+    "cache_key": "1c78a46274cf28c66a2654cb",
+    "duration_sec": 12.159,
+    "text": "\"भूतिया घर में पूरी रात! आपका होस्ट, एक निडर खोजी! दुनिया के उन हिस्सों का ख़ुलासा जो आम तौर पर नज़रों से छुपे रहते हैं!\" दूसरों से अलग दिखने के लिए चेन गे ने अपने टाइटल में कई एक्सक्लेमेशन मार्क्स लगाये।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0033.wav"
+  },
+  {
+    "idx": 34,
+    "block_idx": 22,
+    "cache_key": "c54587c737b3ae21f8283e35",
+    "duration_sec": 13.08,
+    "text": "सच कहूँ तो उसे ऐसा करने की ज़रूरत ही नहीं थी। वीडियो शेयरिंग ऐप से जुड़ा लाइवस्ट्रीम फ़ीचर किसी स्ट्रीमिंग वेबसाइट से बिल्कुल अलग था। वहाँ कैटेगरीज़ कम थीं और ज़्यादातर कम कपड़ों वाली लड़कियों से बातें करने तक ही सीमित थीं।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0034.wav"
+  },
+  {
+    "idx": 35,
+    "block_idx": 22,
+    "cache_key": "449e3792973504ffb3ed0468",
+    "duration_sec": 6.166,
+    "text": "फूलों की सेज के बीच चेन गे का लाइवस्ट्रीम गोबर के ढेर जैसा था; उसपे नज़र न पड़ना लगभग नामुमकिन था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0035.wav"
+  },
+  {
+    "idx": 36,
+    "block_idx": 23,
+    "cache_key": "dd4ea626421714742c16e507",
+    "duration_sec": 8.301,
+    "text": "लाइवस्ट्रीम शुरू करने के बाद उसे फ़ॉलो करने वाले फ़ैन्स को नोटिफ़िकेशन मिल जाएगा, और साथ ही उसके प्रोफ़ाइल पेज पर भी ऐलान दिखाई देगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0036.wav"
+  },
+  {
+    "idx": 37,
+    "block_idx": 24,
+    "cache_key": "1449752368d5a2b095d89e77",
+    "duration_sec": 3.127,
+    "text": "कुछ ही सेकंड्स के अंदर पहले कुछ व्यूअर्स आ गए।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0037.wav"
+  },
+  {
+    "idx": 38,
+    "block_idx": 25,
+    "cache_key": "4c8a34d58f11cb2d841a0fbe",
+    "duration_sec": 6.461,
+    "text": "हे सान ने सबसे पहले मैसेज किया। \"बॉस, आप मज़ाक़ तो नहीं कर रहे? क्या आप सच में इसका लाइवस्ट्रीम करने वाले हैं?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0038.wav"
+  },
+  {
+    "idx": 39,
+    "block_idx": 26,
+    "cache_key": "a0f875a48d92f53f94d1c57c",
+    "duration_sec": 7.041,
+    "text": "डेथ टू ऑल मेन ने लिखा, \"तुम ही वो अजीब आदमी हो जिसने कल रात वो वीडियो डाला था? बढ़िया, क्योंकि मैं यहाँ तुम्हारी जान लेने आया हूँ!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0039.wav"
+  },
+  {
+    "idx": 40,
+    "block_idx": 27,
+    "cache_key": "8ed2e49521bd9fc2374604c4",
+    "duration_sec": 4.607,
+    "text": "\"अरे बाप रे! बहन, तुम्हें क्या हो गया? शांत हो जाओ, शायद हम बात चीत से सुलझा सकें।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0040.wav"
+  },
+  {
+    "idx": 41,
+    "block_idx": 28,
+    "cache_key": "9effdf47c7256e795fcf4f24",
+    "duration_sec": 4.002,
+    "text": "\"अजीब होस्ट, सब्सक्राइब कर लिया,\" आई एम अ लिटिल ग्रीन वॉर्म ने लिखा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0041.wav"
+  },
+  {
+    "idx": 42,
+    "block_idx": 29,
+    "cache_key": "1aee209a2895289302a6fa89",
+    "duration_sec": 3.192,
+    "text": "\"किसी सब्सक्राइबर को पता है कि इस स्ट्रीम का कॉन्टेंट क्या है?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0042.wav"
+  },
+  {
+    "idx": 43,
+    "block_idx": 30,
+    "cache_key": "3165294ad605fbdec50889db",
+    "duration_sec": 2.774,
+    "text": "\"तुम्हें पढ़ना नहीं आता क्या? टाइटल वहीं सामने लिखा है!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0043.wav"
+  },
+  {
+    "idx": 44,
+    "block_idx": 31,
+    "cache_key": "e49edcdb853791c460f7ee62",
+    "duration_sec": 8.084,
+    "text": "जैसे ही चेन गे ने लाइवस्ट्रीम शुरू किया, जो लोग उसके वीडियो का इंतज़ार कर रहे थे वो सामने आ गए, और उसके स्ट्रीम के व्यूअर्स धीरे धीरे बढ़ने लगे।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0044.wav"
+  },
+  {
+    "idx": 45,
+    "block_idx": 32,
+    "cache_key": "8c921d4e841aa9e3a401271f",
+    "duration_sec": 10.005,
+    "text": "\"दोस्तो, मुझे लगता है कोई ग़लतफ़हमी हुई है।\" चेन गे ने अपना हथौड़ा साइड में रखा और गंभीर होकर कैमरा की तरफ़ मुड़ा। \"कल रात वाला वीडियो कोई मज़ाक़ नहीं था; मैंने ख़ुद ये सब देखा है।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0045.wav"
+  },
+  {
+    "idx": 46,
+    "block_idx": 32,
+    "cache_key": "80ada0c4a1cd0b7fc4707be0",
+    "duration_sec": 9.209,
+    "text": "अगर आपको यक़ीन नहीं होता तो आप सुपरनैचरल फ़ोरम्स पर पूरा वीडियो देख सकते हैं। फ़ुटेज के साथ कोई छेड़ छाड़ नहीं की गई है; मिरर के अंदर की चीज़ असली है।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0046.wav"
+  },
+  {
+    "idx": 47,
+    "block_idx": 32,
+    "cache_key": "7f54d4dd50689614489082e7",
+    "duration_sec": 7.773,
+    "text": "मुझे पता है इस पर यक़ीन करना मुश्किल है, लेकिन अगर आप मुझे फ़ॉलो करेंगे, तो मैं धीरे धीरे इस दुनिया का छुपा हुआ पहलू आपके सामने खोलूँगा।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0047.wav"
+  },
+  {
+    "idx": 48,
+    "block_idx": 33,
+    "cache_key": "704afcfda5a91b87f6a38eca",
+    "duration_sec": 6.118,
+    "text": "\"हेलो, ज़ीरो ज़ीरो एक, माफ़ कीजिए, लेकिन पागल ख़ाने का नंबर क्या है? लगता है मुझे एक भागा हुआ मरीज़ मिल गया है।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0048.wav"
+  },
+  {
+    "idx": 49,
+    "block_idx": 34,
+    "cache_key": "ef1cf6404d42c6126bc294b6",
+    "duration_sec": 3.178,
+    "text": "\"तुम्हारी बकवास करने का अंदाज़ मुझे बड़ा पसंद आया।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0049.wav"
+  },
+  {
+    "idx": 50,
+    "block_idx": 35,
+    "cache_key": "e95a4743c7acbe8f27c8663b",
+    "duration_sec": 6.323,
+    "text": "\"ली मिंग! मुझे पता है तू लाइवस्ट्रीम देख रहा है, जा मेरे लिए रात का खाना ले आ। फ़्राइड नूडल्स, बिना मिर्ची के, शुक्रिया!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0050.wav"
+  },
+  {
+    "idx": 51,
+    "block_idx": 36,
+    "cache_key": "4b3538a36eae14fba57d73b4",
+    "duration_sec": 6.611,
+    "text": "\"फ़ु सान मेंटल हॉस्पिटल रूम इकतीस, होस्ट को सब्सक्राइब कर रहा है! हमारे दोस्त को नई नौकरी मिलने के समर्थन में!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0051.wav"
+  },
+  {
+    "idx": 52,
+    "block_idx": 37,
+    "cache_key": "ab4ac75e84d9061958ebc1b9",
+    "duration_sec": 13.308,
+    "text": "स्क्रीन पर कई मैसेजेज़ आए, और उन सब में चेन गे के वादे पर अविश्वास दिख रहा था। वो आदमी बिल्कुल घबराया नहीं। \"मुझे कोई फ़र्क़ नहीं पड़ता अगर आप मुझे पागल समझते हैं क्योंकि जल्द ही आप सब देख लेंगे की आप कितने ग़लत थे।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0052.wav"
+  },
+  {
+    "idx": 53,
+    "block_idx": 38,
+    "cache_key": "0a976ab3a44a3edd311fc509",
+    "duration_sec": 11.293,
+    "text": "व्यूअर्स की गिनती लगातार बढ़ती गई। चेन गे घूम कर गहरे होते रात के आसमान को देखने लगा। उसने एक सिगरेट सुलगायी और अपने व्यूअर्स को फ़ु आन अपार्टमेंट्स का ख़ूनी इतिहास सुनाने लगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0053.wav"
+  }
+]

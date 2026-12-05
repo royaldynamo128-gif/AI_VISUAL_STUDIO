@@ -1,0 +1,1047 @@
+schema_version: 3.0.0
+active_novel: my_house_of_horrors
+style_system: anime_painterly_v3
+style_direction: Clean high-end anime illustration with subtle painterly polish (75-80%
+  anime illustration aesthetics, 20-25% soft painterly details), anchored to MASTER_STYLE_ANCHOR_xu_wan.png.
+characters:
+  main_character_001:
+    character_id: main_character_001
+    slug: chen_ge
+    canonical_name: Chen Ge
+    aliases:
+    - Boss
+    - Xiao Chen
+    novel: my_house_of_horrors
+    role: protagonist
+    gender: male
+    age:
+      approximate_age: 22-24
+      apparent_age: early 20s
+      physical_summary: lean young adult Haunted House proprietor with sleepless sharp
+        intensity
+      evidence: College Toy Design graduate; resigned day job 6 months ago to run
+        parents' Haunted House; called 'young' by Uncle Xu and 'Xiao Chen'.
+    height_and_build:
+      height_cm_inferred: 177
+      body_type: lean, wiry athletic young man
+      build: lean, wiry athletic young man
+      evidence: 'Ch 7: tall slender Gao Ru Xue in heels is practically the same height
+        as Chen Ge; carries unconscious He San out in Ch 10.'
+    face_and_eyes:
+      face_shape: sharp angular oval jawline, slightly hollow cheeks from late nights
+      facial_proportions: sharp appealing anime facial proportions suited to character
+        age, expressive anime eyes, clean stylized anime nose, natural anime mouth
+      eye_shape: sharp, slightly narrow expressive almond eyes
+      eye_color: deep dark obsidian-brown irises with keen observant gaze and subtle
+        faint tired under-eye shadows
+      distinctive_features: composed observant poker-face; eerie calm slight smirk
+        when planning haunted house scares; steady calm under supernatural shock
+    hair:
+      style: tousled medium-short layered dark hair with soft messy bangs grazing
+        near eyebrows
+      length: medium-short (ear-to-nape length)
+      color: jet black
+    skin:
+      tone: pale warm ivory skin, evenly matched across face, neck, and hands
+      hex_reference: '#EAD8C8'
+    clothing_and_armor:
+      default_outfit_id: default_proprietor
+      outfits:
+        default_proprietor:
+          description: worn dark charcoal cotton-canvas utility zip-jacket with twin
+            chest flap pockets and left-sleeve utility pocket over a muted dark grey
+            Henley shirt, dark cargo work pants, scuffed dark sneakers
+          source_basis: inferred practical Haunted House proprietor attire consistent
+            with manual prop repair, attic climbing, and day-to-night shifts
+        night_maintenance:
+          description: worn dark charcoal utility jacket with rolled-up sleeves and
+            faint smeared dark crimson theatrical fake-blood stains near cuffs over
+            dark grey Henley, cargo trousers, carrying a heavy metal flashlight and
+            maintenance toolbox
+          source_basis: 'Ch 1-2: repairs mannequins at night with flashlight tucked
+            under arm and bucket of fake blood'
+    weapons_and_accessories:
+    - Matte Black Cell Phone with glowing white Haunted House doorway icon
+    color_palette:
+      primary:
+      - '#2A2D34'
+      - '#4A4F59'
+      - '#1E2025'
+      secondary:
+      - '#14161B'
+      - '#EAD8C8'
+      accent:
+      - '#E8EEF5'
+      - '#991B1B'
+    hands_and_nails:
+      appearance: 'proportional male anime hands with slightly broader palm and fingers
+        with clearly defined knuckles, preserving exact character skin tone (pale
+        warm ivory skin, evenly matched across face, neck, and hands #EAD8C8); naturally
+        shaped clean neutral skin-toned nails with zero pink tint'
+    distinguishing_marks:
+    - Faint dark under-eye shadows from sleepless night shifts
+    personality_and_expressions:
+      traits:
+      - calm under pressure
+      - resourceful
+      - pragmatic
+      - morbidly witty
+      - fiercely loyal to parents' memory
+      selected_universal_expressions:
+      - neutral
+      - serious
+      - confident
+      - sarcastic
+      - painful
+      - shocked
+      typical_expressions:
+      - neutral
+      - serious
+      - confident
+      - sarcastic
+      - painful
+      - shocked
+      expression_notes: Rarely panics openly; relies on dry sarcasm, intense analytical
+        focus, calm confidence, and late-night exhaustion.
+    special_abilities:
+    - Toy Design & mechanical trap craftsmanship (Ch 1)
+    - Mortician's Make-up (Elementary Skill unlocked Ch 4, applied Ch 6)
+    appearance_changes:
+    - chapter_range: 1-10
+      version: default_proprietor
+      notes: Consistent core appearance; gains Black Phone activation (Ch 1) and Mortician's
+        Make-up skill (Ch 4/6).
+    reference_views:
+      front: characters/main_character_001/front.png
+      back: characters/main_character_001/back.png
+      left_side: characters/main_character_001/left_side.png
+      right_side: characters/main_character_001/right_side.png
+      face_front: characters/main_character_001/face/front.png
+      face_three_quarter: characters/main_character_001/face/three_quarter.png
+      face_side_profile: characters/main_character_001/face/side_profile.png
+      hands: characters/main_character_001/hands/hands_and_props.png
+    directory: characters/main_character_001
+    master_origin: characters/main_character_001/master_origin.png
+    master_sheet: characters/main_character_001/master_sheet.png
+    status: completed
+  supporting_character_001:
+    character_id: supporting_character_001
+    slug: xu_wan
+    canonical_name: Xu Wan
+    aliases:
+    - Xiao Wan
+    novel: my_house_of_horrors
+    role: supporting_lead
+    gender: female
+    age:
+      approximate_age: 19-21
+      apparent_age: late teens to early 20s
+      physical_summary: youthful, energetic, slender young woman with natural warmth
+        normally and chilling elegance in ghost-bride makeup
+      evidence: 'Ch 5: ''radiated an aura of youthfulness''; Ch 1: temporary Haunted
+        House actor who punches harassing ruffian.'
+    height_and_build:
+      height_cm_inferred: 162
+      body_type: slender, lithe, petite figure
+      build: slender, lithe, petite figure
+    face_and_eyes:
+      face_shape: delicate soft-oval East Asian face with refined dainty chin
+      facial_proportions: clean elegant anime facial proportions, expressive anime
+        eyes, delicate stylized anime nose, soft illustrated lips
+      eye_shape: lively expressive soft-almond eyes with delicate upper lashes
+      eye_color: clear dark brown-black irises (warm sparkle normally; cold haunting
+        stillness under Mortician's Make-up)
+      distinctive_features: youthful radiant smile normally; hauntingly ethereal 'living
+        corpse' beauty under Ch 6-10 Mortician's Make-up
+    hair:
+      style: long straight silky hair with soft natural face-framing strands (long
+        enough to conceal a Bluetooth earpiece beneath it)
+      length: mid-back length
+      color: glossy deep black
+    skin:
+      tone: taut supple warm apricot-ivory skin (#F2D6C3) normally across face, neck,
+        and hands; porcelain pale death-visage (#EAE8EE) under Ch 6-10 Mortician's
+        Make-up
+      hex_reference: '#F2D6C3'
+    clothing_and_armor:
+      default_outfit_id: casual_daily
+      outfits:
+        casual_daily:
+          description: 'youthful casual attire: fitted olive-slate cropped utility
+            jacket over a soft cream ribbed knit top, dark charcoal pleated skirt,
+            clean low-top sneakers, practical dark canvas backpack'
+          source_basis: 'Ch 5: youthful morning arrival carrying a backpack'
+        zombie_nurse:
+          description: distressed white nurse uniform costume with subtle dark crimson
+            real bloodstain along the lower hem (from punching a ruffian), slightly
+            scuffed costume edges
+          source_basis: 'Ch 1: slender ''zombie'' in a nurse outfit pointing to real
+            bloodstain at the edge of her outfit'
+        minghun_ghost_bride:
+          description: traditional Chinese Minghun ghost-marriage bridal robes in
+            rich crimson silk and pale funereal white trim with delicate silver-gold
+            embroidery, ghostly pale Mortician's Make-up with frosted dark eyeshadow
+            and layered cherry-purple cheek tint, hidden Bluetooth earpiece under
+            black hair
+          source_basis: 'Ch 6-10: transformed by Chen Ge''s Mortician''s Make-up into
+            an eerie ''dead beauty'' in traditional wedding dress'
+    weapons_and_accessories:
+    - Dark canvas backpack (Ch 5)
+    - Hidden Bluetooth earpiece under hair (Ch 6, 10)
+    color_palette:
+      primary:
+      - '#565E4D'
+      - '#EFECE4'
+      - '#252830'
+      secondary:
+      - '#15171D'
+      - '#F2D6C3'
+      accent:
+      - '#8B1E2B'
+      - '#D8D3DC'
+    hands_and_nails:
+      appearance: 'elegant slightly slender young female anime hands with softer tapered
+        fingers and smooth delicate joints, preserving exact character skin tone (taut
+        supple warm apricot-ivory skin #F2D6C3); naturally shaped nails with subtle
+        translucent very light rosy-pinkish nail beds (no bright opaque pink polish)'
+    distinguishing_marks:
+    - Real bloodstain at edge of zombie nurse hem (Ch 1 only)
+    - Layered cherry-red and purple mortician blush + frosty eye shadow in Minghun
+      mode (Ch 6-10 only)
+    personality_and_expressions:
+      traits:
+      - feisty
+      - brave
+      - loyal
+      - expressive
+      - playfully teasing toward Chen Ge
+      - chillingly composed in ghost-bride persona
+      selected_universal_expressions:
+      - happy
+      - angry
+      - embarrassed
+      - sarcastic
+      - shocked
+      - eerie_unsettling
+      typical_expressions:
+      - happy
+      - angry
+      - embarrassed
+      - sarcastic
+      - shocked
+      - eerie_unsettling
+      expression_notes: 'Spirited and expressive: feisty anger at bullies (Ch 1),
+        lively warmth and teasing mockery, shy blushing in front of the Ch 6 mirror,
+        and eerie ghost-bride stillness (Ch 9-10).'
+    special_abilities:
+    - Fearless self-defense (Ch 1)
+    - Convincing horror acting
+    appearance_changes:
+    - chapter_range: '1'
+      version: zombie_nurse
+      notes: Nurse zombie costume with bloodstain at hem.
+    - chapter_range: 2-5
+      version: casual_daily
+      notes: Natural daily appearance with backpack.
+    - chapter_range: 6-10
+      version: minghun_ghost_bride
+      notes: Mortician's Make-up + Chinese Ghost Marriage bridal dress.
+    reference_views:
+      front: characters/supporting_character_001/front.png
+      back: characters/supporting_character_001/back.png
+      left_side: characters/supporting_character_001/left_side.png
+      right_side: characters/supporting_character_001/right_side.png
+      face_front: characters/supporting_character_001/face/front.png
+      face_three_quarter: characters/supporting_character_001/face/three_quarter.png
+      face_side_profile: characters/supporting_character_001/face/side_profile.png
+      hands: characters/supporting_character_001/hands/hands_and_props.png
+    directory: characters/supporting_character_001
+    master_origin: characters/supporting_character_001/master_origin.png
+    master_sheet: characters/supporting_character_001/master_sheet.png
+    status: completed
+  supporting_character_002:
+    character_id: supporting_character_002
+    slug: gao_ru_xue
+    canonical_name: Gao Ru Xue
+    aliases:
+    - Senior
+    novel: my_house_of_horrors
+    role: supporting_recurring
+    gender: female
+    age:
+      approximate_age: 22-24
+      apparent_age: early 20s
+      physical_summary: poised, tall, unapproachable forensic science senior student
+      evidence: 'Ch 7: Senior Forensic Science university student at Jiujiang Medical
+        University.'
+    height_and_build:
+      height_cm_inferred: 170
+      body_type: tall, slender, elegant poised posture
+      build: 'tall, slender, poised (Ch 7: practically on the same level as Chen Ge
+        in heels)'
+    face_and_eyes:
+      face_shape: refined sculpted oval-diamond face, defined cheekbones
+      facial_proportions: clean elegant anime facial proportions, expressive anime
+        eyes, delicate stylized anime nose, soft illustrated lips
+      eye_shape: cool, crisp, slightly narrowed phoenix-almond eyes
+      eye_color: sharp cold dark espresso-black irises (wintry glare, Ch 7)
+      distinctive_features: ice-cold composed unapproachable aura until shattered
+        by terror in Ch 10
+    hair:
+      style: sleek long dark hair neatly gathered beneath a wide-brimmed sun hat (Ch
+        7-9); tousled disheveled messy strands in Ch 10 breakdown
+      length: shoulder-blade to mid-back length
+      color: dark espresso brown-black
+    skin:
+      tone: fair smooth porcelain-ivory skin (#F1DCD0) evenly matched on face, neck,
+        legs, and hands; pale blanched in Ch 10 terror
+      hex_reference: '#F1DCD0'
+    clothing_and_armor:
+      default_outfit_id: composed_entrance
+      outfits:
+        composed_entrance:
+          description: wide-brimmed elegant ivory-white sun hat with subtle dark ribbon
+            band, crisp tailored white knee-length belted dress with clean modern
+            silhouette, modest black pointed heels, structured black leather handbag
+          source_basis: 'Ch 7 explicit: ''tall, slender woman in a sun hat and a white
+            dress... in her heels... bag'''
+        traumatized_breakdown:
+          description: same white dress now wrinkled and lightly dusted, sun hat lost,
+            disheveled loose hair framing a pale tear-streaked face, clutching a clear
+            plastic water bottle with trembling fingers
+          source_basis: 'Ch 10 explicit: hair a mess, blanched face, drying tears,
+            shaking hands holding water bottle'
+    weapons_and_accessories:
+    - Wide-brimmed white sun hat
+    - Structured black leather handbag (Ch 7)
+    - Clear plastic water bottle (Ch 10)
+    color_palette:
+      primary:
+      - '#F4F3F0'
+      - '#1B1C20'
+      secondary:
+      - '#1C1717'
+      - '#F1DCD0'
+      accent:
+      - '#6B7280'
+      - '#A68B6B'
+    hands_and_nails:
+      appearance: 'elegant slightly slender young female anime hands with softer tapered
+        fingers and smooth delicate joints, preserving exact character skin tone (fair
+        smooth porcelain-ivory skin #F1DCD0); naturally shaped nails with subtle translucent
+        very light rosy-pinkish nail beds (no bright opaque pink polish)'
+    distinguishing_marks: []
+    personality_and_expressions:
+      traits:
+      - analytical
+      - clinical
+      - fearless forensic doctor
+      - composed until psychological overload
+      selected_universal_expressions:
+      - serious
+      - confident
+      - angry
+      - fearful
+      - sad
+      typical_expressions:
+      - serious
+      - confident
+      - angry
+      - fearful
+      - sad
+      expression_notes: Icy clinical composure and impatient glare early on, snapping
+        into sharp anger before collapsing into visceral fear and tearful distress
+        in Ch 10.
+    special_abilities:
+    - Forensic observation & autopsy composure
+    appearance_changes:
+    - chapter_range: 7-9
+      version: composed_entrance
+      notes: Poised senior in sun hat and tailored white dress.
+    - chapter_range: '10'
+      version: traumatized_breakdown
+      notes: Disheveled hair, blanched tear-streaked face, wrinkled dress.
+    reference_views:
+      front: characters/supporting_character_002/front.png
+      back: characters/supporting_character_002/back.png
+      left_side: characters/supporting_character_002/left_side.png
+      right_side: characters/supporting_character_002/right_side.png
+      face_front: characters/supporting_character_002/face/front.png
+      face_three_quarter: characters/supporting_character_002/face/three_quarter.png
+      face_side_profile: characters/supporting_character_002/face/side_profile.png
+      hands: characters/supporting_character_002/hands/hands_and_props.png
+    directory: characters/supporting_character_002
+    master_origin: characters/supporting_character_002/master_origin.png
+    master_sheet: characters/supporting_character_002/master_sheet.png
+    status: completed
+  supporting_character_003:
+    character_id: supporting_character_003
+    slug: he_san
+    canonical_name: He San
+    aliases:
+    - Xiao San
+    novel: my_house_of_horrors
+    role: supporting_recurring
+    gender: male
+    age:
+      approximate_age: 19-21
+      apparent_age: late teens to early 20s
+      physical_summary: unassuming everyday college junior who acts cocky before turning
+        cowardly
+      evidence: 'Ch 7: Junior Forensic Science university student.'
+    height_and_build:
+      height_cm_inferred: 173
+      body_type: average slightly gangly young college student build
+      build: average slightly gangly student build
+    face_and_eyes:
+      face_shape: unassuming rounded-oval everyday young man's face
+      facial_proportions: sharp appealing anime facial proportions suited to character
+        age, expressive anime eyes, clean stylized anime nose, natural anime mouth
+      eye_shape: clear expressive rounded-almond eyes
+      eye_color: warm dark brown irises
+      distinctive_features: thick bushy eyebrows (Ch 7 explicit), expressive anxious
+        brow
+    hair:
+      style: short clean crew cut (Ch 7 explicit)
+      length: very short buzzed/crew length
+      color: black
+    skin:
+      tone: medium warm natural beige (#DFBFAA) across face, neck, and hands; drains
+        ghostly pale in terror (Ch 8-9)
+      hex_reference: '#DFBFAA'
+    clothing_and_armor:
+      default_outfit_id: college_casual
+      outfits:
+        college_casual:
+          description: casual dark navy-slate cotton windbreaker overshirt over a
+            muted grey crew-neck t-shirt, dark indigo jeans, casual everyday sneakers
+          source_basis: inferred Jiujiang Medical University student casual attire
+    weapons_and_accessories:
+    - Plastic bottle of water given by Uncle Xu (Ch 10)
+    color_palette:
+      primary:
+      - '#26354D'
+      - '#646A73'
+      - '#232B38'
+      secondary:
+      - '#18191E'
+      - '#DFBFAA'
+      accent:
+      - '#9CA3AF'
+    hands_and_nails:
+      appearance: 'proportional male anime hands with slightly broader palm and fingers
+        with clearly defined knuckles, preserving exact character skin tone (medium
+        warm natural beige #DFBFAA); naturally shaped clean neutral skin-toned nails
+        with zero pink tint'
+    distinguishing_marks:
+    - Thick bushy eyebrows
+    - Short clean crew cut
+    personality_and_expressions:
+      traits:
+      - boastful at first
+      - jumpy
+      - secretly cowardly
+      - devoted junior to Gao Ru Xue
+      selected_universal_expressions:
+      - confident
+      - fearful
+      - shocked
+      - embarrassed
+      - painful
+      typical_expressions:
+      - confident
+      - fearful
+      - shocked
+      - embarrassed
+      - painful
+      expression_notes: Swings cleanly from cocky bragging to pale trembling terror,
+        wide-eyed shock, Ch 10 blushing embarrassment after fainting, and shell-shocked
+        exhaustion.
+    special_abilities: []
+    appearance_changes:
+    - chapter_range: 7-10
+      version: college_casual
+      notes: Boastful confidence turns into terror, fainting, and embarrassed recovery.
+    reference_views:
+      front: characters/supporting_character_003/front.png
+      back: characters/supporting_character_003/back.png
+      left_side: characters/supporting_character_003/left_side.png
+      right_side: characters/supporting_character_003/right_side.png
+      face_front: characters/supporting_character_003/face/front.png
+      face_three_quarter: characters/supporting_character_003/face/three_quarter.png
+      face_side_profile: characters/supporting_character_003/face/side_profile.png
+      hands: characters/supporting_character_003/hands/hands_and_props.png
+    directory: characters/supporting_character_003
+    master_origin: characters/supporting_character_003/master_origin.png
+    master_sheet: characters/supporting_character_003/master_sheet.png
+    status: completed
+  supporting_character_004:
+    character_id: supporting_character_004
+    slug: uncle_xu
+    canonical_name: Uncle Xu
+    aliases:
+    - Amusement Park Manager
+    novel: my_house_of_horrors
+    role: supporting_recurring
+    gender: male
+    age:
+      approximate_age: 45-55
+      apparent_age: middle-aged
+      physical_summary: sturdy weathered middle-aged amusement park manager
+      evidence: 'Ch 1 & Ch 10: middle-aged man wearing the New Century Park uniform.'
+    height_and_build:
+      height_cm_inferred: 174
+      body_type: stocky sturdy middle-aged build with solid shoulders
+      build: stocky sturdy middle-aged build
+    face_and_eyes:
+      face_shape: weathered square-oval middle-aged face with realistic brow creases
+        and laugh/frown lines
+      facial_proportions: sharp appealing anime facial proportions suited to character
+        age, expressive anime eyes, clean stylized anime nose, natural anime mouth
+      eye_shape: deep-set weathered steady eyes under creased upper lids
+      eye_color: dark brown-black irises
+      distinctive_features: stern managerial frown softened by reluctant paternal
+        empathy
+    hair:
+      style: short neat parted middle-aged hair with subtle silver-grey at temples
+      length: short neat
+      color: dark salt-and-pepper
+    skin:
+      tone: weathered warm tan (#D3AC8F) evenly matched on face, neck, and hands
+      hex_reference: '#D3AC8F'
+    clothing_and_armor:
+      default_outfit_id: park_manager_uniform
+      outfits:
+        park_manager_uniform:
+          description: New Century Park management uniform — dark navy collared zip
+            work jacket with small green-and-gold park emblem patch on left chest
+            and sleeve badge, matching dark navy trousers, practical brown leather
+            shoes
+          source_basis: 'Ch 1 & Ch 10 explicit: New Century Park manager uniform;
+            rides electric park bike in Ch 10'
+    weapons_and_accessories:
+    - Electric park bike/scooter (Ch 10)
+    - Bottle of water (Ch 10)
+    color_palette:
+      primary:
+      - '#1D293D'
+      - '#273142'
+      secondary:
+      - '#D3AC8F'
+      - '#4A4F57'
+      accent:
+      - '#4D7C4D'
+      - '#C29B48'
+      - '#5B3E2B'
+    hands_and_nails:
+      appearance: 'proportional male anime hands with defined angular knuckles and
+        practical sturdy build, preserving exact character skin tone (weathered warm
+        tan #D3AC8F); naturally shaped clean neutral skin-toned nails with zero pink
+        tint'
+    distinguishing_marks:
+    - Subtle greying temples
+    - New Century Park chest emblem
+    personality_and_expressions:
+      traits:
+      - stern about unpaid rent
+      - kind-hearted beneath rough exterior
+      - protective of Chen Ge
+      selected_universal_expressions:
+      - neutral
+      - serious
+      - angry
+      - sad
+      typical_expressions:
+      - neutral
+      - serious
+      - angry
+      - sad
+      expression_notes: Practical sternness when demanding overdue rent, genuine worry
+        during emergencies, and quiet sadness recalling Chen Ge's missing parents.
+    special_abilities: []
+    appearance_changes: []
+    reference_views:
+      front: characters/supporting_character_004/front.png
+      back: characters/supporting_character_004/back.png
+      left_side: characters/supporting_character_004/left_side.png
+      right_side: characters/supporting_character_004/right_side.png
+      face_front: characters/supporting_character_004/face/front.png
+      face_three_quarter: characters/supporting_character_004/face/three_quarter.png
+      face_side_profile: characters/supporting_character_004/face/side_profile.png
+      hands: characters/supporting_character_004/hands/hands_and_props.png
+    directory: characters/supporting_character_004
+    master_origin: characters/supporting_character_004/master_origin.png
+    master_sheet: characters/supporting_character_004/master_sheet.png
+    status: completed
+  supporting_character_005:
+    character_id: supporting_character_005
+    slug: tao_ming
+    canonical_name: Tao Ming
+    aliases: []
+    novel: my_house_of_horrors
+    role: supporting_minor
+    gender: male
+    age:
+      approximate_age: 25-28
+      apparent_age: mid-to-late 20s
+      physical_summary: tired, practical senior Haunted House stagehand/actor who
+        resigns in Ch 1
+      evidence: 'Ch 1, Ch 2 & GLOSSARY.md: one of Chen Ge''s two senior workers who
+        had been through thick and thin with him before resigning.'
+    height_and_build:
+      height_cm_inferred: 175
+      body_type: lean everyday working adult build
+      build: lean average working build
+    face_and_eyes:
+      face_shape: slightly elongated oval face with mild fatigue lines
+      facial_proportions: sharp appealing anime facial proportions suited to character
+        age, expressive anime eyes, clean stylized anime nose, natural anime mouth
+      eye_shape: calm slightly tired almond eyes
+      eye_color: dark brown irises
+      distinctive_features: wearied pragmatic expression of an older worker chasing
+        stability
+    hair:
+      style: tidy short slightly grown-out layered dark hair
+      length: short collar-clear
+      color: dark brown-black
+    skin:
+      tone: natural warm tan-ivory (#DEC1AC) matching face and hands
+      hex_reference: '#DEC1AC'
+    clothing_and_armor:
+      default_outfit_id: former_staff
+      outfits:
+        former_staff:
+          description: faded slate-olive cotton work overshirt over a clean off-white
+            t-shirt, dark charcoal work trousers, worn canvas sneakers
+          source_basis: 'Ch 1-2: senior Haunted House employee leaving resignation
+            letter via Xu Wan'
+    weapons_and_accessories:
+    - Single neatly folded white resignation letter envelope (Ch 1)
+    color_palette:
+      primary:
+      - '#464E4A'
+      - '#282B30'
+      secondary:
+      - '#DEC1AC'
+      - '#1E1B1A'
+      accent:
+      - '#E5E7EB'
+    hands_and_nails:
+      appearance: 'proportional male anime hands with slightly broader palm and fingers
+        with clearly defined knuckles, preserving exact character skin tone (natural
+        warm tan-ivory #DEC1AC); naturally shaped clean neutral skin-toned nails with
+        zero pink tint'
+    distinguishing_marks: []
+    personality_and_expressions:
+      traits:
+      - loyal past colleague
+      - pragmatic
+      - guilt-ridden over leaving
+      - weary
+      selected_universal_expressions:
+      - neutral
+      - painful
+      - sad
+      typical_expressions:
+      - neutral
+      - painful
+      - sad
+      expression_notes: Reflects fatigue and reluctant apology for resigning from
+        a struggling workplace.
+    special_abilities: []
+    appearance_changes: []
+    reference_views:
+      front: characters/supporting_character_005/front.png
+      back: characters/supporting_character_005/back.png
+      left_side: characters/supporting_character_005/left_side.png
+      right_side: characters/supporting_character_005/right_side.png
+      face_front: characters/supporting_character_005/face/front.png
+      face_three_quarter: characters/supporting_character_005/face/three_quarter.png
+      face_side_profile: characters/supporting_character_005/face/side_profile.png
+      hands: characters/supporting_character_005/hands/hands_and_props.png
+    directory: characters/supporting_character_005
+    master_origin: characters/supporting_character_005/master_origin.png
+    master_sheet: characters/supporting_character_005/master_sheet.png
+    status: completed
+  supporting_character_006:
+    character_id: supporting_character_006
+    slug: xiao_wei
+    canonical_name: Xiao Wei
+    aliases: []
+    novel: my_house_of_horrors
+    role: supporting_minor
+    gender: male
+    age:
+      approximate_age: 20-23
+      apparent_age: early 20s
+      physical_summary: slim weary young Haunted House worker who resigns with Tao
+        Ming in Ch 1
+      evidence: 'Ch 1, Ch 2 & GLOSSARY.md: one of Chen Ge''s two senior workers who
+        resigned via Xu Wan.'
+    height_and_build:
+      height_cm_inferred: 172
+      body_type: slim wiry young adult build
+      build: slim young adult build
+    face_and_eyes:
+      face_shape: slender soft-oval youthful face
+      facial_proportions: sharp appealing anime facial proportions suited to character
+        age, expressive anime eyes, clean stylized anime nose, natural anime mouth
+      eye_shape: soft alert almond eyes
+      eye_color: dark chestnut-brown irises
+      distinctive_features: slightly anxious tired expression from night prop shifts
+    hair:
+      style: slightly tousled medium-short bangs framing brow
+      length: medium-short
+      color: dark chestnut
+    skin:
+      tone: light warm ivory (#E8CEBC) matching face and hands
+      hex_reference: '#E8CEBC'
+    clothing_and_armor:
+      default_outfit_id: former_staff
+      outfits:
+        former_staff:
+          description: worn dark charcoal zip hoodie over a muted burgundy crew t-shirt,
+            dark slim trousers, scuffed dark sneakers, carrying a weathered canvas
+            shoulder bag
+          source_basis: 'Ch 1-2: young Haunted House staffer packing up and resigning'
+    weapons_and_accessories:
+    - Weathered canvas shoulder bag
+    color_palette:
+      primary:
+      - '#2F3239'
+      - '#5E383D'
+      secondary:
+      - '#E8CEBC'
+      - '#261F1C'
+      accent:
+      - '#7A7267'
+    hands_and_nails:
+      appearance: 'proportional male anime hands with slightly broader palm and fingers
+        with clearly defined knuckles, preserving exact character skin tone (light
+        warm ivory #E8CEBC); naturally shaped clean neutral skin-toned nails with
+        zero pink tint'
+    distinguishing_marks: []
+    personality_and_expressions:
+      traits:
+      - cautious
+      - tired
+      - shy around confrontation
+      - practical
+      selected_universal_expressions:
+      - neutral
+      - fearful
+      - painful
+      typical_expressions:
+      - neutral
+      - fearful
+      - painful
+      expression_notes: Young worker worn down by eerie late shifts and financial
+        instability.
+    special_abilities: []
+    appearance_changes: []
+    reference_views:
+      front: characters/supporting_character_006/front.png
+      back: characters/supporting_character_006/back.png
+      left_side: characters/supporting_character_006/left_side.png
+      right_side: characters/supporting_character_006/right_side.png
+      face_front: characters/supporting_character_006/face/front.png
+      face_three_quarter: characters/supporting_character_006/face/three_quarter.png
+      face_side_profile: characters/supporting_character_006/face/side_profile.png
+      hands: characters/supporting_character_006/hands/hands_and_props.png
+    directory: characters/supporting_character_006
+    master_origin: characters/supporting_character_006/master_origin.png
+    master_sheet: characters/supporting_character_006/master_sheet.png
+    status: completed
+  supporting_character_007:
+    character_id: supporting_character_007
+    slug: ping_jianghou
+    canonical_name: Ping Jianghou
+    aliases: []
+    novel: my_house_of_horrors
+    role: folklore_antagonist
+    gender: female
+    age:
+      approximate_age: 55-65
+      apparent_age: stately older matriarch
+      physical_summary: ruthless aristocratic matriarch from the Minghun local legend
+      evidence: 'Ch 7 & GLOSSARY.md: plotted forced Minghun ghost marriage for her
+        deceased son, murdering the bride''s lover and coercing her family.'
+    height_and_build:
+      height_cm_inferred: 163
+      body_type: upright poised slender older aristocratic build
+      build: upright dignified older build
+    face_and_eyes:
+      face_shape: sharp aristocratic diamond-oval bone structure, high cheekbones,
+        stern thin mouth
+      facial_proportions: clean elegant anime facial proportions, expressive anime
+        eyes, delicate stylized anime nose, soft illustrated lips
+      eye_shape: cold piercing narrow phoenix eyes
+      eye_color: dark obsidian-slate irises with merciless calculating glint
+      distinctive_features: chilling aristocratic superiority and ruthless coldness
+    hair:
+      style: tightly swept formal traditional chignon pinned with a dark carved jade
+        and antique gold hairpin
+      length: updo (long when unbound)
+      color: silver-streaked jet black
+    skin:
+      tone: pale alabaster-ivory (#E6D6CA) evenly matched across face and hands
+      hex_reference: '#E6D6CA'
+    clothing_and_armor:
+      default_outfit_id: aristocratic_matriarch
+      outfits:
+        aristocratic_matriarch:
+          description: traditional deep plum-and-black Chinese aristocratic silk robes
+            layered with ornate tarnished-gold cloud brocade borders along collar
+            and wide sleeves, carved jade pendant
+          source_basis: Ch 7 folklore matriarch from wealthy traditional Ping household
+    weapons_and_accessories:
+    - Carved dark jade and antique gold hairpin
+    - Jade pendant
+    color_palette:
+      primary:
+      - '#2B1B24'
+      - '#15161A'
+      secondary:
+      - '#E6D6CA'
+      - '#9EA4AE'
+      accent:
+      - '#3E6B5C'
+      - '#B8974A'
+    hands_and_nails:
+      appearance: 'elegant slightly slender young female anime hands with softer tapered
+        fingers and smooth delicate joints, preserving exact character skin tone (pale
+        alabaster-ivory #E6D6CA); naturally shaped nails with subtle translucent very
+        light rosy-pinkish nail beds (no bright opaque pink polish)'
+    distinguishing_marks:
+    - Carved jade hairpin
+    - Silver streaks at temples
+    personality_and_expressions:
+      traits:
+      - calculating
+      - merciless
+      - controlling
+      - aristocratic
+      selected_universal_expressions:
+      - emotionless_cold
+      - confident
+      - angry
+      - sarcastic
+      typical_expressions:
+      - emotionless_cold
+      - confident
+      - angry
+      - sarcastic
+      expression_notes: Austere cold stillness, arrogant superiority, merciless anger,
+        and disdainful sneer.
+    special_abilities: []
+    appearance_changes: []
+    reference_views:
+      front: characters/supporting_character_007/front.png
+      back: characters/supporting_character_007/back.png
+      left_side: characters/supporting_character_007/left_side.png
+      right_side: characters/supporting_character_007/right_side.png
+      face_front: characters/supporting_character_007/face/front.png
+      face_three_quarter: characters/supporting_character_007/face/three_quarter.png
+      face_side_profile: characters/supporting_character_007/face/side_profile.png
+      hands: characters/supporting_character_007/hands/hands_and_props.png
+    directory: characters/supporting_character_007
+    master_origin: characters/supporting_character_007/master_origin.png
+    master_sheet: characters/supporting_character_007/master_sheet.png
+    status: completed
+  supporting_character_008:
+    character_id: supporting_character_008
+    slug: minghun_specter
+    canonical_name: Minghun Ghost Bride
+    aliases:
+    - Red Shadow
+    - Minghun Folklore Specter
+    novel: my_house_of_horrors
+    role: supernatural_folklore
+    gender: female
+    age:
+      approximate_age: 19-22
+      apparent_age: early 20s (timeless apparition)
+      physical_summary: tragic breathtakingly ethereal bride buried alive in the Minghun
+        legend
+      evidence: 'Ch 7, 9, 10: murdered bride forced into Nether World Marriage; haunting
+        red-robed figure and bronze mirror apparition.'
+    height_and_build:
+      height_cm_inferred: 165
+      body_type: slender hauntingly graceful silhouette
+      build: slender, graceful, ethereal
+    face_and_eyes:
+      face_shape: classical delicate East Asian oval face with tragic symmetry
+      facial_proportions: clean elegant anime facial proportions, expressive anime
+        eyes, delicate stylized anime nose, soft illustrated lips
+      eye_shape: long graceful sorrowful almond eyes
+      eye_color: deep abyssal dark irises reflecting pale cold white lantern light
+      distinctive_features: hauntingly tragic ethereal beauty under pale white funereal
+        lantern glow
+    hair:
+      style: flowing silky raven hair framed with antique silver floral hairpins and
+        delicate pearl tassels
+      length: waist-length
+      color: raven black
+    skin:
+      tone: pale spectral moonlight porcelain (#ECE8EE) evenly matched across face,
+        neck, and hands
+      hex_reference: '#ECE8EE'
+    clothing_and_armor:
+      default_outfit_id: folklore_bridal_specter
+      outfits:
+        folklore_bridal_specter:
+          description: antique traditional Chinese Minghun wedding gown in deep blood-crimson
+            embroidered silk layered with pale funereal white inner collar, sash,
+            and wide sleeve trim, silver floral hairpins, holding a single pale white
+            paper lantern by its handle in her left hand
+          source_basis: 'Ch 7 & Ch 9: red and white bridal mourning fusion wandering
+            the Ping halls at midnight'
+    weapons_and_accessories:
+    - Antique silver bridal hairpins
+    - Pale white funerary paper lantern
+    color_palette:
+      primary:
+      - '#7A1723'
+      - '#E6E2E8'
+      secondary:
+      - '#101116'
+      - '#ECE8EE'
+      accent:
+      - '#C4C8D0'
+      - '#991B1B'
+    hands_and_nails:
+      appearance: 'elegant slightly slender young female anime hands with softer tapered
+        fingers and smooth delicate joints, preserving exact character skin tone (pale
+        spectral moonlight porcelain #ECE8EE); naturally shaped nails with subtle
+        translucent very light rosy-pinkish nail beds (no bright opaque pink polish)'
+    distinguishing_marks:
+    - Pale white funereal mourning trim over crimson wedding silk
+    personality_and_expressions:
+      traits:
+      - tragic
+      - haunting
+      - silent
+      - vengeful toward her oppressors
+      selected_universal_expressions:
+      - emotionless_cold
+      - sad
+      - eerie_unsettling
+      typical_expressions:
+      - emotionless_cold
+      - sad
+      - eerie_unsettling
+      expression_notes: Never displays casual humor; expresses icy deadpan stillness,
+        silent tragic grief, or eerie phantom smile.
+    special_abilities:
+    - Supernatural mirror manifestation & chill aura
+    appearance_changes: []
+    reference_views:
+      front: characters/supporting_character_008/front.png
+      back: characters/supporting_character_008/back.png
+      left_side: characters/supporting_character_008/left_side.png
+      right_side: characters/supporting_character_008/right_side.png
+      face_front: characters/supporting_character_008/face/front.png
+      face_three_quarter: characters/supporting_character_008/face/three_quarter.png
+      face_side_profile: characters/supporting_character_008/face/side_profile.png
+      hands: characters/supporting_character_008/hands/hands_and_props.png
+    directory: characters/supporting_character_008
+    master_origin: characters/supporting_character_008/master_origin.png
+    master_sheet: characters/supporting_character_008/master_sheet.png
+    status: completed
+  supporting_character_009:
+    character_id: supporting_character_009
+    slug: mirror_doppelganger
+    canonical_name: Another You in the Mirror
+    aliases:
+    - Mirror Doppelgänger
+    - Mirror Chen Ge
+    novel: my_house_of_horrors
+    role: supernatural_entity
+    gender: male
+    age:
+      approximate_age: 22-24
+      apparent_age: early 20s (mirrors Chen Ge)
+      physical_summary: supernatural mirror double mimicking Chen Ge's form with eerie
+        unnatural calm
+      evidence: 'Ch 3-5: entity inside the first-floor bathroom mirror during the
+        2:04 AM Nightmare Mission that grins wickedly and slams against the cracking
+        glass.'
+    height_and_build:
+      height_cm_inferred: 177
+      body_type: lean wiry athletic build mirroring Chen Ge
+      build: lean wiry athletic build
+    face_and_eyes:
+      face_shape: sharp angular oval jawline mirroring Chen Ge
+      facial_proportions: sharp appealing anime facial proportions suited to character
+        age, expressive anime eyes, clean stylized anime nose, natural anime mouth
+      eye_shape: wide unblinking sharp almond eyes
+      eye_color: cold icy obsidian-steel irises catching eerie cyan-silver reflection
+      distinctive_features: unnaturally relaxed composure and wicked mirror grin contrasting
+        with cold glass fractures
+    hair:
+      style: tousled medium-short layered hair with bangs near brows
+      length: medium-short
+      color: jet black with cool silver-blue rim tint
+    skin:
+      tone: cold desaturated moonlight ivory (#D8DCE2) under mirror glass lighting
+      hex_reference: '#D8DCE2'
+    clothing_and_armor:
+      default_outfit_id: mirror_reflection
+      outfits:
+        mirror_reflection:
+          description: dark slate-charcoal utility zip-jacket over muted grey Henley
+            shirt matching Chen Ge's attire, illuminated by cold icy cyan-silver mirror
+            rim reflections
+          source_basis: 'Ch 3-4: reflection of Chen Ge staring calmly from inside
+            the cracking bathroom mirror'
+    weapons_and_accessories: []
+    color_palette:
+      primary:
+      - '#222730'
+      - '#3A414D'
+      - '#191C22'
+      secondary:
+      - '#D8DCE2'
+      - '#12141A'
+      accent:
+      - '#7EC8E3'
+    hands_and_nails:
+      appearance: 'proportional male anime hands with slightly broader palm and fingers
+        with clearly defined knuckles, preserving exact character skin tone (cold
+        desaturated moonlight ivory #D8DCE2); naturally shaped clean neutral skin-toned
+        nails with zero pink tint'
+    distinguishing_marks:
+    - Cold cyan-silver glass reflection highlights
+    - Glassy unblinking stare
+    personality_and_expressions:
+      traits:
+      - unnaturally at ease
+      - predatory
+      - uncanny
+      - relentless
+      selected_universal_expressions:
+      - emotionless_cold
+      - eerie_unsettling
+      - confident
+      typical_expressions:
+      - emotionless_cold
+      - eerie_unsettling
+      - confident
+      expression_notes: Only expresses unnerving calm ease, glassy cold deadpan, or
+        predatory wicked grin.
+    special_abilities:
+    - Mirror-world mimicry and psychological manifestation
+    appearance_changes: []
+    reference_views:
+      front: characters/supporting_character_009/front.png
+      back: characters/supporting_character_009/back.png
+      left_side: characters/supporting_character_009/left_side.png
+      right_side: characters/supporting_character_009/right_side.png
+      face_front: characters/supporting_character_009/face/front.png
+      face_three_quarter: characters/supporting_character_009/face/three_quarter.png
+      face_side_profile: characters/supporting_character_009/face/side_profile.png
+      hands: characters/supporting_character_009/hands/hands_and_props.png
+    directory: characters/supporting_character_009
+    master_origin: characters/supporting_character_009/master_origin.png
+    master_sheet: characters/supporting_character_009/master_sheet.png
+    status: completed

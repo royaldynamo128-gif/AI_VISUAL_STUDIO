@@ -11,48 +11,72 @@
   "age": {
     "approximate_age": "19-21",
     "apparent_age": "late teens to early 20s",
-    "evidence": "Ch 5: 'radiated an aura of youthfulness'; Ch 1: called 'cute little zombie' and hired temporary actor."
+    "physical_summary": "youthful, energetic, slender young woman with natural warmth normally and chilling elegance in ghost-bride makeup",
+    "evidence": "Ch 5: 'radiated an aura of youthfulness'; Ch 1: temporary Haunted House actor who punches harassing ruffian."
   },
   "height_and_build": {
     "height_cm_inferred": 162,
-    "build": "slender, lithe, petite figure (Ch 1: 'slender', Ch 5: 'slender and lithe figure that was disproportionate to her chest size')"
+    "body_type": "slender, lithe, petite figure",
+    "build": "slender, lithe, petite figure"
   },
   "face_and_eyes": {
-    "face_shape": "delicate oval East Asian features, expressive eyes, tiny mouth (Ch 5-6)",
-    "eye_color": "dark brown-black eyes (inferred; cold piercing gaze when in Minghun make-up)",
-    "distinctive_features": "youthful radiant features normally; hauntingly ethereal 'living corpse' beauty under Mortician's Make-up"
+    "face_shape": "delicate soft-oval East Asian face with refined dainty chin",
+    "facial_proportions": "clean elegant anime facial proportions, expressive anime eyes, delicate stylized anime nose, soft illustrated lips",
+    "eye_shape": "lively expressive soft-almond eyes with delicate upper lashes",
+    "eye_color": "clear dark brown-black irises (warm sparkle normally; cold haunting stillness under Mortician's Make-up)",
+    "distinctive_features": "youthful radiant smile normally; hauntingly ethereal 'living corpse' beauty under Ch 6-10 Mortician's Make-up"
   },
   "hair": {
-    "style": "long straight dark hair long enough to conceal a Bluetooth earpiece beneath it (Ch 10)",
-    "color": "deep black"
+    "style": "long straight silky hair with soft natural face-framing strands (long enough to conceal a Bluetooth earpiece beneath it)",
+    "length": "mid-back length",
+    "color": "glossy deep black"
   },
   "skin": {
-    "tone": "taut, supple warm apricot skin normally (Ch 5); porcelain pale death-visage under Mortician's Make-up (Ch 6, 9, 10)"
+    "tone": "taut supple warm apricot-ivory skin (#F2D6C3) normally across face, neck, and hands; porcelain pale death-visage (#EAE8EE) under Ch 6-10 Mortician's Make-up",
+    "hex_reference": "#F2D6C3"
   },
   "clothing_and_armor": {
-    "default_outfit_id": "zombie_nurse",
+    "default_outfit_id": "casual_daily",
     "outfits": {
-      "zombie_nurse": {
-        "description": "distressed white nurse uniform costume with dark crimson bloodstain along the hem (real blood from punching a ruffian), tattered edges, zombie theatrical grime",
-        "source_basis": "Ch 1: runs out of Haunted House as a slender 'zombie' in a nurse outfit pointing to real bloodstain at the edge of her outfit"
-      },
       "casual_daily": {
-        "description": "youthful casual jacket/top with practical backpack, warm morning sunlight look",
-        "source_basis": "Ch 5: arrives at 8:45 AM carrying a backpack"
+        "description": "youthful casual attire: fitted olive-slate cropped utility jacket over a soft cream ribbed knit top, dark charcoal pleated skirt, clean low-top sneakers, practical dark canvas backpack",
+        "source_basis": "Ch 5: youthful morning arrival carrying a backpack"
+      },
+      "zombie_nurse": {
+        "description": "distressed white nurse uniform costume with subtle dark crimson real bloodstain along the lower hem (from punching a ruffian), slightly scuffed costume edges",
+        "source_basis": "Ch 1: slender 'zombie' in a nurse outfit pointing to real bloodstain at the edge of her outfit"
       },
       "minghun_ghost_bride": {
-        "description": "traditional Chinese Minghun ghost-marriage bridal robes in haunting crimson silk and pale funereal white trim with intricate embroidery, ghostly pale Mortician's Make-up with frost-dark eyeshadow and layered cherry-purple cheek tint, hidden Bluetooth earpiece under dark hair",
-        "source_basis": "Ch 6-10: transformed by Chen Ge's Mortician's Make-up into a breathtakingly eerie 'dead beauty' in traditional wedding dress"
+        "description": "traditional Chinese Minghun ghost-marriage bridal robes in rich crimson silk and pale funereal white trim with delicate silver-gold embroidery, ghostly pale Mortician's Make-up with frosted dark eyeshadow and layered cherry-purple cheek tint, hidden Bluetooth earpiece under black hair",
+        "source_basis": "Ch 6-10: transformed by Chen Ge's Mortician's Make-up into an eerie 'dead beauty' in traditional wedding dress"
       }
     }
   },
   "weapons_and_accessories": [
-    "Hidden Bluetooth earpiece under hair (Ch 6, 10)",
-    "Backpack (Ch 5)"
+    "Dark canvas backpack (Ch 5)",
+    "Hidden Bluetooth earpiece under hair (Ch 6, 10)"
   ],
+  "color_palette": {
+    "primary": [
+      "#565E4D",
+      "#EFECE4",
+      "#252830"
+    ],
+    "secondary": [
+      "#15171D",
+      "#F2D6C3"
+    ],
+    "accent": [
+      "#8B1E2B",
+      "#D8D3DC"
+    ]
+  },
+  "hands_and_nails": {
+    "appearance": "elegant slightly slender young female anime hands with softer tapered fingers and smooth delicate joints, preserving exact character skin tone (taut supple warm apricot-ivory skin #F2D6C3); naturally shaped nails with subtle translucent very light rosy-pinkish nail beds (no bright opaque pink polish)"
+  },
   "distinguishing_marks": [
-    "Real bloodstain at edge of zombie nurse outfit (Ch 1)",
-    "Layered cherry-red and purple mortician blush + frosty eye shadow in Minghun mode (Ch 6)"
+    "Real bloodstain at edge of zombie nurse hem (Ch 1 only)",
+    "Layered cherry-red and purple mortician blush + frosty eye shadow in Minghun mode (Ch 6-10 only)"
   ],
   "personality_and_expressions": {
     "traits": [
@@ -63,36 +87,55 @@
       "playfully teasing toward Chen Ge",
       "chillingly composed in ghost-bride persona"
     ],
-    "typical_expressions": [
-      "neutral",
+    "selected_universal_expressions": [
       "happy",
       "angry",
+      "embarrassed",
+      "sarcastic",
       "shocked",
-      "serious",
-      "eerie_ghost_smile"
-    ]
+      "eerie_unsettling"
+    ],
+    "typical_expressions": [
+      "happy",
+      "angry",
+      "embarrassed",
+      "sarcastic",
+      "shocked",
+      "eerie_unsettling"
+    ],
+    "expression_notes": "Spirited and expressive: feisty anger at bullies (Ch 1), lively warmth and teasing mockery, shy blushing in front of the Ch 6 mirror, and eerie ghost-bride stillness (Ch 9-10)."
   },
   "special_abilities": [
-    "Fearless self-defense (punches harassing visitors, Ch 1)",
+    "Fearless self-defense (Ch 1)",
     "Convincing horror acting"
   ],
   "appearance_changes": [
     {
       "chapter_range": "1",
       "version": "zombie_nurse",
-      "notes": "Nurse zombie outfit with real bloodstain."
+      "notes": "Nurse zombie costume with bloodstain at hem."
     },
     {
-      "chapter_range": "5",
+      "chapter_range": "2-5",
       "version": "casual_daily",
-      "notes": "Arrives in morning casual attire with backpack."
+      "notes": "Natural daily appearance with backpack."
     },
     {
       "chapter_range": "6-10",
       "version": "minghun_ghost_bride",
-      "notes": "Transformed via Mortician's Make-up + Chinese Ghost Marriage bridal dress."
+      "notes": "Mortician's Make-up + Chinese Ghost Marriage bridal dress."
     }
   ],
+  "reference_views": {
+    "front": "characters/supporting_character_001/front.png",
+    "back": "characters/supporting_character_001/back.png",
+    "left_side": "characters/supporting_character_001/left_side.png",
+    "right_side": "characters/supporting_character_001/right_side.png",
+    "face_front": "characters/supporting_character_001/face/front.png",
+    "face_three_quarter": "characters/supporting_character_001/face/three_quarter.png",
+    "face_side_profile": "characters/supporting_character_001/face/side_profile.png",
+    "hands": "characters/supporting_character_001/hands/hands_and_props.png"
+  },
   "directory": "characters/supporting_character_001",
   "master_origin": "characters/supporting_character_001/master_origin.png",
   "master_sheet": "characters/supporting_character_001/master_sheet.png",

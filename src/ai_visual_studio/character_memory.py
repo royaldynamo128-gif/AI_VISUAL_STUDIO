@@ -8,12 +8,24 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+import yaml
+
 from ai_visual_studio.config import StudioConfig
+
+
+def load_universal_expressions(studio: StudioConfig | None = None) -> dict[str, dict[str, Any]]:
+    """Load shared Universal Expression Library cues for cross-character prompt injection."""
+    cfg = studio or StudioConfig()
+    lib_path = cfg.characters_dir / "universal_expressions" / "expression_library.json"
+    if not lib_path.exists():
+        return {}
+    data = json.loads(lib_path.read_text(encoding="utf-8"))
+    return dict(data.get("expressions", {}))
 
 
 @dataclass
 class CharacterIdentity:
-    """Resolved canonical character identity with exact visual tokens and references."""
+    """Resolved canonical character identity with 15-point visual record and references."""
 
     character_id: str
     slug: str
@@ -46,39 +58,64 @@ class CharacterIdentity:
             return first_key, outfits[first_key].get("description", "")
         return "default", ""
 
+    def selected_expressions(self) -> list[str]:
+        """Return only personality-appropriate expressions assigned to this character."""
+        p_exp = self.raw.get("personality_and_expressions", {})
+        sel = p_exp.get("selected_universal_expressions") or p_exp.get("typical_expressions") or ["neutral", "serious"]
+        return list(sel)
+
     def build_visual_descriptor(
         self,
         *,
         chapter_num: int | None = None,
         outfit_id: str | None = None,
         expression: str | None = None,
+        expression_cues: str | None = None,
         include_accessories: bool = True,
+        include_hands: bool = True,
+        include_marks: bool = True,
     ) -> str:
-        """Build an exact, canon-locked identity prompt segment (never just the name)."""
+        """Build an exact, canon-locked 15-point identity prompt segment."""
         gender = self.raw.get("gender", "")
         age = self.raw.get("age", {}).get("apparent_age", "")
         build = self.raw.get("height_and_build", {}).get("build", "")
         face = self.raw.get("face_and_eyes", {})
         hair = self.raw.get("hair", {})
         skin = self.raw.get("skin", {}).get("tone", "")
+        hands = self.raw.get("hands_and_nails", {}).get("appearance", "")
         resolved_outfit_id, outfit_desc = self.resolve_outfit(chapter_num, outfit_id)
+
+        eye_parts = [p for p in (face.get("eye_shape", ""), face.get("eye_color", "")) if p]
+        hair_parts = [p for p in (hair.get("color", ""), hair.get("length", ""), hair.get("style", "")) if p]
+        face_parts = [p for p in (face.get("face_shape", ""), face.get("facial_proportions", "")) if p]
 
         parts = [
             f"{self.canonical_name} ({age} East Asian {gender}, {build})",
-            f"face: {face.get('face_shape', '')}",
-            f"eyes: {face.get('eye_color', '')}",
-            f"hair: {hair.get('color', '')} {hair.get('style', '')}",
+            f"face: {', '.join(face_parts)}",
+            f"eyes: {', '.join(eye_parts)}",
+            f"hair: {', '.join(hair_parts)}",
             f"skin: {skin}",
             f"wearing [{resolved_outfit_id}]: {outfit_desc}",
         ]
         if expression:
-            parts.append(f"expression: {expression}")
+            expr_text = f"{expression} ({expression_cues})" if expression_cues else expression
+            parts.append(f"expression: {expr_text}")
         elif face.get("distinctive_features"):
             parts.append(f"features: {face['distinctive_features']}")
 
-        marks = self.raw.get("distinguishing_marks", [])
-        if marks:
-            parts.append("marks: " + "; ".join(marks[:2]))
+        if include_hands and hands:
+            parts.append(f"hands & nails: {hands}")
+
+        if include_marks:
+            marks = self.raw.get("distinguishing_marks", [])
+            if resolved_outfit_id == "casual_daily":
+                # Keep casual daily sheets free of episode-specific costume bloodstains/mortician makeup.
+                marks = [
+                    m for m in marks
+                    if "zombie" not in m.lower() and "bloodstain" not in m.lower() and "ch 1 only" not in m.lower()
+                ]
+            if marks:
+                parts.append("marks: " + "; ".join(marks[:2]))
 
         if include_accessories:
             accs = self.raw.get("weapons_and_accessories", [])
@@ -124,10 +161,12 @@ class CharacterMemory:
         self.studio = studio or StudioConfig()
         self._characters: dict[str, CharacterIdentity] = {}
         self._world: dict[str, Any] = {}
+        self._universal_expressions: dict[str, dict[str, Any]] = {}
         self.reload()
 
     def reload(self) -> None:
         self._characters.clear()
+        self._universal_expressions = load_universal_expressions(self.studio)
         reg_path = self.studio.character_registry_path
         if reg_path.exists():
             data = json.loads(reg_path.read_text(encoding="utf-8"))
@@ -146,6 +185,9 @@ class CharacterMemory:
         if world_path.exists():
             self._world = json.loads(world_path.read_text(encoding="utf-8"))
 
+    def get_expression_spec(self, expression_key: str) -> dict[str, Any] | None:
+        return self._universal_expressions.get(expression_key)
+
     def save_registry(self, active_novel: str | None = None) -> None:
         reg_path = self.studio.character_registry_path
         reg_path.parent.mkdir(parents=True, exist_ok=True)
@@ -153,19 +195,25 @@ class CharacterMemory:
         if reg_path.exists():
             existing = json.loads(reg_path.read_text(encoding="utf-8"))
         payload = {
-            "schema_version": existing.get("schema_version", "1.0.0"),
+            "schema_version": existing.get("schema_version", "2.0.0"),
             "active_novel": active_novel or existing.get("active_novel", "my_house_of_horrors"),
+            "style_system": existing.get("style_system", "semi_realistic_anime_v2"),
             "style_direction": existing.get(
                 "style_direction",
-                "cinematic, detailed, dark-fantasy anime; razor-sharp ink linework, painterly chiaroscuro lighting, rich shadows",
+                "Luminous semi-realistic anime fantasy novel illustration blending clean anime aesthetics with realistic proportions and painterly rendering.",
             ),
             "characters": {cid: c.raw for cid, c in self._characters.items()},
         }
         reg_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        reg_yaml = reg_path.with_suffix(".yaml")
+        reg_yaml.write_text(yaml.safe_dump(payload, sort_keys=False, allow_unicode=True), encoding="utf-8")
         for cid, c in self._characters.items():
             c.directory.mkdir(parents=True, exist_ok=True)
             (c.directory / "character.json").write_text(
                 json.dumps(c.raw, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+            )
+            (c.directory / "character.yaml").write_text(
+                yaml.safe_dump(c.raw, sort_keys=False, allow_unicode=True), encoding="utf-8"
             )
 
     def get_character(self, character_id: str) -> CharacterIdentity:

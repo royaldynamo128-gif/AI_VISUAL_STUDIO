@@ -1,0 +1,119 @@
+character_id: main_character_001
+slug: chen_ge
+canonical_name: Chen Ge
+aliases:
+- Boss
+- Xiao Chen
+novel: my_house_of_horrors
+role: protagonist
+gender: male
+age:
+  approximate_age: 22-24
+  apparent_age: early 20s
+  physical_summary: lean young adult Haunted House proprietor with sleepless sharp
+    intensity
+  evidence: College Toy Design graduate; resigned day job 6 months ago to run parents'
+    Haunted House; called 'young' by Uncle Xu and 'Xiao Chen'.
+height_and_build:
+  height_cm_inferred: 177
+  body_type: lean, wiry athletic young man
+  build: lean, wiry athletic young man
+  evidence: 'Ch 7: tall slender Gao Ru Xue in heels is practically the same height
+    as Chen Ge; carries unconscious He San out in Ch 10.'
+face_and_eyes:
+  face_shape: sharp angular oval jawline, slightly hollow cheeks from late nights
+  facial_proportions: sharp appealing anime facial proportions suited to character
+    age, expressive anime eyes, clean stylized anime nose, natural anime mouth
+  eye_shape: sharp, slightly narrow expressive almond eyes
+  eye_color: deep dark obsidian-brown irises with keen observant gaze and subtle faint
+    tired under-eye shadows
+  distinctive_features: composed observant poker-face; eerie calm slight smirk when
+    planning haunted house scares; steady calm under supernatural shock
+hair:
+  style: tousled medium-short layered dark hair with soft messy bangs grazing near
+    eyebrows
+  length: medium-short (ear-to-nape length)
+  color: jet black
+skin:
+  tone: pale warm ivory skin, evenly matched across face, neck, and hands
+  hex_reference: '#EAD8C8'
+clothing_and_armor:
+  default_outfit_id: default_proprietor
+  outfits:
+    default_proprietor:
+      description: worn dark charcoal cotton-canvas utility zip-jacket with twin chest
+        flap pockets and left-sleeve utility pocket over a muted dark grey Henley
+        shirt, dark cargo work pants, scuffed dark sneakers
+      source_basis: inferred practical Haunted House proprietor attire consistent
+        with manual prop repair, attic climbing, and day-to-night shifts
+    night_maintenance:
+      description: worn dark charcoal utility jacket with rolled-up sleeves and faint
+        smeared dark crimson theatrical fake-blood stains near cuffs over dark grey
+        Henley, cargo trousers, carrying a heavy metal flashlight and maintenance
+        toolbox
+      source_basis: 'Ch 1-2: repairs mannequins at night with flashlight tucked under
+        arm and bucket of fake blood'
+weapons_and_accessories:
+- Matte Black Cell Phone with glowing white Haunted House doorway icon
+color_palette:
+  primary:
+  - '#2A2D34'
+  - '#4A4F59'
+  - '#1E2025'
+  secondary:
+  - '#14161B'
+  - '#EAD8C8'
+  accent:
+  - '#E8EEF5'
+  - '#991B1B'
+hands_and_nails:
+  appearance: 'proportional male anime hands with slightly broader palm and fingers
+    with clearly defined knuckles, preserving exact character skin tone (pale warm
+    ivory skin, evenly matched across face, neck, and hands #EAD8C8); naturally shaped
+    clean neutral skin-toned nails with zero pink tint'
+distinguishing_marks:
+- Faint dark under-eye shadows from sleepless night shifts
+personality_and_expressions:
+  traits:
+  - calm under pressure
+  - resourceful
+  - pragmatic
+  - morbidly witty
+  - fiercely loyal to parents' memory
+  selected_universal_expressions:
+  - neutral
+  - serious
+  - confident
+  - sarcastic
+  - painful
+  - shocked
+  typical_expressions:
+  - neutral
+  - serious
+  - confident
+  - sarcastic
+  - painful
+  - shocked
+  expression_notes: Rarely panics openly; relies on dry sarcasm, intense analytical
+    focus, calm confidence, and late-night exhaustion.
+special_abilities:
+- Toy Design & mechanical trap craftsmanship (Ch 1)
+- Mortician's Make-up (Elementary Skill unlocked Ch 4, applied Ch 6)
+appearance_changes:
+- chapter_range: 1-10
+  version: default_proprietor
+  notes: Consistent core appearance; gains Black Phone activation (Ch 1) and Mortician's
+    Make-up skill (Ch 4/6).
+reference_views:
+  front: characters/main_character_001/front.png
+  back: characters/main_character_001/back.png
+  left_side: characters/main_character_001/left_side.png
+  right_side: characters/main_character_001/right_side.png
+  face_front: characters/main_character_001/face/front.png
+  face_three_quarter: characters/main_character_001/face/three_quarter.png
+  face_side_profile: characters/main_character_001/face/side_profile.png
+  hands: characters/main_character_001/hands/hands_and_props.png
+directory: characters/main_character_001
+master_origin: characters/main_character_001/master_origin.png
+master_sheet: characters/main_character_001/master_sheet.png
+status: completed

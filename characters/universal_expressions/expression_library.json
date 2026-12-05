@@ -1,0 +1,137 @@
+{
+  "schema_version": "3.0.0",
+  "style_system": "anime_painterly_v3",
+  "description": "Reusable cross-gender Universal Expression Library in 75-80% anime / 20-25% subtle painterly style anchored to MASTER_STYLE_ANCHOR_xu_wan.png.",
+  "expressions": {
+    "neutral": {
+      "label": "Neutral & Relaxed",
+      "category": "baseline",
+      "eyebrows": "natural relaxed arch resting comfortably above the orbital rim",
+      "eyes": "calm balanced eyelid openness, steady relaxed gaze with clear iris catchlights",
+      "mouth": "softly closed natural lips with neutral corner tension",
+      "cheeks_and_skin": "relaxed facial musculature, smooth natural tone",
+      "head_and_body": "poised upright head and relaxed shoulders",
+      "prompt_cues": "calm relaxed neutral expression, natural resting brows, steady clear eyes with crisp catchlights, softly closed relaxed mouth, poised natural posture"
+    },
+    "happy": {
+      "label": "Happy & Genuine Smile",
+      "category": "positive",
+      "eyebrows": "gently lifted relaxed brows",
+      "eyes": "slightly narrowed warm smiling lower lids (orbicularis oculi engagement), bright lively catchlights",
+      "mouth": "natural warm genuine smile showing subtle natural teeth or gentle upturned lips",
+      "cheeks_and_skin": "lifted apples of cheeks, subtle warm healthy blush",
+      "head_and_body": "slight natural head tilt, open relaxed shoulders",
+      "prompt_cues": "warm genuine happy smile, gently lifted brows, bright smiling eyes with lifted lower eyelids and warm catchlights, raised cheeks with natural rosy warmth, natural genuine smile, relaxed open posture"
+    },
+    "angry": {
+      "label": "Angry & Irritated",
+      "category": "conflict",
+      "eyebrows": "sharply angled downward inward with tense furrow between brows",
+      "eyes": "narrowed piercing fierce gaze focused sharply forward, taut lower lids",
+      "mouth": "tightly compressed frowning lips or clenched-jaw parted snarl",
+      "cheeks_and_skin": "tense jawline muscles, slight flushed tension along brow and cheekbones",
+      "head_and_body": "slight forward chin drop and squared rigid shoulders",
+      "prompt_cues": "fierce angry irritated expression, sharply furrowed inward-angled brows, intense narrowed piercing gaze, clenched jaw and taut angry mouth, tense cheek and neck muscles, assertive forward head angle"
+    },
+    "sad": {
+      "label": "Sad & Distressed",
+      "category": "vulnerability",
+      "eyebrows": "inner brows pulled upward and together in expressive anime grief",
+      "eyes": "glistening moist lower eyelids with subtle tear sheen, slightly downcast or sorrowful gaze",
+      "mouth": "softly downturned trembling lips",
+      "cheeks_and_skin": "subtle cool shadows under eyes and soft flush around nose bridge and eyelids",
+      "head_and_body": "gently lowered chin, slightly slumped vulnerable shoulders",
+      "prompt_cues": "deeply sorrowful distressed expression, inner eyebrows angled upward in quiet grief, glistening tear-rimmed eyes with subtle moisture catchlight, downturned vulnerable lips, slightly lowered head tilt"
+    },
+    "shocked": {
+      "label": "Surprised & Shocked",
+      "category": "reaction",
+      "eyebrows": "high sharply raised surprised brows",
+      "eyes": "wide-open eyes with visible sclera around constricted pupils, crisp focused iris",
+      "mouth": "parted dropped mouth in genuine sudden shock",
+      "cheeks_and_skin": "stretched forehead tension, slightly drained face color",
+      "head_and_body": "subtle sudden backward recoil of head and raised shoulders",
+      "prompt_cues": "vivid shocked surprised expression, high raised eyebrows, wide-open startled eyes with constricted pupils, parted lips in sudden disbelief, slight backward head recoil"
+    },
+    "embarrassed": {
+      "label": "Embarrassed & Blushing",
+      "category": "intimacy_humor",
+      "eyebrows": "slightly raised and tilted inward in flustered self-consciousness",
+      "eyes": "shy averted sideways glance or fluttering half-shy gaze",
+      "mouth": "hesitant pressed lips or flustered crooked shy smile",
+      "cheeks_and_skin": "delicate soft coral-rose blush across cheeks, nose bridge, and ear tips",
+      "head_and_body": "slight head turn away while eyes peek back, subtly raised tense shoulders",
+      "prompt_cues": "flustered embarrassed expression, delicate warm rosy blush across cheeks and nose bridge, shy averted glance with expressive angled brows, hesitant pressed mouth, slight self-conscious head turn"
+    },
+    "fearful": {
+      "label": "Fearful & Nervous",
+      "category": "horror_tension",
+      "eyebrows": "raised tense inner brows knitted nervously",
+      "eyes": "wide alert terrified eyes with constricted pupils darting anxiously",
+      "mouth": "tense parted trembling lips or tight nervous jaw",
+      "cheeks_and_skin": "pale blanched skin tension, subtle cold sweat sheen on temple",
+      "head_and_body": "pulled-back cautious head and protective raised shoulders",
+      "prompt_cues": "visceral fearful nervous expression, pale tense skin with faint cold sweat sheen at temple, anxious knitted raised brows, wide terrified eyes with constricted pupils, tight trembling parted lips, defensive hunched posture"
+    },
+    "confident": {
+      "label": "Confident & Determined",
+      "category": "resolve",
+      "eyebrows": "firm composed leveled brows",
+      "eyes": "sharp resolute steady eye contact directly forward",
+      "mouth": "composed firm jawline with subtle self-assured half-smile or resolute set mouth",
+      "cheeks_and_skin": "clean anime cheek planes",
+      "head_and_body": "chin slightly raised, squared confident shoulders",
+      "prompt_cues": "confident determined expression, firm leveled brows, steady resolute eyes locked forward, composed self-assured set jaw or subtle confident half-smile, upright squared shoulders"
+    },
+    "sarcastic": {
+      "label": "Sarcastic & Teasing",
+      "category": "social_wit",
+      "eyebrows": "one eyebrow playfully cocked higher than the other",
+      "eyes": "half-lidded amused knowing eyes with sideways glint",
+      "mouth": "asymmetric wry teasing smirk raised at one corner",
+      "cheeks_and_skin": "relaxed smirk crease on one cheek",
+      "head_and_body": "casual tilted head, relaxed leaning posture",
+      "prompt_cues": "wry sarcastic teasing expression, one eyebrow playfully raised asymmetrically, half-lidded amused knowing gaze, crooked wry smirk, casual tilted head posture"
+    },
+    "painful": {
+      "label": "Painful & Exhausted",
+      "category": "strain",
+      "eyebrows": "strained knitted brows drooping heavily",
+      "eyes": "weary half-shut tired eyes with subtle dark under-eye fatigue shadows",
+      "mouth": "parted grimacing or exhaling weary lips",
+      "cheeks_and_skin": "weary muted pallor, faint sweat sheen",
+      "head_and_body": "heavy slightly drooping head and weary slumped shoulders",
+      "prompt_cues": "pained exhausted expression, heavy fatigued eyelids with dark under-eye shadows, strained knitted brows, tense parted grimacing lips, weary drooping head and shoulders"
+    },
+    "serious": {
+      "label": "Serious & Focused",
+      "category": "analysis",
+      "eyebrows": "slightly lowered concentrated brows",
+      "eyes": "keen observant sharp eyes locked intently on subject",
+      "mouth": "firm calm closed mouth",
+      "cheeks_and_skin": "defined focused facial planes",
+      "head_and_body": "still composed forward-leaning attention",
+      "prompt_cues": "intense serious focused expression, slightly lowered concentrated brows, sharp analytical observant gaze, firm closed mouth, composed still posture"
+    },
+    "eerie_unsettling": {
+      "label": "Eerie & Uncanny",
+      "category": "supernatural_archetype",
+      "eyebrows": "unnaturally slack flat brows tilted slightly",
+      "eyes": "wide glassy unblinking eyes with tiny constricted pupils and hollow cold stare under cool dramatic shadows",
+      "mouth": "wide creepy unnatural Cheshire smirk curving eerily upward while eyes remain cold and dead",
+      "cheeks_and_skin": "pale cold shadowed cheekbones under stark eerie top-down chill rim lighting",
+      "head_and_body": "unsettling cocked head tilt",
+      "prompt_cues": "creepy sinister uncanny horror smile, wide glassy unblinking eyes with tiny constricted pupils, chilling cold dead-eyed eerie grin, pale cool shadowed skin under eerie moody lighting, unsettling slight head tilt"
+    },
+    "emotionless_cold": {
+      "label": "Emotionless & Threatening",
+      "category": "supernatural_archetype",
+      "eyebrows": "completely flat low intimidating brows",
+      "eyes": "icy half-lidded cold glare looking downward over nose with heavy shadow across upper eyes",
+      "mouth": "hard flat unfeeling straight mouth with zero warmth",
+      "cheeks_and_skin": "cool desaturated pale marble stillness under stark directional shadow",
+      "head_and_body": "chin tilted slightly down, intimidating motionless posture",
+      "prompt_cues": "icy ruthless emotionless threatening glare, heavy intimidating shadow across eyes, cold half-lidded deadpan stare looking down from tilted chin, hard straight unfeeling mouth, austere chilling stillness"
+    }
+  }
+}

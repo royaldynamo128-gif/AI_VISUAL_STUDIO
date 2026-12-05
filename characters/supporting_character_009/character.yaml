@@ -1,0 +1,95 @@
+character_id: supporting_character_009
+slug: mirror_doppelganger
+canonical_name: Another You in the Mirror
+aliases:
+- Mirror Doppelgänger
+- Mirror Chen Ge
+novel: my_house_of_horrors
+role: supernatural_entity
+gender: male
+age:
+  approximate_age: 22-24
+  apparent_age: early 20s (mirrors Chen Ge)
+  physical_summary: supernatural mirror double mimicking Chen Ge's form with eerie
+    unnatural calm
+  evidence: 'Ch 3-5: entity inside the first-floor bathroom mirror during the 2:04
+    AM Nightmare Mission that grins wickedly and slams against the cracking glass.'
+height_and_build:
+  height_cm_inferred: 177
+  body_type: lean wiry athletic build mirroring Chen Ge
+  build: lean wiry athletic build
+face_and_eyes:
+  face_shape: sharp angular oval jawline mirroring Chen Ge
+  facial_proportions: sharp appealing anime facial proportions suited to character
+    age, expressive anime eyes, clean stylized anime nose, natural anime mouth
+  eye_shape: wide unblinking sharp almond eyes
+  eye_color: cold icy obsidian-steel irises catching eerie cyan-silver reflection
+  distinctive_features: unnaturally relaxed composure and wicked mirror grin contrasting
+    with cold glass fractures
+hair:
+  style: tousled medium-short layered hair with bangs near brows
+  length: medium-short
+  color: jet black with cool silver-blue rim tint
+skin:
+  tone: cold desaturated moonlight ivory (#D8DCE2) under mirror glass lighting
+  hex_reference: '#D8DCE2'
+clothing_and_armor:
+  default_outfit_id: mirror_reflection
+  outfits:
+    mirror_reflection:
+      description: dark slate-charcoal utility zip-jacket over muted grey Henley shirt
+        matching Chen Ge's attire, illuminated by cold icy cyan-silver mirror rim
+        reflections
+      source_basis: 'Ch 3-4: reflection of Chen Ge staring calmly from inside the
+        cracking bathroom mirror'
+weapons_and_accessories: []
+color_palette:
+  primary:
+  - '#222730'
+  - '#3A414D'
+  - '#191C22'
+  secondary:
+  - '#D8DCE2'
+  - '#12141A'
+  accent:
+  - '#7EC8E3'
+hands_and_nails:
+  appearance: 'proportional male anime hands with slightly broader palm and fingers
+    with clearly defined knuckles, preserving exact character skin tone (cold desaturated
+    moonlight ivory #D8DCE2); naturally shaped clean neutral skin-toned nails with
+    zero pink tint'
+distinguishing_marks:
+- Cold cyan-silver glass reflection highlights
+- Glassy unblinking stare
+personality_and_expressions:
+  traits:
+  - unnaturally at ease
+  - predatory
+  - uncanny
+  - relentless
+  selected_universal_expressions:
+  - emotionless_cold
+  - eerie_unsettling
+  - confident
+  typical_expressions:
+  - emotionless_cold
+  - eerie_unsettling
+  - confident
+  expression_notes: Only expresses unnerving calm ease, glassy cold deadpan, or predatory
+    wicked grin.
+special_abilities:
+- Mirror-world mimicry and psychological manifestation
+appearance_changes: []
+reference_views:
+  front: characters/supporting_character_009/front.png
+  back: characters/supporting_character_009/back.png
+  left_side: characters/supporting_character_009/left_side.png
+  right_side: characters/supporting_character_009/right_side.png
+  face_front: characters/supporting_character_009/face/front.png
+  face_three_quarter: characters/supporting_character_009/face/three_quarter.png
+  face_side_profile: characters/supporting_character_009/face/side_profile.png
+  hands: characters/supporting_character_009/hands/hands_and_props.png
+directory: characters/supporting_character_009
+master_origin: characters/supporting_character_009/master_origin.png
+master_sheet: characters/supporting_character_009/master_sheet.png
+status: completed

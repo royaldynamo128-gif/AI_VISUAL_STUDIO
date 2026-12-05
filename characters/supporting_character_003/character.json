@@ -11,37 +11,62 @@
   "age": {
     "approximate_age": "19-21",
     "apparent_age": "late teens to early 20s",
+    "physical_summary": "unassuming everyday college junior who acts cocky before turning cowardly",
     "evidence": "Ch 7: Junior Forensic Science university student."
   },
   "height_and_build": {
     "height_cm_inferred": 173,
-    "build": "average slightly gangly student build (inferred)"
+    "body_type": "average slightly gangly young college student build",
+    "build": "average slightly gangly student build"
   },
   "face_and_eyes": {
-    "face_shape": "unassuming rounded-oval everyday face",
-    "eye_color": "clear dark brown eyes",
-    "distinctive_features": "thick bushy eyebrows (Ch 7 explicit)"
+    "face_shape": "unassuming rounded-oval everyday young man's face",
+    "facial_proportions": "sharp appealing anime facial proportions suited to character age, expressive anime eyes, clean stylized anime nose, natural anime mouth",
+    "eye_shape": "clear expressive rounded-almond eyes",
+    "eye_color": "warm dark brown irises",
+    "distinctive_features": "thick bushy eyebrows (Ch 7 explicit), expressive anxious brow"
   },
   "hair": {
     "style": "short clean crew cut (Ch 7 explicit)",
+    "length": "very short buzzed/crew length",
     "color": "black"
   },
   "skin": {
-    "tone": "medium warm tone; drains pale white when terrified (Ch 8-9)"
+    "tone": "medium warm natural beige (#DFBFAA) across face, neck, and hands; drains ghostly pale in terror (Ch 8-9)",
+    "hex_reference": "#DFBFAA"
   },
   "clothing_and_armor": {
     "default_outfit_id": "college_casual",
     "outfits": {
       "college_casual": {
-        "description": "casual dark blue utility overshirt or windbreaker over plain tee, dark jeans, casual sneakers (inferred college student attire)",
-        "source_basis": "inferred student attire consistent with Jiujiang Medical University visit"
+        "description": "casual dark navy-slate cotton windbreaker overshirt over a muted grey crew-neck t-shirt, dark indigo jeans, casual everyday sneakers",
+        "source_basis": "inferred Jiujiang Medical University student casual attire"
       }
     }
   },
-  "weapons_and_accessories": [],
+  "weapons_and_accessories": [
+    "Plastic bottle of water given by Uncle Xu (Ch 10)"
+  ],
+  "color_palette": {
+    "primary": [
+      "#26354D",
+      "#646A73",
+      "#232B38"
+    ],
+    "secondary": [
+      "#18191E",
+      "#DFBFAA"
+    ],
+    "accent": [
+      "#9CA3AF"
+    ]
+  },
+  "hands_and_nails": {
+    "appearance": "proportional male anime hands with slightly broader palm and fingers with clearly defined knuckles, preserving exact character skin tone (medium warm natural beige #DFBFAA); naturally shaped clean neutral skin-toned nails with zero pink tint"
+  },
   "distinguishing_marks": [
     "Thick bushy eyebrows",
-    "Short crew cut"
+    "Short clean crew cut"
   ],
   "personality_and_expressions": {
     "traits": [
@@ -50,22 +75,40 @@
       "secretly cowardly",
       "devoted junior to Gao Ru Xue"
     ],
-    "typical_expressions": [
-      "happy",
+    "selected_universal_expressions": [
+      "confident",
       "fearful",
       "shocked",
-      "neutral",
-      "nervous_sweat"
-    ]
+      "embarrassed",
+      "painful"
+    ],
+    "typical_expressions": [
+      "confident",
+      "fearful",
+      "shocked",
+      "embarrassed",
+      "painful"
+    ],
+    "expression_notes": "Swings cleanly from cocky bragging to pale trembling terror, wide-eyed shock, Ch 10 blushing embarrassment after fainting, and shell-shocked exhaustion."
   },
   "special_abilities": [],
   "appearance_changes": [
     {
       "chapter_range": "7-10",
       "version": "college_casual",
-      "notes": "Goes from cocky smile to pale terror, fainting, and bloodshot shell-shock."
+      "notes": "Boastful confidence turns into terror, fainting, and embarrassed recovery."
     }
   ],
+  "reference_views": {
+    "front": "characters/supporting_character_003/front.png",
+    "back": "characters/supporting_character_003/back.png",
+    "left_side": "characters/supporting_character_003/left_side.png",
+    "right_side": "characters/supporting_character_003/right_side.png",
+    "face_front": "characters/supporting_character_003/face/front.png",
+    "face_three_quarter": "characters/supporting_character_003/face/three_quarter.png",
+    "face_side_profile": "characters/supporting_character_003/face/side_profile.png",
+    "hands": "characters/supporting_character_003/hands/hands_and_props.png"
+  },
   "directory": "characters/supporting_character_003",
   "master_origin": "characters/supporting_character_003/master_origin.png",
   "master_sheet": "characters/supporting_character_003/master_sheet.png",

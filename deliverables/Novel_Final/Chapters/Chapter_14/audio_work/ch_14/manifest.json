@@ -1,0 +1,418 @@
+[
+  {
+    "idx": 1,
+    "block_idx": 0,
+    "cache_key": "7bf085db796eff9f53a162fc",
+    "duration_sec": 1.858,
+    "text": "चैप्टर चौदह: गुमशुदा की तलाश",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0001.wav"
+  },
+  {
+    "idx": 2,
+    "block_idx": 1,
+    "cache_key": "d5a006143908f38328b63446",
+    "duration_sec": 7.997,
+    "text": "शाम साढ़े चार बजे, चेन गे अकेला हॉन्टेड हाउस के प्रॉप्स रूम में खड़ा था। वो कमरे में बिखरे सामान को ग़ौर से देख रहा था जैसे किसी गहरी सोच में हो।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0002.wav"
+  },
+  {
+    "idx": 3,
+    "block_idx": 2,
+    "cache_key": "65634c7ec1c4c6887a9891a2",
+    "duration_sec": 3.919,
+    "text": "एक क़ातिल के साथ रात बिताने के लिए क्या क्या तैयारी करनी पड़ती है?",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0003.wav"
+  },
+  {
+    "idx": 4,
+    "block_idx": 3,
+    "cache_key": "a2ef9e14c1305d5e873f4659",
+    "duration_sec": 6.801,
+    "text": "आइडेंटिटी कार्ड, फ़ोन, चार्जर, लाइटर, छोटा चाकू, और मल्टी परपज़ हथौड़ा... हाँ, इस डॉल को भी ले जाना नहीं भूलना चाहिए।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0004.wav"
+  },
+  {
+    "idx": 5,
+    "block_idx": 3,
+    "cache_key": "9c3cc1cb539aadc2a4cfb914",
+    "duration_sec": 10.172,
+    "text": "चेन गे ने कल रात मिरर के सामने दिखी उस डॉल को अपने बैग में ठूँसा, और जब तसल्ली हो गई की ज़रूरत का सारा सामान आ गया है, तो उसने बैग की ज़िप बंद की और कमरे से बाहर आ गया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0005.wav"
+  },
+  {
+    "idx": 6,
+    "block_idx": 4,
+    "cache_key": "8e448488bceffcef6696789e",
+    "duration_sec": 8.329,
+    "text": "\"श्याओ वान, आज तुम जल्दी छुट्टी कर सकती हो। जाते वक़्त दरवाज़ा लॉक करना मत भूलना; मुझे कुछ ज़रूरी काम है, इसलिए मैं पहले निकल रहा हूँ।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0006.wav"
+  },
+  {
+    "idx": 7,
+    "block_idx": 5,
+    "cache_key": "6d21eee3a6ce55b1f056b728",
+    "duration_sec": 3.721,
+    "text": "\"बॉस, अभी तो सिर्फ़ शाम के पाँच बजे हैं। क्या आप कहीं घूमने जा रहे हैं?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0007.wav"
+  },
+  {
+    "idx": 8,
+    "block_idx": 6,
+    "cache_key": "bdc9bbe6ee21ff20f45f6fc0",
+    "duration_sec": 3.387,
+    "text": "\"मैंने चाबी प्रॉप्स रूम की टेबल पर छोड़ दी है, कल सुबह मिलते हैं।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0008.wav"
+  },
+  {
+    "idx": 9,
+    "block_idx": 7,
+    "cache_key": "a42dc2f182bdedd588446a2a",
+    "duration_sec": 4.114,
+    "text": "चेन गे को बात बदलते देख शू वान ने बेचारी सी शक्ल बनाकर कहा, \"ठीक है।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0009.wav"
+  },
+  {
+    "idx": 10,
+    "block_idx": 8,
+    "cache_key": "dc69d63e8a27e67d38638803",
+    "duration_sec": 7.178,
+    "text": "लेकिन जैसे ही चेन गे मुड़ा, लड़की ने हॉन्टेड हाउस के पैम्फ़लेट्स वहीं गिरा दिए और हवा की तरह प्रॉप्स रूम की तरफ़ दौड़ गई।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0010.wav"
+  },
+  {
+    "idx": 11,
+    "block_idx": 9,
+    "cache_key": "beeebebbddbffdd08819f48d",
+    "duration_sec": 11.601,
+    "text": "\"ये लड़की भी...\" शाम की हवा टेबल पर पड़े पैम्फ़लेट्स को उड़ा रही थी। चेन गे ने सर हिलाया और एक छोटा पत्थर उठा कर उन पर रख दिया, फिर आह भरी। उम्मीद करता हूँ सुबह के अख़बार में मेरी ख़बर न छपे।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0011.wav"
+  },
+  {
+    "idx": 12,
+    "block_idx": 10,
+    "cache_key": "81a7f98703b9eed877894e55",
+    "duration_sec": 13.636,
+    "text": "ऊपर से शांत दिखने के बावजूद चेन गे का दिल अंदर से बेहद घबराया हुआ था। पिछली रात के नाइटमेयर मिशन ने उसके सामने एक बिल्कुल नई दुनिया खोल दी थी और उसे समझा दिया था कि ब्लैक फ़ोन के मिशंस में ख़तरा किस हद तक हो सकता है।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0012.wav"
+  },
+  {
+    "idx": 13,
+    "block_idx": 11,
+    "cache_key": "e3a72d63e53441f50a335a4b",
+    "duration_sec": 5.859,
+    "text": "ट्रायल मिशन ज़रूर डेली मिशन से ज़्यादा ख़तरनाक होगा; आज रात मुझे बहुत सँभाल कर रहना पड़ेगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0013.wav"
+  },
+  {
+    "idx": 14,
+    "block_idx": 12,
+    "cache_key": "e025d784c9fee35dc8fcab98",
+    "duration_sec": 14.356,
+    "text": "अंधेरा होने से पहले ही चेन गे अपनी साइकिल लेकर पिंग आन अपार्टमेंट्स की तरफ़ निकल पड़ा। मिशन की जानकारी में सिर्फ़ जगह का नाम दिया गया था। रास्ता ढूँढने के लिए चेन गे ने गूगल मैप्स और नौ महीने पहले की उस ऑनलाइन शिकायत की मदद ली।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0014.wav"
+  },
+  {
+    "idx": 15,
+    "block_idx": 12,
+    "cache_key": "df88b10684ed14cdb7751728",
+    "duration_sec": 4.045,
+    "text": "इसके बावजूद अपनी मंज़िल तक पहुँचने में उसे पूरा दो घंटे लग गए।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0015.wav"
+  },
+  {
+    "idx": 16,
+    "block_idx": 13,
+    "cache_key": "68fd5b73a8c0632d43df50c0",
+    "duration_sec": 3.428,
+    "text": "क्या इतनी वीरान और अलग थलग जगह पर भी कोई रहना चाहेगा?",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0016.wav"
+  },
+  {
+    "idx": 17,
+    "block_idx": 14,
+    "cache_key": "90512a9fed97350f2e239fdc",
+    "duration_sec": 12.057,
+    "text": "अपार्टमेंट बिल्डिंग तक जाने वाली सड़क घुमावदार थी और चारों तरफ़ जंगली झाड़ियाँ उगी हुई थीं। वहाँ स्ट्रीट लाइट्स भी न के बराबर थीं, और पेड़ों की टहनियों के बीच से चेन गे को एक स्लेटी रंग की बिल्डिंग की झलक दिखी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0017.wav"
+  },
+  {
+    "idx": 18,
+    "block_idx": 15,
+    "cache_key": "ad6eb519ea42f22acc6e226b",
+    "duration_sec": 11.744,
+    "text": "रास्ते में चेन गे ने जितने लोगों से हो सका पूछा, लेकिन ज़्यादातर ने पिंग आन अपार्टमेंट्स का नाम भी नहीं सुना था। आख़िर में, क़रीब साथ साल के एक बुज़ुर्ग ने उसे सही रास्ता बताया और साथ में एक छोटी सी सलाह भी दी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0018.wav"
+  },
+  {
+    "idx": 19,
+    "block_idx": 15,
+    "cache_key": "4cb75c5772b4703c36d6dbb3",
+    "duration_sec": 7.111,
+    "text": "उन्होंने चेन गे को बताया कि वो जगह भूतिया और श्रापित है, इसलिए दिन के उजाले में भी ज़्यादातर लोग उससे दूर ही रहते हैं।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0019.wav"
+  },
+  {
+    "idx": 20,
+    "block_idx": 16,
+    "cache_key": "e6d2764da831a6107960d299",
+    "duration_sec": 6.813,
+    "text": "चेन गे को समझ नहीं आया कि क्या कहे। अगर ब्लैक फ़ोन का मिशन न होता, तो कौन अपनी मर्ज़ी से ऐसी जगह पर रात बिताने आता?!",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0020.wav"
+  },
+  {
+    "idx": 21,
+    "block_idx": 17,
+    "cache_key": "825ffc6a3688cbf4f097b515",
+    "duration_sec": 14.16,
+    "text": "अभी शाम के छह बजकर पचास मिनट हुए हैं, और मिशन के मुताबिक़ मुझे रात ग्यारह बजे तक वहाँ पहुँचना है। इसका मतलब मेरे पास आस पास नज़र डालने के लिए काफ़ी वक़्त है। घुमावदार सड़क पर चलते हुए चेन गे घने जंगल के अंदर दाख़िल हुआ।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0021.wav"
+  },
+  {
+    "idx": 22,
+    "block_idx": 17,
+    "cache_key": "cceadbdec3d44e152b5e18a9",
+    "duration_sec": 4.137,
+    "text": "काफ़ी दूर चलने के बाद आख़िरकार उसे वो मशहूर श्रापित बिल्डिंग दिखाई दी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0022.wav"
+  },
+  {
+    "idx": 23,
+    "block_idx": 18,
+    "cache_key": "abe9ea3c6f37fe09b64736fd",
+    "duration_sec": 11.803,
+    "text": "आहटें के चारों तरफ़ एक ऊँची स्लेटी दीवार थी, और बाहर निकलने का सिर्फ़ एक ही रास्ता था। भले ही दोनों तरफ़ खुलने वाला लोहे का गेट पुराना हो कर ज़ंग खा चुका था, लेकिन उस पर एक बिल्कुल नया ताला लगा हुआ था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0023.wav"
+  },
+  {
+    "idx": 24,
+    "block_idx": 19,
+    "cache_key": "0a6ff45ca0b13e456fe93d27",
+    "duration_sec": 7.668,
+    "text": "अजीब बात है, गेट इतना पुराना है लेकिन ताला बिल्कुल नया... पर रुको, ये क्या है? गेट की लोहे की सलाखों पर एक सफ़ेद काग़ज़ चिपका हुआ था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0024.wav"
+  },
+  {
+    "idx": 25,
+    "block_idx": 19,
+    "cache_key": "748670d909cd6215d3292519",
+    "duration_sec": 6.808,
+    "text": "चेन गे को लगा ये कोई इश्तेहार होगा, लेकिन जब उसने उसपे फ़्लैशलाइट मारी, तो देखा कि वो एक गुमशुदा इंसान का नोटिस था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0025.wav"
+  },
+  {
+    "idx": 26,
+    "block_idx": 20,
+    "cache_key": "16f03e279de8d07294638ef5",
+    "duration_sec": 12.712,
+    "text": "\"झांग चिंग, महिला, उम्र सत्ताईस साल, क़द एक सौ सत्तावन सेंटीमीटर, दुबली पतली। उनकी दायीं आँख के नीचे एक तिल है। उन्हें लाल कपड़े पहनना पसंद है। अगर कोई भी जानकारी मिले, तो प्लीज़ मिस्टर वांग से संपर्क करें।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0026.wav"
+  },
+  {
+    "idx": 27,
+    "block_idx": 20,
+    "cache_key": "dfedae73fd8d5d498cde2ec9",
+    "duration_sec": 2.635,
+    "text": "सही पता बताने वाले को नक़द इनाम दिया जाएगा!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0027.wav"
+  },
+  {
+    "idx": 28,
+    "block_idx": 21,
+    "cache_key": "85962c7fabd5dcb74fdfb819",
+    "duration_sec": 8.713,
+    "text": "नोटिस पर इस मिस्टर वांग का फ़ोन नंबर और पता भी लिखा था। जिस बात ने चेन गे का ध्यान खींचा वो ये थी कि नोटिस पर लिखा पता इसी श्रापित अपार्टमेंट का था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0028.wav"
+  },
+  {
+    "idx": 29,
+    "block_idx": 22,
+    "cache_key": "16af0836495ae38b2a6b15a5",
+    "duration_sec": 10.578,
+    "text": "\"ये तो सच में बड़ा अजीब है।\" चेन गे का ख़तरे का एहसास जग गया। उसने फ़ोन निकल कर उस नोटिस की फ़ोटो खींची और अंदर कम्पाउंड में दाख़िल हो गया। ये जगह उसकी उम्मीद से कहीं ज़्यादा बड़ी थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0029.wav"
+  },
+  {
+    "idx": 30,
+    "block_idx": 22,
+    "cache_key": "5a3276b2a980935d0b9d92ca",
+    "duration_sec": 6.86,
+    "text": "मुख्य बिल्डिंग तीन मंज़िला थी, और उसके बग़ल में दो छोटी इमारतें थीं जो देखने में स्टोररूम और वॉटर पम्प रूम लग रही थीं।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0030.wav"
+  },
+  {
+    "idx": 31,
+    "block_idx": 23,
+    "cache_key": "dc59ce2a1b6a3ba1dee93206",
+    "duration_sec": 10.226,
+    "text": "उसका पेंट जिस तरह उखाड़ रहा था, उससे लगता है कि ये बिल्डिंग कम से कम बीस से तीस साल पुरानी तो होगी ही। हालाँकि ये जगह उतनी गंदी या उजड़ी हुई नहीं थी जितना कोई सोच सकता था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0031.wav"
+  },
+  {
+    "idx": 32,
+    "block_idx": 23,
+    "cache_key": "1e86fd9dac3abc066ea2fd4c",
+    "duration_sec": 4.349,
+    "text": "कम्पाउंड बिल्कुल साफ़ था, कहीं कचरा नहीं था, और घास भी सलीक़े से काटी गई थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0032.wav"
+  },
+  {
+    "idx": 33,
+    "block_idx": 24,
+    "cache_key": "c0ac7419147dde70c8cf047e",
+    "duration_sec": 6.58,
+    "text": "अपनी साइकिल घास पर खड़ी करने के बाद चेन गे अपना बैकपैक लेकर मुख्य बिल्डिंग के अंदर गया। \"हेलो, कोई है क्या?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0033.wav"
+  },
+  {
+    "idx": 34,
+    "block_idx": 25,
+    "cache_key": "24492a56a6c7f592883cfab5",
+    "duration_sec": 5.662,
+    "text": "लंबा कॉरिडोर अंधेरे में डूबा था। क़रीब दस सेकंड बाद, सीढ़ियों के सबसे क़रीब वाला दरवाज़ा ज़रा सा खुला।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0034.wav"
+  },
+  {
+    "idx": 35,
+    "block_idx": 26,
+    "cache_key": "41d8dccf6a46463eecb13e94",
+    "duration_sec": 9.279,
+    "text": "\"नमस्ते।\" चेन गे उस दरवाज़े की तरफ़ बढ़ा, लेकिन अंदर खड़ा शख़्स कुछ ज़्यादा मेहमान नवाज़ नहीं लग रहा था क्योंकि दरवाज़ा सिर्फ़ एक झरोखे जितना खुल कर रुक गया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0035.wav"
+  },
+  {
+    "idx": 36,
+    "block_idx": 26,
+    "cache_key": "7380ce3681b3a8c5c9271d2a",
+    "duration_sec": 12.601,
+    "text": "कमरे के अंदर लाइट नहीं जल रही थी, और चेन गे बस इतना देख पाया की दरवाज़े के पीछे एक औरत खड़ी है। उसकी आँखें ख़ून की तरह लाल थीं, जैसे उसे देर रात तक जागने की आदत हो। इस वजह से वो बेहद थकी हुई लग रही थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0036.wav"
+  },
+  {
+    "idx": 37,
+    "block_idx": 27,
+    "cache_key": "0e670a8517756cb6daf1dcf2",
+    "duration_sec": 7.755,
+    "text": "\"मैं बस ये पूछना चाहता था कि यहाँ एक रात रुकने का कितना किराया लगेगा,\" चेन गे ने जितनी नर्मी और प्यार से हो सके उतने मिठास से कहा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0037.wav"
+  },
+  {
+    "idx": 38,
+    "block_idx": 27,
+    "cache_key": "56659e11d3fef243dc9514b2",
+    "duration_sec": 7.08,
+    "text": "लेकिन उसे हैरानी तब हुई जब जवाब में सिर्फ़ एक खिसियायी हुई हँसी आई, और दरवाज़ा उसके मुँह पर धड़ाम से बंद हो गया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0038.wav"
+  },
+  {
+    "idx": 39,
+    "block_idx": 28,
+    "cache_key": "7147b6446bad427d5d06e598",
+    "duration_sec": 13.212,
+    "text": "\"हैं?\" इससे पहले की वो समझ पाता की अभी क्या हुआ, उसे दूसरी मंज़िल से किसी के क़दमों की आवाज़ आई। कॉरिडोर के कोने में लगी आवाज़ से जलने वाली एक अकेली लाइट जल उठी, और एक लँगड़ाता हुआ अधेड़ उम्र का आदमी नीचे उतर कर आने लगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0039.wav"
+  },
+  {
+    "idx": 40,
+    "block_idx": 29,
+    "cache_key": "8aa227eb51851accecc9e17e",
+    "duration_sec": 7.487,
+    "text": "ऐसा लगा कि उसने चेन गे की बात सुन ली थी क्योंकि उसने आते ही पहली बात कही, \"तुम मेरे यहाँ रुकना चाहते हो? कितने दिन रुकने का इरादा है?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0040.wav"
+  },
+  {
+    "idx": 41,
+    "block_idx": 30,
+    "cache_key": "22a213c0c75cf94fad03339e",
+    "duration_sec": 3.89,
+    "text": "\"आप लैंडलॉर्ड हैं?\" चेन गे आगे बढ़ा। \"मुझे बस एक ही रात के लिए रुकना है?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0041.wav"
+  },
+  {
+    "idx": 42,
+    "block_idx": 31,
+    "cache_key": "51de7dcf4dc985b8c4268d49",
+    "duration_sec": 9.733,
+    "text": "\"सिर्फ़ एक रात?\" लँगड़ाते आदमी ने चेन गे को ऊपर से नीचे तक ऐसे देखा जैसे उसका दिमाग़ पढ़ने की कोशिश कर रहा हो। \"ठीक है, अपना आई डी दो, और पेमेंट दूसरी मंज़िल पर होगी।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0042.wav"
+  },
+  {
+    "idx": 43,
+    "block_idx": 32,
+    "cache_key": "5d0bae6bc591c08d5727796d",
+    "duration_sec": 13.474,
+    "text": "चेन गे अभी उस आदमी के पीछे ऊपर जाने ही वाला था कि बाहर से एक तेज़ आवाज़ आई। ऐसा लगा जैसे किसी ने लोहे का गेट झटके से खोल दिया हो। ये सुनकर लँगड़ाते आदमी के माथे पर बल पड़ गए, और उसका चेहरा ग़ुस्सा और नफ़रत से बिगड़ गया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0043.wav"
+  },
+  {
+    "idx": 44,
+    "block_idx": 32,
+    "cache_key": "7c8da009d361df2ae3dee78a",
+    "duration_sec": 12.116,
+    "text": "वो वहीं रुक गया, तो चेन गे को भी मजबूरन रुकना पड़ा। कुछ ही देर में, एक और अधेड़ उम्र का आदमी अंदर आया जो बेहद थका हुआ दिख रहा था। उसने पुराने फटे पुराने कपड़े पहने थे और उसके हाथ में काग़ज़ों की एक गद्दी थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0044.wav"
+  },
+  {
+    "idx": 45,
+    "block_idx": 33,
+    "cache_key": "b8d4d0839ebae4c7ba23e030",
+    "duration_sec": 11.125,
+    "text": "\"वांग ची, मैंने तुमसे कितनी बार कहा है कि तुम्हारी गर्लफ़्रेंड यहाँ नहीं है?! अगर तुमने अपनी ये ज़िद नहीं छोड़ी, तो मुझे पुलिस बुलानी पड़ेगी!\" लँगड़ाता आदमी सीढ़ियों के बीचों बीच खड़ा हो कर रास्ता रोकने लगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0045.wav"
+  },
+  {
+    "idx": 46,
+    "block_idx": 34,
+    "cache_key": "e07ea33656cca97161ca20af",
+    "duration_sec": 5.046,
+    "text": "दूसरे आदमी ने उसकी बात पर कोई ध्यान नहीं दिया और अपना सर झुकाये ऊपर चढ़ना जारी रखा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0046.wav"
+  },
+  {
+    "idx": 47,
+    "block_idx": 35,
+    "cache_key": "54fd354fc026795c233c5888",
+    "duration_sec": 10.454,
+    "text": "\"ओये, मैं तुमसे बात कर रहा हूँ!\" लँगड़ाते आदमी ने उसे एक लात मार दी, जिससे वो बेचारा बिना सँभले दीवार से जा टकराया। उसके हाथ से काग़ज़ों की गद्दी छूट गई और पूरी सीढ़ियों पर बिखर गई।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0047.wav"
+  },
+  {
+    "idx": 48,
+    "block_idx": 35,
+    "cache_key": "383df63d8a069904d7139055",
+    "duration_sec": 3.271,
+    "text": "उनमें से एक काग़ज़ उड़ कर सीधा चेन गे के पैरों के पास आ गिरा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0048.wav"
+  },
+  {
+    "idx": 49,
+    "block_idx": 36,
+    "cache_key": "dfa07e72d608be1f7499f4be",
+    "duration_sec": 10.139,
+    "text": "ये तो वही गुमशुदा इंसान वाला नोटिस है जो मैंने बाहर देखा था, चेन गे ने अपनी आँखें सिकोड़ते हुए सोचा। उसने चुपचाप वो काग़ज़ उठाया और अपने सामने चल रहे इस तमाशे को देखता रहा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0049.wav"
+  },
+  {
+    "idx": 50,
+    "block_idx": 37,
+    "cache_key": "dff5bcdab46cb2ab1bdefaf9",
+    "duration_sec": 13.332,
+    "text": "उस अधेड़ उम्र के आदमी ने लँगड़ाते आदमी के हमले का कोई जवाब नहीं दिया। वो ज़मीन से धीरे धीरे उठा और बिना एक शब्द बोले ज़मीन पर बिखरे नोटिसेज़ समेटने लगा। उसे देख कर चेन गे को किसी लड़खड़ाते हुए बेजान ज़ॉम्बी की याद आ गई।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0050.wav"
+  },
+  {
+    "idx": 51,
+    "block_idx": 38,
+    "cache_key": "c42a8121871037f9907dbb30",
+    "duration_sec": 9.342,
+    "text": "\"इसकी बातों पर ध्यान मत दो, ये आदमी पागल है।\" लँगड़ाते आदमी ने चेन गे को हाथ हिला कर ऊपर आने का इशारा किया। लगता था उसने उस आदमी को समझाना छोड़ दिया था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0051.wav"
+  },
+  {
+    "idx": 52,
+    "block_idx": 39,
+    "cache_key": "772bc8e3d1478284db4092c7",
+    "duration_sec": 9.134,
+    "text": "पागल? जब चेन गे उस आदमी के बग़ल से गुज़रा, तो उसने चोरी छिपे उस पर एक नज़र डाली। मिशन की जानकारी में एक पागल इंसान का ज़िक्र था, तो क्या ये वही हो सकता है?",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_14/audio_work/ch_14/chunk_0052.wav"
+  }
+]

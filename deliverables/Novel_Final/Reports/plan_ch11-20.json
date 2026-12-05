@@ -1,0 +1,92 @@
+[
+  {
+    "chapter": 11,
+    "source_blocks": 48,
+    "hinglish_chars": 8842,
+    "optimized_chars": 8842,
+    "tts_chars": 7733,
+    "chunk_count": 58,
+    "est_duration_sec": 469.8055893074119
+  },
+  {
+    "chapter": 12,
+    "source_blocks": 37,
+    "hinglish_chars": 7804,
+    "optimized_chars": 7804,
+    "tts_chars": 6941,
+    "chunk_count": 46,
+    "est_duration_sec": 421.688942891859
+  },
+  {
+    "chapter": 13,
+    "source_blocks": 38,
+    "hinglish_chars": 8141,
+    "optimized_chars": 8099,
+    "tts_chars": 7145,
+    "chunk_count": 49,
+    "est_duration_sec": 434.0826245443499
+  },
+  {
+    "chapter": 14,
+    "source_blocks": 40,
+    "hinglish_chars": 8296,
+    "optimized_chars": 8296,
+    "tts_chars": 7316,
+    "chunk_count": 52,
+    "est_duration_sec": 444.4714459295261
+  },
+  {
+    "chapter": 15,
+    "source_blocks": 36,
+    "hinglish_chars": 8205,
+    "optimized_chars": 8205,
+    "tts_chars": 7266,
+    "chunk_count": 50,
+    "est_duration_sec": 441.4337788578372
+  },
+  {
+    "chapter": 16,
+    "source_blocks": 32,
+    "hinglish_chars": 8364,
+    "optimized_chars": 8364,
+    "tts_chars": 7350,
+    "chunk_count": 48,
+    "est_duration_sec": 446.5370595382746
+  },
+  {
+    "chapter": 17,
+    "source_blocks": 40,
+    "hinglish_chars": 8742,
+    "optimized_chars": 8742,
+    "tts_chars": 7733,
+    "chunk_count": 53,
+    "est_duration_sec": 469.8055893074119
+  },
+  {
+    "chapter": 18,
+    "source_blocks": 40,
+    "hinglish_chars": 7984,
+    "optimized_chars": 7984,
+    "tts_chars": 7103,
+    "chunk_count": 51,
+    "est_duration_sec": 431.5309842041312
+  },
+  {
+    "chapter": 19,
+    "source_blocks": 39,
+    "hinglish_chars": 7935,
+    "optimized_chars": 7923,
+    "tts_chars": 7137,
+    "chunk_count": 53,
+    "est_duration_sec": 433.5965978128797
+  },
+  {
+    "chapter": 20,
+    "source_blocks": 45,
+    "hinglish_chars": 9248,
+    "optimized_chars": 9248,
+    "tts_chars": 8158,
+    "chunk_count": 60,
+    "est_duration_sec": 495.6257594167679
+  }
+]

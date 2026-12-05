@@ -1,0 +1,506 @@
+[
+  {
+    "idx": 1,
+    "block_idx": 0,
+    "cache_key": "4684109017ef1480df3849ba",
+    "duration_sec": 1.502,
+    "text": "चैप्टर सात: घोस्ट मैरिज",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0001.wav"
+  },
+  {
+    "idx": 2,
+    "block_idx": 1,
+    "cache_key": "526da72755abc3c5d6f15d0a",
+    "duration_sec": 4.908,
+    "text": "\"ज़हर को ज़हर से काटना? क्या तुम्हें लगता है हम इतनी आसानी से बेवकूफ़ बन जाएँगे?!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0002.wav"
+  },
+  {
+    "idx": 3,
+    "block_idx": 2,
+    "cache_key": "46502161f0873fa32ace979b",
+    "duration_sec": 4.312,
+    "text": "\"भाई, बस मुझे मेरे फ़ोन की डिस्प्ले ठीक कराने के पैसे दे दो और मैं चला जाऊँगा।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0003.wav"
+  },
+  {
+    "idx": 4,
+    "block_idx": 3,
+    "cache_key": "592c3c8170ef2e5ff2162c91",
+    "duration_sec": 4.118,
+    "text": "\"तुम्हें लगता है डिस्काउंटेड टिकट देकर ये बात रफ़ा दफ़ा कर दोगे? बिल्कुल नहीं!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0004.wav"
+  },
+  {
+    "idx": 5,
+    "block_idx": 4,
+    "cache_key": "6a3bfa6b8a0c3a4a9b41fb81",
+    "duration_sec": 13.94,
+    "text": "काफ़ी देर तक बहस चलने के बाद भी किसी विज़िटर में हॉन्टेड हाउस के अंदर जाने का कोई इरादा नज़र नहीं आया। वो सब गेट के बाहर ऐसे डट कर खड़े रहे जैसे एंट्रेंस कोई माइनफ़ील्ड की लाइन हो। वो इतने डरे हुए थे कि चेन गे भी आह भरे बिना नहीं रह सका।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0005.wav"
+  },
+  {
+    "idx": 6,
+    "block_idx": 4,
+    "cache_key": "e7dc3927620fb2794508544b",
+    "duration_sec": 9.671,
+    "text": "\"कोई एक बार ट्राय करने के लिए भी अंदर आने की हिम्मत नहीं कर रहा? मेरा हॉन्टेड हाउस तो बिल्कुल भी डरावना नहीं है; अगर यक़ीन नहीं है, तो आराम से ऑनलाइन रिव्यूज़ चेक कर लो।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0006.wav"
+  },
+  {
+    "idx": 7,
+    "block_idx": 5,
+    "cache_key": "57234a262b4a06cf4111278a",
+    "duration_sec": 3.226,
+    "text": "उसके इतना कहते ही, भीड़ में से कुछ लोगों ने सच में ऐसा किया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0007.wav"
+  },
+  {
+    "idx": 8,
+    "block_idx": 6,
+    "cache_key": "a5849c7cb922c4d58e2dcaf6",
+    "duration_sec": 3.601,
+    "text": "\"सच में, सारे रिव्यूज़ में यही लिखा है कि ये जगह डरावनी नहीं है।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0008.wav"
+  },
+  {
+    "idx": 9,
+    "block_idx": 7,
+    "cache_key": "ef1da0ba8555c082a9adbf2a",
+    "duration_sec": 5.685,
+    "text": "\"इसमें बस एक ही अच्छी चीज़ है कि शायद इन्होंने भूत का रोल करने के लिए एक ख़ूबसूरत लड़की को रखा है।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0009.wav"
+  },
+  {
+    "idx": 10,
+    "block_idx": 8,
+    "cache_key": "94931560ad1fee696949e9b6",
+    "duration_sec": 1.509,
+    "text": "\"तो, क्या हम एक बार ट्राय करें?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0010.wav"
+  },
+  {
+    "idx": 11,
+    "block_idx": 9,
+    "cache_key": "616a54fca012d52890d94b3b",
+    "duration_sec": 11.055,
+    "text": "एक और लंबे इंतज़ार के बाद, आख़िरकार कोई आगे बढ़ा। \"डरपोकों की फ़ौज, ये बस एक हॉन्टेड हाउस ही तो है, कितना ही डरावना हो सकता है? मैंने ढेर सारी इंसानी लाशें देखी हैं; तुम्हें लगता है मैं इससे डरूँगा?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0011.wav"
+  },
+  {
+    "idx": 12,
+    "block_idx": 10,
+    "cache_key": "c5116c46f94d80b7755dbf9e",
+    "duration_sec": 5.653,
+    "text": "जो लड़का आगे आया था उसकी भौंहें घनी थीं और बाल क्रू कट में थे। देखने में वो काफ़ी साधारण सा लग रहा था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0012.wav"
+  },
+  {
+    "idx": 13,
+    "block_idx": 11,
+    "cache_key": "26694c1bad7b638ee1139f58",
+    "duration_sec": 3.589,
+    "text": "\"भाई, हमसे मज़ाक़ करना बंद करो। फेंकने की भी एक हद होती है।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0013.wav"
+  },
+  {
+    "idx": 14,
+    "block_idx": 12,
+    "cache_key": "b04aca1f2e6795c80fadb68d",
+    "duration_sec": 4.778,
+    "text": "\"तुम्हारी उम्र ही क्या है? और तुम चाहते हो हम मान लें की तुमने असली इंसानी लाशें देखी हैं?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0014.wav"
+  },
+  {
+    "idx": 15,
+    "block_idx": 13,
+    "cache_key": "4c7a4c8be8d8950958ac7769",
+    "duration_sec": 3.24,
+    "text": "\"हम सब यहाँ डरपोक हैं, तो तुम हमसे झूठ क्यूँ बोल रहे हो?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0015.wav"
+  },
+  {
+    "idx": 16,
+    "block_idx": 14,
+    "cache_key": "6371c42d1d3ef837694f0cf5",
+    "duration_sec": 10.763,
+    "text": "जैसे ही मज़ाक़ उड़ाती हुई आवाज़ें बढ़ने लगीं, एक काफ़ी धीमी मगर मज़बूत आवाज़ ने उस शोर को चीर दिया। \"ये झूठ नहीं बोल रहा। इंसानी लाशों का सामना करना हम जैसे लोगों के लिए सच में रोज़ का काम है।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0016.wav"
+  },
+  {
+    "idx": 17,
+    "block_idx": 15,
+    "cache_key": "da2662c6843a14f1ce787bfa",
+    "duration_sec": 7.963,
+    "text": "भीड़ उस आवाज़ की तरफ़ मुड़ी, और उन्होंने देखा कि सन हैट और व्हाइट ड्रेस पहने एक लंबी, पतली लड़की पार्क के एंट्रेंस से चल कर आ रही थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0017.wav"
+  },
+  {
+    "idx": 18,
+    "block_idx": 15,
+    "cache_key": "c9ebf0d83c3af6f8bc04bbc3",
+    "duration_sec": 10.6,
+    "text": "उसके चेहरे के भाव बेहद ठंडे थे, और ऐसा लग रहा था जैसे वो अपने साथ एक पर्सनल एयर कंडीशनर लेकर चल रही हो क्योंकि उसके आस पास का टेम्परेचर काफ़ी कम महसूस हो रहा था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0018.wav"
+  },
+  {
+    "idx": 19,
+    "block_idx": 16,
+    "cache_key": "13f793954e738b8c610eed99",
+    "duration_sec": 9.759,
+    "text": "\"सीनियर!\" वो लड़का ख़रगोश की तरह उछल कर उस लड़की की तरफ़ लपका और उसका बैग उठाने में मदद करने की कोशिश की, लेकिन लड़की की बर्फ़ीली नज़र ने उसे वहीं रोक दिया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0019.wav"
+  },
+  {
+    "idx": 20,
+    "block_idx": 16,
+    "cache_key": "4a8e4ceff19322c97db58925",
+    "duration_sec": 5.805,
+    "text": "वो घबराया सा अपनी जगह पर खड़ा रह गया, और उसके चेहरे पर एक अजीब मगर तमीज़दार मुस्कान थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0020.wav"
+  },
+  {
+    "idx": 21,
+    "block_idx": 17,
+    "cache_key": "fc4a39971b214dcb1e407962",
+    "duration_sec": 7.054,
+    "text": "\"रुको, क्या तुमने अभी इन्हें सीनियर बुलाया? तुम दोनों अभी भी स्टूडेंट्स हो?\" चेन गे का ध्यान भी इन दोनों जवान लोगों की तरफ़ खिंच गया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0021.wav"
+  },
+  {
+    "idx": 22,
+    "block_idx": 18,
+    "cache_key": "ab3e869a30fb3d32d5ca59e8",
+    "duration_sec": 9.714,
+    "text": "\"हम ज्यूज्यांग मेडिकल यूनिवर्सिटी के फ़ॉरेंसिक साइंस के स्टूडेंट्स हैं। मेरा नाम हे सान है, और ये मेरी सीनियर हैं, गाओ रू श्वे।\" वो लड़का चेन गे की तरफ़ देख कर मुस्कुराया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0022.wav"
+  },
+  {
+    "idx": 23,
+    "block_idx": 18,
+    "cache_key": "5fec8788cc795a20e4205157",
+    "duration_sec": 8.341,
+    "text": "\"जो वीडियो आपने कल रात अपलोड किया था वो हमारे कॉलेज के फ़ोरम पर शेयर हुआ था, और उसे देखने के बाद मेरी सीनियर ने इस जगह आने का फ़ैसला किया।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0023.wav"
+  },
+  {
+    "idx": 24,
+    "block_idx": 19,
+    "cache_key": "261c760941cebd815285e05b",
+    "duration_sec": 4.128,
+    "text": "\"ये इतनी डोर डोर रहने वाली ख़ूबसूरत लड़की एक फ़ॉरेंसिक डॉक्टर है?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0024.wav"
+  },
+  {
+    "idx": 25,
+    "block_idx": 20,
+    "cache_key": "493aa00c8fb8277ea59874e6",
+    "duration_sec": 4.001,
+    "text": "\"वैसे, उनकी पर्सनैलिटी उनके प्रोफ़ेशन से अच्छी तरह मैच करती है।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0025.wav"
+  },
+  {
+    "idx": 26,
+    "block_idx": 21,
+    "cache_key": "a574211d6f93b96e1d426858",
+    "duration_sec": 2.339,
+    "text": "\"मिस, कैसा रहेगा अगर हम दोस्त बन जाएँ...\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0026.wav"
+  },
+  {
+    "idx": 27,
+    "block_idx": 22,
+    "cache_key": "a55ebd49f0c08be3daae61ca",
+    "duration_sec": 10.796,
+    "text": "मेल विज़िटर्स उस लड़की के आस पास भीड़ लगाने लगे। उसके रक्षक की तरह खड़े होते हुए हे सान बस मुस्कुराया और बोला, \"मुझे नहीं लगता आप सब समझ रहे हैं कि आप किस चीज़ में हाथ डाल रहे हैं।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0027.wav"
+  },
+  {
+    "idx": 28,
+    "block_idx": 22,
+    "cache_key": "fa0bc892a7ed85176ff6f038",
+    "duration_sec": 9.134,
+    "text": "एक सुबह मेरी सीनियर ने कुछ मेंढक या चूहे चीर फाड़ कर खोले थे, लेकिन हाथ धोने के तुरंत बाद वो बिना किसी असर के ख़ुशी ख़ुशी कैंटीन जाकर ब्रेज़्ड मीट खाने लगीं;",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0028.wav"
+  },
+  {
+    "idx": 29,
+    "block_idx": 22,
+    "cache_key": "3cdbb7f2b39a40801d56b294",
+    "duration_sec": 11.07,
+    "text": "और कल रात देर से जब वो लैब के पास से गुज़र रही थीं और उन्होंने फ़ॉर्मैल्डिहाइड में भीगी लाशों को देखा, तो उन्होंने जम्हाई लेकर उन्हें अच्छे से ग्रीट किया। मेरी सलाह मानो और अपनी हैसियत देख लो।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0029.wav"
+  },
+  {
+    "idx": 30,
+    "block_idx": 22,
+    "cache_key": "5f54c8409f2eda9c67380b32",
+    "duration_sec": 7.584,
+    "text": "जितने मर्दों का इन्होंने ऑपरेशन किया है, वो गिनती शायद उससे ज़्यादा है जितनी लड़कियों का आप में से किसी ने आज तक हाथ भी पकड़ा होगा।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0030.wav"
+  },
+  {
+    "idx": 31,
+    "block_idx": 23,
+    "cache_key": "190294dd82f9d35faf464a48",
+    "duration_sec": 7.397,
+    "text": "इस अनोखे इंट्रोडक्शन ने वही असर दिखाया जो वो चाहता था; देखते ही देखते उस लड़की के चारों तरफ़ दो मीटर का घेरा ख़ाली हो गया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0031.wav"
+  },
+  {
+    "idx": 32,
+    "block_idx": 24,
+    "cache_key": "689832978900dbc79199b2fc",
+    "duration_sec": 4.705,
+    "text": "उस लड़के का इंट्रोडक्शन सुनकर चेन गे को भी तेज़ सर दर्द महसूस होने लगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0032.wav"
+  },
+  {
+    "idx": 33,
+    "block_idx": 24,
+    "cache_key": "f051d2b914e5b110926ad617",
+    "duration_sec": 11.552,
+    "text": "आख़िरकार नाइटमेयर मिशन पूरा करके रिवॉर्ड हासिल करना उसके लिए बिल्कुल आसान नहीं था, लेकिन उसके अपडेटेड हॉन्टेड हाउस में आने वाले पहले चैलेंजर्स फ़ॉरेंसिक साइंस के स्टूडेंट्स की जोड़ी निकली।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0033.wav"
+  },
+  {
+    "idx": 34,
+    "block_idx": 24,
+    "cache_key": "674cbfb3b6c4081249ee513e",
+    "duration_sec": 6.835,
+    "text": "क्योंकि उनकी डिग्री ही फ़ॉरेंसिक साइंस में थी, तो ज़ाहिर है उनका डर बर्दाश्त करने का लेवल आम लोगों से कहीं ज़्यादा होगा!",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0034.wav"
+  },
+  {
+    "idx": 35,
+    "block_idx": 25,
+    "cache_key": "9facf9e5f13477ba1104f335",
+    "duration_sec": 10.065,
+    "text": "\"क्या अब हम अंदर जा सकते हैं?\" वो लड़की बेचैनी से चल कर चेन गे के सामने आ खड़ी हुई। वो पहले से ही लंबी थी, लेकिन हील्स पहन कर वो लगभग चेन गे के बराबर हाइट की हो गई थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0035.wav"
+  },
+  {
+    "idx": 36,
+    "block_idx": 26,
+    "cache_key": "3170a8088dfcd656294b466f",
+    "duration_sec": 11.393,
+    "text": "\"असली टिकट की क़ीमत बीस है, तो फ़िफ़्टी परसेंट डिस्काउंट के साथ ये दस की होगी। अंदर जाने से पहले, मैं हॉन्टेड हाउस का बैकग्राउंड और एक वॉर्निंग देना चाहूँगा।\" चेन गे को ब्लैक फ़ोन के दिए हुए टिप्स याद थे।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0036.wav"
+  },
+  {
+    "idx": 37,
+    "block_idx": 26,
+    "cache_key": "9b1d758261e0783bf2462948",
+    "duration_sec": 8.157,
+    "text": "एक हॉन्टेड हाउस की तीन सबसे ज़रूरी ख़ासियतों में से एक उसका प्लॉट और बैकग्राउंड होता था। इससे विज़िटर्स को माहौल में ढलने में मदद मिलती थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0037.wav"
+  },
+  {
+    "idx": 38,
+    "block_idx": 27,
+    "cache_key": "e358cb3ad180f5f872498f65",
+    "duration_sec": 10.328,
+    "text": "\"पहले, एक इंट्रोडक्शन। भले ही कई ऑनलाइन रिव्यूज़ कहते हैं कि मेरा हॉन्टेड हाउस डरावना नहीं है, लेकिन एक ज़िम्मेदार मालिक के तौर पर मैं आप दोनों को कुछ सच्चाई बताना चाहता हूँ।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0038.wav"
+  },
+  {
+    "idx": 39,
+    "block_idx": 27,
+    "cache_key": "a472d6cfc145073172f7d3e5",
+    "duration_sec": 12.093,
+    "text": "जिस ज़मीन पर हम खड़े हैं वो पचास साल पहले ज्यूज्यांग सिटी की सबसे बड़ी मास ग्रेव थी। तीस साल पहले, सिटी प्लैनिंग की वजह से उन्होंने क़ब्रों को बराबर करके इस जगह पर ज्यूज्यांग सिटी हॉस्पिटल बना दिया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0039.wav"
+  },
+  {
+    "idx": 40,
+    "block_idx": 27,
+    "cache_key": "c44608fe78087291695effd9",
+    "duration_sec": 3.531,
+    "text": "इसके बाद क्या हुआ ये आप इंटरनेट पर आसानी से ढूँढ सकते हैं।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0040.wav"
+  },
+  {
+    "idx": 41,
+    "block_idx": 27,
+    "cache_key": "ba367ea0734a09953fff5029",
+    "duration_sec": 12.348,
+    "text": "ऐसी कई घटनाएँ बार बार होने की वजह से जिन्हें समझाया नहीं जा सकता था, हॉस्पिटल को बंद करने पर मजबूर होना पड़ा, और मेरा हॉन्टेड हाउस उसी पिछली तरफ़ बनी हॉस्पिटल बिल्डिंग को रीमॉडल करके बनाया गया है।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0041.wav"
+  },
+  {
+    "idx": 42,
+    "block_idx": 27,
+    "cache_key": "604f8019fef25475fafc2d93",
+    "duration_sec": 3.847,
+    "text": "ये आज भी उस बदनसीब हॉस्पिटल से जुड़े कई राज़ छुपाए हुए है।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0042.wav"
+  },
+  {
+    "idx": 43,
+    "block_idx": 28,
+    "cache_key": "77ed51d3a0ecbed5850f779b",
+    "duration_sec": 8.062,
+    "text": "इसके बाद, चेन गे ने मेन एंट्रेंस के पास लगे वॉर्निंग साइन की तरफ़ इशारा किया। \"दिल की बीमारी या वैस्क्युलर डिज़ीज़ वाले विज़िटर्स की एंट्री माना है।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0043.wav"
+  },
+  {
+    "idx": 44,
+    "block_idx": 28,
+    "cache_key": "b6a114b9cc25f58d6b081132",
+    "duration_sec": 9.474,
+    "text": "बारह से ऊपर और सोलह से कम उम्र के विज़िटर्स के साथ हर वक़्त उनके पेरेंट्स या गार्जियंस का रहना ज़रूरी है। अगर कोई सवाल नहीं है, तो कृपया मेरे पीछे आइए।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0044.wav"
+  },
+  {
+    "idx": 45,
+    "block_idx": 29,
+    "cache_key": "6f9668417747bcdcd31643f7",
+    "duration_sec": 7.934,
+    "text": "चेन गे ने काले भारी पर्दे खींच कर हटाए, ज़ंग लगा गेट बंद किया, और हे सान के साथ साथ गाओ रू श्वे को उस अंधेरे कॉरिडोर से अंदर ले गया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0045.wav"
+  },
+  {
+    "idx": 46,
+    "block_idx": 30,
+    "cache_key": "e73bfc555d5a476c0e078a90",
+    "duration_sec": 8.273,
+    "text": "\"क्योंकि वो जीते जी एक कमरे में नहीं रह सके, इसलिए मरने के बाद एक ही क़ब्र में रहेंगे। ये एक लोकल अर्बन लेजेंड है जो कई पीढ़ियों से चली आ रही है।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0046.wav"
+  },
+  {
+    "idx": 47,
+    "block_idx": 31,
+    "cache_key": "8edf8ff7557974a1bcf0074a",
+    "duration_sec": 6.529,
+    "text": "\"पिंग ज्यांगहोउ अपने बेटे के लिए एक मिंगहुन करवाना चाहती थी, जिसकी बदक़िस्मती से बहुत जल्दी मौत हो गई थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0047.wav"
+  },
+  {
+    "idx": 48,
+    "block_idx": 31,
+    "cache_key": "8a7585d9bb674942b5bbb5b0",
+    "duration_sec": 10.854,
+    "text": "इसलिए, उसने एक ज्योतिषी को बुलाया ताकि वो उसके बेटे की कुंडली और क़िस्मत का नक़्शा देखे, और आख़िरकार मौत में उसके बेटे का साथ देने के लिए एक लड़की को सबसे सही कैंडिडेट के रूप में चुना गया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0048.wav"
+  },
+  {
+    "idx": 49,
+    "block_idx": 32,
+    "cache_key": "7880f31b7009991ba9da7a75",
+    "duration_sec": 9.674,
+    "text": "\"लेकिन, उस लड़की के दिल में पहले से ही कोई और था। उसे झुकाने के लिए, पिंग ज्यांगहोउ ने उसके प्रेमी को झील में धक्का देकर मार डाला और लड़की के माँ बाप की जान की धमकी दी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0049.wav"
+  },
+  {
+    "idx": 50,
+    "block_idx": 33,
+    "cache_key": "d49801e58d8b5585353a718f",
+    "duration_sec": 5.776,
+    "text": "\"आख़िरकार, अपने माँ बाप को बचाने के लिए, वो लड़की एक मरे हुए आदमी से शादी करने के लिए मान गई।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0050.wav"
+  },
+  {
+    "idx": 51,
+    "block_idx": 34,
+    "cache_key": "92cdf3b07ce3ebe39f22baad",
+    "duration_sec": 9.957,
+    "text": "\"लाल और सफ़ेद मोमबत्तियाँ साथ साथ जली थीं, एक ऐसी शादी जो मौत से जुड़ी थी। उस लड़की को कॉफ़िन में बंद करके ज़िंदा दफ़नाने के बाद, पिंग परिवार में कई अजीब घटनाएँ होने लगीं।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0051.wav"
+  },
+  {
+    "idx": 52,
+    "block_idx": 35,
+    "cache_key": "d9e272c4264313673942ab85",
+    "duration_sec": 10.308,
+    "text": "\"पीतल के चूज़ों की मूर्तियों से ख़ून बहने लगा, और मुर्दों के लिए जलाए जाने वाले काग़ज़ के पुतले आँखें झपकाते हुए दिखे। और हर आधी रात को, एक औरत को हॉल्स में भटकते हुए देखा जाता था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0052.wav"
+  },
+  {
+    "idx": 53,
+    "block_idx": 36,
+    "cache_key": "0c931d17e31348e02bd1e219",
+    "duration_sec": 10.365,
+    "text": "\"इस बार जो सिनारियो आप एक्सपीरियंस करने वाले हैं उसका नाम मिंगहुन है। पूरा सेट खुला है; आप जहाँ चाहें जा सकते हैं, लेकिन आपको पंद्रह मिनट से कम समय में सही एग्ज़िट ढूँढना होगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0053.wav"
+  },
+  {
+    "idx": 54,
+    "block_idx": 36,
+    "cache_key": "6d6a10f85c3d3d3d9ad46567",
+    "duration_sec": 10.831,
+    "text": "अगर आप हार मानना चाहें, तो किसी भी लगे हुए कैमरा के नीचे खड़े होकर मदद के लिए चिल्लाइए; मैं आपको लेने आ जाऊँगा।\" चेन गे सेकंड फ़्लोर के एंट्रेंस पर रुका और झुक कर बोला। \"एन्जॉय कीजिए।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0054.wav"
+  },
+  {
+    "idx": 55,
+    "block_idx": 37,
+    "cache_key": "b8ac79737678159656b93c23",
+    "duration_sec": 11.327,
+    "text": "\"सुनने में तो इंटरेस्टिंग लग रहा है, लेकिन अगर आपको लगता है कि इतना मुझे डराने के लिए काफ़ी है, तो आप बड़ी ग़लतफ़हमी में हैं,\" हे सान अपनी सीनियर के पीछे छुपते हुए बेशर्मी से बड़बड़ा रहा था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0055.wav"
+  },
+  {
+    "idx": 56,
+    "block_idx": 37,
+    "cache_key": "280fde5933e6f95f24c4ae4d",
+    "duration_sec": 8.412,
+    "text": "उसके होंठ तो कह रहे थे कि वो डरा हुआ नहीं है, लेकिन उसके पैर ज़मीन में ऐसे गड़े लग रहे थे जैसे कील ठोक दी गई हो, हिलने का नाम ही नहीं ले रहे थे।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0056.wav"
+  },
+  {
+    "idx": 57,
+    "block_idx": 38,
+    "cache_key": "d20d38ce126541adb8bee96a",
+    "duration_sec": 6.026,
+    "text": "उसके मुक़ाबले, गाओ रू श्वे कहीं ज़्यादा शांत और सँभली हुई थी। वो बिना एक शब्द कहे सिनारियो के अंदर चली गई।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0057.wav"
+  },
+  {
+    "idx": 58,
+    "block_idx": 39,
+    "cache_key": "8f3aa188d8334f4827672889",
+    "duration_sec": 1.463,
+    "text": "\"सीनियर, मेरा इंतज़ार करो!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0058.wav"
+  },
+  {
+    "idx": 59,
+    "block_idx": 40,
+    "cache_key": "de54f1bdc9a77ef6c4fc0395",
+    "duration_sec": 11.632,
+    "text": "उन दोनों विज़िटर्स के अंदर जाने के बाद, चेन गे ने आगे का मेन डोर लॉक किया और शू वान को कॉल लगाया। \"श्याओ वान, हमारे मेहमान अंदर आ चुके हैं, तैयार रहना। और हाँ, अपने ईयरपीसेज़ लगाना याद रखना।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0059.wav"
+  },
+  {
+    "idx": 60,
+    "block_idx": 41,
+    "cache_key": "a475a0a8caa772b0f28d0ed0",
+    "duration_sec": 10.3,
+    "text": "सारे ज़रूरी निर्देश देने के बाद, चेन गे मैं कंट्रोल रूम में लौट आया। ये छोटा सा कमरा वही जगह थी जहाँ से वो अलग अलग कैमराज़ देख सकता था और सारे सेटअप्स को कंट्रोल कर सकता था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0060.wav"
+  },
+  {
+    "idx": 61,
+    "block_idx": 42,
+    "cache_key": "45021610a6d6ac4e4ac69e44",
+    "duration_sec": 10.353,
+    "text": "\"मैंने सच में नहीं सोचा था कि मुझे इस म्यूज़िक का इस्तेमाल इतनी जल्दी करना पड़ेगा क्योंकि ये सुनने में थोड़ा ज़्यादा ही डार्क है, लेकिन क्योंकि ये आम विज़िटर्स नहीं हैं, मेरे पास कोई चारा नहीं है!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0061.wav"
+  },
+  {
+    "idx": 62,
+    "block_idx": 42,
+    "cache_key": "843232ea9de0bd01604d9bff",
+    "duration_sec": 5.008,
+    "text": "चेन गे ने ऑडियो सिस्टम ऑन किया और ब्लैक फ़्राइडे का म्यूज़िक रिपीट पर लगा दिया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0062.wav"
+  },
+  {
+    "idx": 63,
+    "block_idx": 43,
+    "cache_key": "360d3370100efb50db380b13",
+    "duration_sec": 11.305,
+    "text": "सब कुछ तैयार करने के बाद, वो मॉनिटर के सामने बैठ गया और हे सान और गाओ रू श्वे पर ग़ौर से नज़र रखने लगा। अगर उनके साथ कुछ भी अजीब होता, तो वो तुरंत भाग कर उन्हें बचाने अंदर चला जाता।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_07/audio_work/ch_07/chunk_0063.wav"
+  }
+]

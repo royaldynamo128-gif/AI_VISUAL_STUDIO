@@ -1,0 +1,50 @@
+[Script Info]
+Title: My House of Horrors - Chapter 5
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,34,&H00FFFFFF,&H000000FF,&H00141414,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1.2,2,120,120,52,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.38,Default,,0,0,0,,Chapter 5: 25 Minutes and 14 Seconds!
+Dialogue: 0,0:00:04.38,0:00:09.39,Default,,0,0,0,,Skills gained from Nightmare\NMissions strengthened him directly.
+Dialogue: 0,0:00:09.95,0:00:27.46,Default,,0,0,0,,Finding his parents would take time;
+Dialogue: 0,0:00:27.46,0:01:02.47,Default,,0,0,0,,first, he needed to stabilize the Haunted\NHouse—with help from the internet.
+Dialogue: 0,0:01:02.85,0:01:07.58,Default,,0,0,0,,He logged onto famous supernatural\Nforums and uploaded the
+Dialogue: 0,0:01:07.58,0:01:12.84,Default,,0,0,0,,full video, quickly dubbed 'Who is that in the mirror?'
+Dialogue: 0,0:01:13.40,0:01:26.95,Default,,0,0,0,,Views exploded overnight:\N'25:14—you can thank me later!'
+Dialogue: 0,0:01:26.95,0:01:40.50,Default,,0,0,0,,'Who dares film something so insane at midnight?!'
+Dialogue: 0,0:01:40.88,0:01:51.63,Default,,0,0,0,,Netizens argued over how the mirror cracked on
+Dialogue: 0,0:01:51.63,0:02:02.38,Default,,0,0,0,,its own—some blaming temperature,\Nothers Daoist Yin energy.
+Dialogue: 0,0:02:02.94,0:02:16.67,Default,,0,0,0,,Comments swung from awe to skepticism: 'Clearly edited!'
+Dialogue: 0,0:02:16.67,0:02:30.41,Default,,0,0,0,,and 'Wait—the uploader owns\NWestern Jiujiang's Haunted House!'
+Dialogue: 0,0:02:30.79,0:02:50.21,Default,,0,0,0,,Ignoring doubters, Chen Ge spliced just the final 14
+Dialogue: 0,0:02:50.21,0:03:11.79,Default,,0,0,0,,seconds and posted it onto the\Nnation's largest short-video app.
+Dialogue: 0,0:03:12.35,0:03:38.16,Default,,0,0,0,,Among lighthearted food and dance clips, his 14-second
+Dialogue: 0,0:03:38.16,0:04:07.20,Default,,0,0,0,,horror clip ambushed cozy bedtime\Nscrollers—sparking furious viral outrage!
+Dialogue: 0,0:04:07.58,0:04:16.30,Default,,0,0,0,,At 14 seconds, the mirror shattered—and the grinning
+Dialogue: 0,0:04:16.30,0:04:26.10,Default,,0,0,0,,doppelganger seemed to lunge straight\Nout through viewers' screens!
+Dialogue: 0,0:04:26.66,0:04:43.58,Default,,0,0,0,,Seeing followers surge past a\Nhundred, Chen Ge shamelessly
+Dialogue: 0,0:04:43.58,0:05:02.38,Default,,0,0,0,,added his Haunted House address: 'A\NCompletely Not-Scary Haunted House.'
+Dialogue: 0,0:05:02.76,0:05:07.64,Default,,0,0,0,,Satisfied with his updated page,\NChen Ge kept reading incoming
+Dialogue: 0,0:05:07.64,0:05:12.53,Default,,0,0,0,,replies beneath the window until\Nexhaustion put him to sleep.
+Dialogue: 0,0:05:13.09,0:05:18.57,Default,,0,0,0,,Bright sunlight woke him—already 8:30 AM!
+Dialogue: 0,0:05:18.57,0:05:28.61,Default,,0,0,0,,Dusting himself off, he pocketed\Nboth doll and phone before leaving.
+Dialogue: 0,0:05:28.99,0:05:43.92,Default,,0,0,0,,Deep rodent-like claw marks\Ncovered the wooden door edge—Chen
+Dialogue: 0,0:05:43.92,0:05:58.85,Default,,0,0,0,,Ge shuddered, grateful he never\Nstepped outside last night.
+Dialogue: 0,0:05:59.23,0:06:24.23,Default,,0,0,0,,At 8:45 AM, youthful Xu Wan sprinted up\Ncarrying her backpack, beaming brightly: "Boss!"
+Dialogue: 0,0:06:24.61,0:06:32.52,Default,,0,0,0,,Before Chen Ge could mention his new track, Xu Wan
+Dialogue: 0,0:06:32.52,0:06:40.43,Default,,0,0,0,,grabbed his hand excitedly—making\Nhim jump: "What are you doing?!"
+Dialogue: 0,0:06:40.99,0:06:49.09,Default,,0,0,0,,"There's a huge crowd at the park entrance talking
+Dialogue: 0,0:06:49.09,0:06:57.19,Default,,0,0,0,,about our Haunted House—we've\Ngot tons of customers waiting!"
+Dialogue: 0,0:06:57.75,0:07:14.85,Default,,0,0,0,,Chen Ge feigned calm, then\Nchecked his app—500 followers, Top
+Dialogue: 0,0:07:14.85,0:07:31.94,Default,,0,0,0,,10 trending, and angry commenters\Nvowing to hunt him down!
+Dialogue: 0,0:07:32.32,0:07:41.52,Default,,0,0,0,,Coughing awkwardly, Chen Ge pulled Xu Wan inside:
+Dialogue: 0,0:07:41.52,0:07:50.72,Default,,0,0,0,,"Fifteen minutes until\Nopening—prepare for the coming war!"

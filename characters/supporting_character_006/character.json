@@ -1,0 +1,100 @@
+{
+  "character_id": "supporting_character_006",
+  "slug": "xiao_wei",
+  "canonical_name": "Xiao Wei",
+  "aliases": [],
+  "novel": "my_house_of_horrors",
+  "role": "supporting_minor",
+  "gender": "male",
+  "age": {
+    "approximate_age": "20-23",
+    "apparent_age": "early 20s",
+    "physical_summary": "slim weary young Haunted House worker who resigns with Tao Ming in Ch 1",
+    "evidence": "Ch 1, Ch 2 & GLOSSARY.md: one of Chen Ge's two senior workers who resigned via Xu Wan."
+  },
+  "height_and_build": {
+    "height_cm_inferred": 172,
+    "body_type": "slim wiry young adult build",
+    "build": "slim young adult build"
+  },
+  "face_and_eyes": {
+    "face_shape": "slender soft-oval youthful face",
+    "facial_proportions": "sharp appealing anime facial proportions suited to character age, expressive anime eyes, clean stylized anime nose, natural anime mouth",
+    "eye_shape": "soft alert almond eyes",
+    "eye_color": "dark chestnut-brown irises",
+    "distinctive_features": "slightly anxious tired expression from night prop shifts"
+  },
+  "hair": {
+    "style": "slightly tousled medium-short bangs framing brow",
+    "length": "medium-short",
+    "color": "dark chestnut"
+  },
+  "skin": {
+    "tone": "light warm ivory (#E8CEBC) matching face and hands",
+    "hex_reference": "#E8CEBC"
+  },
+  "clothing_and_armor": {
+    "default_outfit_id": "former_staff",
+    "outfits": {
+      "former_staff": {
+        "description": "worn dark charcoal zip hoodie over a muted burgundy crew t-shirt, dark slim trousers, scuffed dark sneakers, carrying a weathered canvas shoulder bag",
+        "source_basis": "Ch 1-2: young Haunted House staffer packing up and resigning"
+      }
+    }
+  },
+  "weapons_and_accessories": [
+    "Weathered canvas shoulder bag"
+  ],
+  "color_palette": {
+    "primary": [
+      "#2F3239",
+      "#5E383D"
+    ],
+    "secondary": [
+      "#E8CEBC",
+      "#261F1C"
+    ],
+    "accent": [
+      "#7A7267"
+    ]
+  },
+  "hands_and_nails": {
+    "appearance": "proportional male anime hands with slightly broader palm and fingers with clearly defined knuckles, preserving exact character skin tone (light warm ivory #E8CEBC); naturally shaped clean neutral skin-toned nails with zero pink tint"
+  },
+  "distinguishing_marks": [],
+  "personality_and_expressions": {
+    "traits": [
+      "cautious",
+      "tired",
+      "shy around confrontation",
+      "practical"
+    ],
+    "selected_universal_expressions": [
+      "neutral",
+      "fearful",
+      "painful"
+    ],
+    "typical_expressions": [
+      "neutral",
+      "fearful",
+      "painful"
+    ],
+    "expression_notes": "Young worker worn down by eerie late shifts and financial instability."
+  },
+  "special_abilities": [],
+  "appearance_changes": [],
+  "reference_views": {
+    "front": "characters/supporting_character_006/front.png",
+    "back": "characters/supporting_character_006/back.png",
+    "left_side": "characters/supporting_character_006/left_side.png",
+    "right_side": "characters/supporting_character_006/right_side.png",
+    "face_front": "characters/supporting_character_006/face/front.png",
+    "face_three_quarter": "characters/supporting_character_006/face/three_quarter.png",
+    "face_side_profile": "characters/supporting_character_006/face/side_profile.png",
+    "hands": "characters/supporting_character_006/hands/hands_and_props.png"
+  },
+  "directory": "characters/supporting_character_006",
+  "master_origin": "characters/supporting_character_006/master_origin.png",
+  "master_sheet": "characters/supporting_character_006/master_sheet.png",
+  "status": "completed"
+}

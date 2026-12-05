@@ -1,0 +1,118 @@
+[Script Info]
+Title: My House of Horrors - Chapter 2
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,34,&H00FFFFFF,&H000000FF,&H00141414,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1.2,2,120,120,52,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.26,Default,,0,0,0,,Chapter 2: A Curious Daily Mission
+Dialogue: 0,0:00:02.87,0:00:12.57,Default,,0,0,0,,The app with the Haunted House icon looked similar to many popular\Nmanagement mobile games; however, instead of managing a hotel, aquarium,
+Dialogue: 0,0:00:12.57,0:00:16.98,Default,,0,0,0,,or pet store, it was to manage a haunted house.
+Dialogue: 0,0:00:17.36,0:00:21.21,Default,,0,0,0,,Chen Ge stared at the screen, and\Na single question was on his mind.
+Dialogue: 0,0:00:21.21,0:00:40.53,Default,,0,0,0,,Why would the phone left behind by my\Nparents have this curious app on it?
+Dialogue: 0,0:00:40.53,0:00:50.84,Default,,0,0,0,,He looked through the interface of the app,
+Dialogue: 0,0:00:50.84,0:00:51.64,Default,,0,0,0,,and all the information on it matched the conditions of his actual\NHaunted House like the daily visitor numbers and available scenarios.
+Dialogue: 0,0:00:51.34,0:00:52.14,Default,,0,0,0,,This gave Chen Ge a weird sensation,
+Dialogue: 0,0:00:51.84,0:00:52.64,Default,,0,0,0,,as if the Haunted House managed in-game was no\Ndifferent from the one he was managing in real life.
+Dialogue: 0,0:00:52.34,0:00:57.68,Default,,0,0,0,,They were both down on their luck and facing closure;\Nthere were simply too many similarities between them.
+Dialogue: 0,0:00:58.07,0:01:03.70,Default,,0,0,0,,"Could it be that this game is built\Nusing my Haunted House as its basis?
+Dialogue: 0,0:01:03.70,0:01:10.09,Default,,0,0,0,,Then does this mean that if there're changes\Nin the game, it'll also happen in real life?"
+Dialogue: 0,0:01:10.09,0:01:11.22,Default,,0,0,0,,Chen Ge muttered.
+Dialogue: 0,0:01:11.60,0:01:20.38,Default,,0,0,0,,Chen Ge continued to read; the current scenario of the Haunted\NHouse, Night of the Living Dead, was brutally criticized.
+Dialogue: 0,0:01:20.38,0:01:27.84,Default,,0,0,0,,Even the Minghun scenario that got onto the papers\Nbefore only managed to get a 0.5-star rating.
+Dialogue: 0,0:01:28.23,0:01:35.11,Default,,0,0,0,,"If Minghun only gets 0.5 star, I shudder to\Nimagine how scary those unlockable scenarios are."
+Dialogue: 0,0:01:35.11,0:01:41.99,Default,,0,0,0,,He tried to click on the options, and\Nwhen he did, a window appeared on screen,
+Dialogue: 0,0:01:41.99,0:01:51.45,Default,,0,0,0,,telling him that he needed to finish a certain number of daily\Nmissions before he would be able to unlock the scenarios.
+Dialogue: 0,0:01:51.83,0:01:55.42,Default,,0,0,0,,"Looks like the daily missions are the key to this;
+Dialogue: 0,0:01:55.42,0:02:01.16,Default,,0,0,0,,it is only by completing daily missions that\NI'll be able to unlock the haunted scenarios.
+Dialogue: 0,0:02:01.16,0:02:07.25,Default,,0,0,0,,By unlocking more scenarios, I'll be able to attract more\Ncustomers and, consequently, expand the Haunted House."
+Dialogue: 0,0:02:07.25,0:02:10.48,Default,,0,0,0,,Chen Ge was an avid player of mobile games,
+Dialogue: 0,0:02:10.48,0:02:19.44,Default,,0,0,0,,so he soon grasped the rules of the game—the rate of completion for daily\Nmissions was going to influence the development of the Haunted House.
+Dialogue: 0,0:02:19.83,0:02:23.68,Default,,0,0,0,,After clicking on Daily\NMissions, three options surfaced:
+Dialogue: 0,0:02:24.07,0:02:30.27,Default,,0,0,0,,Easy Mission: There are three main elements to the\Ndesign of a good Haunted House—Story, Scenario, and Mood.
+Dialogue: 0,0:02:30.27,0:02:37.86,Default,,0,0,0,,A Haunted House without a story is a Haunted House without a\Nsoul, please complete the background story to the two scenarios,
+Dialogue: 0,0:02:37.86,0:02:40.28,Default,,0,0,0,,Night of the Living Dead and Minghun.
+Dialogue: 0,0:02:40.66,0:02:46.37,Default,,0,0,0,,Normal Mission: Fix all the mannequins\Ninside the Haunted House before midnight.
+Dialogue: 0,0:02:46.76,0:02:52.72,Default,,0,0,0,,Nightmare Mission: I know you're still not wholly convinced\Nabout the existence of ghost in the world; in that case,
+Dialogue: 0,0:02:52.72,0:02:56.55,Default,,0,0,0,,how about a little game?
+Dialogue: 0,0:02:56.55,0:03:04.22,Default,,0,0,0,,The truth will be revealed when you open your eyes.
+Dialogue: 0,0:03:04.22,0:03:10.36,Default,,0,0,0,,Daily Missions will refresh every day at midnight.
+Dialogue: 0,0:03:10.36,0:03:11.16,Default,,0,0,0,,User can only apply for one mission each day, and the\Nreward corresponds to the difficulty of the mission.
+Dialogue: 0,0:03:10.86,0:03:11.29,Default,,0,0,0,,(Beware!
+Dialogue: 0,0:03:11.29,0:03:17.35,Default,,0,0,0,,The more difficult the mission, the more\Ndangerous it'll be, so please choose carefully!)
+Dialogue: 0,0:03:17.92,0:03:21.80,Default,,0,0,0,,After looking through the mission\Ndetails, Chen Ge gasped with surprise.
+Dialogue: 0,0:03:21.80,0:03:26.03,Default,,0,0,0,,"The missions in the game have\Nto be completed in real life?
+Dialogue: 0,0:03:26.03,0:03:30.26,Default,,0,0,0,,Isn't this the perfect proof that\Nthis game can influence real life?!"
+Dialogue: 0,0:03:30.83,0:03:34.64,Default,,0,0,0,,To test this speculation, he decided to pick a mission.
+Dialogue: 0,0:03:34.64,0:03:40.73,Default,,0,0,0,,Since the reward was given according to\Ndifficulty and he could only pick one each day,
+Dialogue: 0,0:03:40.73,0:03:46.43,Default,,0,0,0,,for the sake of the biggest reward, he\Nhad to pick the most difficult mission.
+Dialogue: 0,0:03:46.43,0:03:52.14,Default,,0,0,0,,However, the warning attached to the end\Nof the missions did make Chen Ge worry.
+Dialogue: 0,0:03:52.53,0:03:54.67,Default,,0,0,0,,"This is hard to choose.
+Dialogue: 0,0:03:54.67,0:04:01.11,Default,,0,0,0,,The description for the Nightmare Mission\Nis so vague; it just speaks of a trap.
+Dialogue: 0,0:04:01.11,0:04:04.54,Default,,0,0,0,,Why don't I start with a Normal Mission?
+Dialogue: 0,0:04:04.54,0:04:08.84,Default,,0,0,0,,Fixing all the props will be\Ndifficult but not impossible."
+Dialogue: 0,0:04:09.22,0:04:15.36,Default,,0,0,0,,Chen Ge was a man of action, after he had\Nmade the decision, he started to move.
+Dialogue: 0,0:04:15.36,0:04:23.30,Default,,0,0,0,,He grabbed his toolbox and a bucket of unopened fake blood and\Nstarted to inspect all the mannequins around the Haunted House.
+Dialogue: 0,0:04:23.69,0:04:24.93,Default,,0,0,0,,Night had fallen.
+Dialogue: 0,0:04:24.93,0:04:30.70,Default,,0,0,0,,To save electricity, Chen Ge didn't even\Nleave the lights in the corridors open.
+Dialogue: 0,0:04:30.70,0:04:39.76,Default,,0,0,0,,Squeezing a flashlight in his armpit, Chen Ge twisted through the large\NHaunted House, fixing all the mannequins that needed his attention.
+Dialogue: 0,0:04:40.15,0:04:46.26,Default,,0,0,0,,If there were any outsiders who saw this, they would probably\Nbe so spooked that they would call the cops directly.
+Dialogue: 0,0:04:46.64,0:04:54.79,Default,,0,0,0,,"I really didn't expect so many mannequins will require\Nmaintenance; I should not have slacked off earlier!"
+Dialogue: 0,0:04:55.36,0:05:01.93,Default,,0,0,0,,At 11:45 pm, Chen Ge received the\Nmission completion alert on his phone.
+Dialogue: 0,0:05:01.93,0:05:04.45,Default,,0,0,0,,"You've completed the Normal Mission.
+Dialogue: 0,0:05:04.45,0:05:10.00,Default,,0,0,0,,Paying attention to details will\Ncontribute to the perfect scary atmosphere.
+Dialogue: 0,0:05:10.00,0:05:14.54,Default,,0,0,0,,Congratulations, you've gained the mission\Nreward—Background Music, Black Friday."
+Dialogue: 0,0:05:14.93,0:05:18.52,Default,,0,0,0,,"Wait, wasn't Black Friday a\Nbanned song in foreign countries?
+Dialogue: 0,0:05:18.52,0:05:19.60,Default,,0,0,0,,According to rumors,
+Dialogue: 0,0:05:19.60,0:05:27.51,Default,,0,0,0,,it has the uncanny ability to instill suicidal tendencies in\Nits listeners, and the original score was lost a long time ago."
+Dialogue: 0,0:05:27.51,0:05:31.82,Default,,0,0,0,,Chen Ge discovered the picture\Nof a CD in his item storage.
+Dialogue: 0,0:05:31.82,0:05:37.93,Default,,0,0,0,,"What kind of mission reward is this, don't\Ntell me this is all some kind of prank?"
+Dialogue: 0,0:05:38.32,0:05:46.73,Default,,0,0,0,,He clicked on the CD image, and a melody that he\Nhad not heard of started playing beside his ears.
+Dialogue: 0,0:05:46.73,0:05:50.10,Default,,0,0,0,,The melody spoke of darkness,\Nmelancholy, and loneliness.
+Dialogue: 0,0:05:50.10,0:05:53.89,Default,,0,0,0,,Chen Ge felt the world around him falling away,
+Dialogue: 0,0:05:53.89,0:05:59.78,Default,,0,0,0,,and he had landed himself in a\Nlong corridor with no end in sight.
+Dialogue: 0,0:06:00.17,0:06:04.07,Default,,0,0,0,,When the song ended, Chen Ge's\Nback was drenched in cold sweat.
+Dialogue: 0,0:06:04.07,0:06:14.80,Default,,0,0,0,,He was thankful he didn't choose to have the song on repeat or else he really didn't\Nthink he would have been able to escape the influence of the music on his own.
+Dialogue: 0,0:06:15.19,0:06:16.83,Default,,0,0,0,,"F*ck, this is real!
+Dialogue: 0,0:06:16.83,0:06:19.30,Default,,0,0,0,,This should be the original track!"
+Dialogue: 0,0:06:19.30,0:06:26.70,Default,,0,0,0,,After completing the game mission, he really did\Nacquire a reward that he could use in real life.
+Dialogue: 0,0:06:26.70,0:06:29.99,Default,,0,0,0,,This gave Chen Ge a ray of hope.
+Dialogue: 0,0:06:29.99,0:06:33.28,Default,,0,0,0,,He stopped the music and saved it carefully.
+Dialogue: 0,0:06:33.28,0:06:38.62,Default,,0,0,0,,After dealing with everything, Chen\NGe returned to the break room to rest.
+Dialogue: 0,0:06:39.01,0:06:44.50,Default,,0,0,0,,Lying in bed, even though he was\Ntired, he didn't feel at all sleepy.
+Dialogue: 0,0:06:44.50,0:06:51.16,Default,,0,0,0,,After all, the things that he had experienced\Nthat day required a bit of time to digest.
+Dialogue: 0,0:06:51.54,0:06:58.04,Default,,0,0,0,,Without knowing it, it soon passed midnight, and\NChen Ge was still staring aimlessly at the ceiling.
+Dialogue: 0,0:06:58.43,0:06:59.64,Default,,0,0,0,,"Can't sleep at all!"
+Dialogue: 0,0:06:59.64,0:07:03.90,Default,,0,0,0,,The man who was bored out of his\Nmind pulled out the black phone.
+Dialogue: 0,0:07:03.90,0:07:08.15,Default,,0,0,0,,"Midnight has passed, so there should\Nbe a new set of Daily Missions, right?"
+Dialogue: 0,0:07:08.54,0:07:14.42,Default,,0,0,0,,He opened the app, and as he expected, there\Nwere some changes on the Daily Missions screen.
+Dialogue: 0,0:07:14.81,0:07:19.56,Default,,0,0,0,,Easy Mission: If you want to provide\Nthe visitors a scary experience,
+Dialogue: 0,0:07:19.56,0:07:27.09,Default,,0,0,0,,then first you have to pay notice to the rhythm\Nand tempo of their experience in the Haunted House.
+Dialogue: 0,0:07:27.09,0:07:32.64,Default,,0,0,0,,Setting off the scare too early might\Ncause the visitors to lose their interest,
+Dialogue: 0,0:07:32.64,0:07:41.36,Default,,0,0,0,,so I suggest you install some sound detectors or surveillance cameras\Nin the Haunted House to keep track of your visitors' progress.
+Dialogue: 0,0:07:41.75,0:07:49.68,Default,,0,0,0,,Normal Mission: A single hand cannot clap; a good\NHaunted House requires a good team to run it.
+Dialogue: 0,0:07:49.68,0:07:53.21,Default,,0,0,0,,Recruit more talents to aid in your journey.
+Dialogue: 0,0:07:53.60,0:07:59.55,Default,,0,0,0,,Nightmare Mission: I know you're still not wholly convinced\Nabout the existence of ghost in the world; in that case,
+Dialogue: 0,0:07:59.55,0:08:03.39,Default,,0,0,0,,how about a little game?
+Dialogue: 0,0:08:03.39,0:08:11.06,Default,,0,0,0,,The truth will be revealed when you open your eyes.
+Dialogue: 0,0:08:11.06,0:08:17.20,Default,,0,0,0,,Daily Missions will refresh every day at midnight.
+Dialogue: 0,0:08:17.20,0:08:18.00,Default,,0,0,0,,User can only apply for one mission each day, and the\Nreward corresponds to the difficulty of the mission.
+Dialogue: 0,0:08:17.70,0:08:18.13,Default,,0,0,0,,(Beware!
+Dialogue: 0,0:08:18.13,0:08:24.19,Default,,0,0,0,,The more difficult the mission, the more\Ndangerous it'll be, so please choose carefully!)
+Dialogue: 0,0:08:24.76,0:08:28.39,Default,,0,0,0,,The three new Daily Missions put\Nsome kinks in Chen Ge's plan.
+Dialogue: 0,0:08:28.78,0:08:35.93,Default,,0,0,0,,The easy mission was to install new surveillance devices\Nin the Haunted House; this could be done with money,
+Dialogue: 0,0:08:35.93,0:08:39.70,Default,,0,0,0,,but the issue was… Chen Ge's\Nbudget was currently limited.
+Dialogue: 0,0:08:40.09,0:08:43.90,Default,,0,0,0,,The normal mission also wasn't that easy for Chen Ge.
+Dialogue: 0,0:08:43.90,0:08:50.00,Default,,0,0,0,,His two senior workers, who had been through\Nthick and thin with him, had just resigned.
+Dialogue: 0,0:08:50.00,0:08:58.01,Default,,0,0,0,,Even if he went to set up a recruitment ad right this\Nmoment, it would require days to complete the training.
+Dialogue: 0,0:08:58.01,0:09:04.50,Default,,0,0,0,,When the new employee could help at the Haunted\NHouse, the place probably would have closed already.
+Dialogue: 0,0:09:04.88,0:09:11.23,Default,,0,0,0,,Since the easy mission and normal mission were impossible,\NChen Ge's eyes settled on the last Daily Mission.
+Dialogue: 0,0:09:11.62,0:09:19.14,Default,,0,0,0,,"Since the harder the mission, the better the\Nreward, shall I give this Nightmare Mission a try?"

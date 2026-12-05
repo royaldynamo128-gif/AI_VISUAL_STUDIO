@@ -1,0 +1,114 @@
+character_id: supporting_character_002
+slug: gao_ru_xue
+canonical_name: Gao Ru Xue
+aliases:
+- Senior
+novel: my_house_of_horrors
+role: supporting_recurring
+gender: female
+age:
+  approximate_age: 22-24
+  apparent_age: early 20s
+  physical_summary: poised, tall, unapproachable forensic science senior student
+  evidence: 'Ch 7: Senior Forensic Science university student at Jiujiang Medical
+    University.'
+height_and_build:
+  height_cm_inferred: 170
+  body_type: tall, slender, elegant poised posture
+  build: 'tall, slender, poised (Ch 7: practically on the same level as Chen Ge in
+    heels)'
+face_and_eyes:
+  face_shape: refined sculpted oval-diamond face, defined cheekbones
+  facial_proportions: clean elegant anime facial proportions, expressive anime eyes,
+    delicate stylized anime nose, soft illustrated lips
+  eye_shape: cool, crisp, slightly narrowed phoenix-almond eyes
+  eye_color: sharp cold dark espresso-black irises (wintry glare, Ch 7)
+  distinctive_features: ice-cold composed unapproachable aura until shattered by terror
+    in Ch 10
+hair:
+  style: sleek long dark hair neatly gathered beneath a wide-brimmed sun hat (Ch 7-9);
+    tousled disheveled messy strands in Ch 10 breakdown
+  length: shoulder-blade to mid-back length
+  color: dark espresso brown-black
+skin:
+  tone: fair smooth porcelain-ivory skin (#F1DCD0) evenly matched on face, neck, legs,
+    and hands; pale blanched in Ch 10 terror
+  hex_reference: '#F1DCD0'
+clothing_and_armor:
+  default_outfit_id: composed_entrance
+  outfits:
+    composed_entrance:
+      description: wide-brimmed elegant ivory-white sun hat with subtle dark ribbon
+        band, crisp tailored white knee-length belted dress with clean modern silhouette,
+        modest black pointed heels, structured black leather handbag
+      source_basis: 'Ch 7 explicit: ''tall, slender woman in a sun hat and a white
+        dress... in her heels... bag'''
+    traumatized_breakdown:
+      description: same white dress now wrinkled and lightly dusted, sun hat lost,
+        disheveled loose hair framing a pale tear-streaked face, clutching a clear
+        plastic water bottle with trembling fingers
+      source_basis: 'Ch 10 explicit: hair a mess, blanched face, drying tears, shaking
+        hands holding water bottle'
+weapons_and_accessories:
+- Wide-brimmed white sun hat
+- Structured black leather handbag (Ch 7)
+- Clear plastic water bottle (Ch 10)
+color_palette:
+  primary:
+  - '#F4F3F0'
+  - '#1B1C20'
+  secondary:
+  - '#1C1717'
+  - '#F1DCD0'
+  accent:
+  - '#6B7280'
+  - '#A68B6B'
+hands_and_nails:
+  appearance: 'elegant slightly slender young female anime hands with softer tapered
+    fingers and smooth delicate joints, preserving exact character skin tone (fair
+    smooth porcelain-ivory skin #F1DCD0); naturally shaped nails with subtle translucent
+    very light rosy-pinkish nail beds (no bright opaque pink polish)'
+distinguishing_marks: []
+personality_and_expressions:
+  traits:
+  - analytical
+  - clinical
+  - fearless forensic doctor
+  - composed until psychological overload
+  selected_universal_expressions:
+  - serious
+  - confident
+  - angry
+  - fearful
+  - sad
+  typical_expressions:
+  - serious
+  - confident
+  - angry
+  - fearful
+  - sad
+  expression_notes: Icy clinical composure and impatient glare early on, snapping
+    into sharp anger before collapsing into visceral fear and tearful distress in
+    Ch 10.
+special_abilities:
+- Forensic observation & autopsy composure
+appearance_changes:
+- chapter_range: 7-9
+  version: composed_entrance
+  notes: Poised senior in sun hat and tailored white dress.
+- chapter_range: '10'
+  version: traumatized_breakdown
+  notes: Disheveled hair, blanched tear-streaked face, wrinkled dress.
+reference_views:
+  front: characters/supporting_character_002/front.png
+  back: characters/supporting_character_002/back.png
+  left_side: characters/supporting_character_002/left_side.png
+  right_side: characters/supporting_character_002/right_side.png
+  face_front: characters/supporting_character_002/face/front.png
+  face_three_quarter: characters/supporting_character_002/face/three_quarter.png
+  face_side_profile: characters/supporting_character_002/face/side_profile.png
+  hands: characters/supporting_character_002/hands/hands_and_props.png
+directory: characters/supporting_character_002
+master_origin: characters/supporting_character_002/master_origin.png
+master_sheet: characters/supporting_character_002/master_sheet.png
+status: completed

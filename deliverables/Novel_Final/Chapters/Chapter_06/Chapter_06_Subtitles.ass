@@ -1,0 +1,49 @@
+[Script Info]
+Title: My House of Horrors - Chapter 6
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,34,&H00FFFFFF,&H000000FF,&H00141414,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1.2,2,120,120,52,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:24.68,Default,,0,0,0,,Chapter 6: Beauty Make-up. With only two staff,\NMinghun—not Night of the Living Dead—would lead today.
+Dialogue: 0,0:00:25.06,0:00:36.84,Default,,0,0,0,,"Today's theme is Minghun—and\NI'll do your make-up." Xu Wan
+Dialogue: 0,0:00:36.84,0:00:48.63,Default,,0,0,0,,smirked: "Fine, if you ruin it, I'll redo it myself!"
+Dialogue: 0,0:00:49.01,0:00:54.94,Default,,0,0,0,,Sitting Xu Wan before the vanity mirror, Chen
+Dialogue: 0,0:00:54.94,0:01:01.60,Default,,0,0,0,,Ge gently cradled her cheek and\Nactivated Mortician's Make-up.
+Dialogue: 0,0:01:02.16,0:01:11.04,Default,,0,0,0,,Foreign memories surged into his mind—mastering color
+Dialogue: 0,0:01:11.04,0:01:21.18,Default,,0,0,0,,blending alongside human bone structure and death study.
+Dialogue: 0,0:01:21.56,0:01:30.42,Default,,0,0,0,,"Boss, are you sure you know how?" Feeling his
+Dialogue: 0,0:01:30.42,0:01:40.28,Default,,0,0,0,,warm palm against her face,\NXu Wan's heart suddenly raced.
+Dialogue: 0,0:01:40.66,0:02:04.74,Default,,0,0,0,,"Hammer, scalpel, needle,\Nformaldehyde—missing everything..." Chen
+Dialogue: 0,0:02:04.74,0:02:32.84,Default,,0,0,0,,Ge muttered, thoroughly spooking seated Xu Wan.
+Dialogue: 0,0:02:33.22,0:03:01.03,Default,,0,0,0,,Chen Ge blended colors effortlessly by hand—astounding\NXu Wan with genuine master-level skill.
+Dialogue: 0,0:03:01.59,0:03:19.04,Default,,0,0,0,,"Shh, hold still." A few swift\Nstrokes of blended eye-shadow
+Dialogue: 0,0:03:19.04,0:03:36.50,Default,,0,0,0,,lent Xu Wan an eerie mystery—making her gasp in awe.
+Dialogue: 0,0:03:36.88,0:03:56.84,Default,,0,0,0,,"Cherry red alone lacks depth—blended with purple
+Dialogue: 0,0:03:56.84,0:04:19.65,Default,,0,0,0,,on my hand, it creates smooth, luminous layering."
+Dialogue: 0,0:04:20.03,0:04:34.01,Default,,0,0,0,,"Boss, where did you learn this?!" Ten minutes later,
+Dialogue: 0,0:04:34.01,0:04:48.00,Default,,0,0,0,,Chen Ge stepped back proudly: "Take a look now."
+Dialogue: 0,0:04:48.38,0:05:00.10,Default,,0,0,0,,She looked as if she had stepped straight out of
+Dialogue: 0,0:05:00.10,0:05:11.82,Default,,0,0,0,,an ancient water painting—mesmerized\Nat first, before a chill hit.
+Dialogue: 0,0:05:12.20,0:05:24.87,Default,,0,0,0,,Reaching hesitantly toward the\Nglass, she shivered: "Why do
+Dialogue: 0,0:05:24.87,0:05:37.54,Default,,0,0,0,,I feel like I'm staring at a dead person?"
+Dialogue: 0,0:05:37.92,0:05:52.84,Default,,0,0,0,,Chen Ge sent Xu Wan to change into Minghun bridal robes,
+Dialogue: 0,0:05:52.84,0:06:07.76,Default,,0,0,0,,hide a Bluetooth earpiece beneath\Nher hair, and stand by upstairs.
+Dialogue: 0,0:06:08.14,0:06:14.11,Default,,0,0,0,,Using his remaining minutes, Chen Ge touched up
+Dialogue: 0,0:06:14.11,0:06:20.83,Default,,0,0,0,,the Minghun paper mannequins—making\Nevery effigy look creepily alive.
+Dialogue: 0,0:06:21.21,0:06:36.65,Default,,0,0,0,,Downstairs, an angry crowd\Nclamored outside: 'My phone fell
+Dialogue: 0,0:06:36.65,0:06:52.10,Default,,0,0,0,,and cracked!' 'My parents barged in when I screamed!'
+Dialogue: 0,0:06:52.66,0:07:11.62,Default,,0,0,0,,Holding back a laugh, Chen Ge stepped out\Nsolemnly: "Welcome to my humble House of Horrors."
+Dialogue: 0,0:07:12.00,0:07:22.80,Default,,0,0,0,,A carousel mechanic gawked at the early crowd as
+Dialogue: 0,0:07:22.80,0:07:34.79,Default,,0,0,0,,Chen Ge shrugged modestly and pulled the iron gate open.
+Dialogue: 0,0:07:35.17,0:07:47.54,Default,,0,0,0,,"Who's here to support you?! We came to settle\Nscores—did you upload that video last night?!"
+Dialogue: 0,0:07:48.10,0:08:04.31,Default,,0,0,0,,Unfazed, Chen Ge spoke over the chaos: "Fight poison
+Dialogue: 0,0:08:04.31,0:08:22.33,Default,,0,0,0,,with poison—all Haunted House\Ntickets are fifty percent off today!"

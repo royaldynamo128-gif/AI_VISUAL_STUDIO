@@ -1,0 +1,402 @@
+[
+  {
+    "idx": 1,
+    "block_idx": 0,
+    "cache_key": "25e2da43401c0fedb3401be9",
+    "duration_sec": 1.425,
+    "text": "चैप्टर पंद्रह: लैंडलॉर्ड",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0001.wav"
+  },
+  {
+    "idx": 2,
+    "block_idx": 1,
+    "cache_key": "05d346fba094db0122bee006",
+    "duration_sec": 12.949,
+    "text": "वांग ची को देख कर चेन गे के मन में जो पहला ख़याल आया वो था थका हुआ, सुस्त और कमज़ोर। जब वो एक दूसरे के पास से गुज़रे, तो चेन गे ने वो गिरा हुआ नोटिस उसे वापस दे दिया, और वांग ची ने काँपती हुई आवाज़ में उसका शुक्रिया अदा किया।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0002.wav"
+  },
+  {
+    "idx": 3,
+    "block_idx": 1,
+    "cache_key": "73953df04b30efacdcb37fd5",
+    "duration_sec": 7.485,
+    "text": "चेन गे ने पहली बार उसकी आवाज़ सुनी थी। उसकी आवाज़ इतनी भरी और खुरदरी थी कि चेन गे को उसकी बात समझने में थोड़ी मुश्किल हुई।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0003.wav"
+  },
+  {
+    "idx": 4,
+    "block_idx": 2,
+    "cache_key": "a311a2a8545a5db05021eda2",
+    "duration_sec": 5.411,
+    "text": "\"कोई बात नहीं,\" चेन गे ने मुस्कुराते हुए कहा और फिर लँगड़ाते आदमी के पीछे सीढ़ियाँ चढ़ने लगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0004.wav"
+  },
+  {
+    "idx": 5,
+    "block_idx": 3,
+    "cache_key": "cd1c14cea132796e4b30a8d6",
+    "duration_sec": 11.722,
+    "text": "दूसरी मंज़िल पहली मंज़िल से भी ज़्यादा ख़स्ता हाल में थी। पूरी जगह अँधेरी और नमी से भरी थी, कोनों में मकड़ी के जाले लगे थे जिन्हें कभी साफ़ नहीं किया गया था, और दीवारों पर ऐसे निशान थे जैसे उन्हें छुरी से कुरेदा गया हो।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0005.wav"
+  },
+  {
+    "idx": 6,
+    "block_idx": 3,
+    "cache_key": "4cd95105b6a4c25bd37a3a9e",
+    "duration_sec": 12.738,
+    "text": "लँगड़ाता आदमी चेन गे को लंबे कॉरिडोर के बिल्कुल आख़िरी छोर तक ले गया। उसने सबसे आख़िरी कमरा खोला और फिर चाबियों का एक लंबा गुच्छा लेकर बाहर आया। \"एक रात के पचास डॉलर लगेंगे, इस फ़्लोर पर जो कमरा पसंद हो चुन लो।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0006.wav"
+  },
+  {
+    "idx": 7,
+    "block_idx": 4,
+    "cache_key": "2e2e4dd598529b426f1a29f5",
+    "duration_sec": 1.746,
+    "text": "\"पचास डॉलर? ये तो बहुत महँगा है!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0007.wav"
+  },
+  {
+    "idx": 8,
+    "block_idx": 5,
+    "cache_key": "4c7b18360af0b14f2d6f859c",
+    "duration_sec": 13.015,
+    "text": "\"कई किलोमीटर के दायरे में सिर्फ़ मेरा ही अपार्टमेंट रुकने के लिए है; शुक्र मनाओ की सिर्फ़ पचास ही ले रहा हूँ।\" बात करते वक़्त उस आदमी की आँखें बार बार बिना सोचे समझे पीछे की तरफ़ जा रही थीं जैसे वो किसी चीज़ पर नज़र रख रहा हो।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0008.wav"
+  },
+  {
+    "idx": 9,
+    "block_idx": 6,
+    "cache_key": "07c866dcdd81ac1116ac4d21",
+    "duration_sec": 6.211,
+    "text": "\"ठीक है, लेकिन मुझे सिर्फ़ दूसरी मंज़िल पर ही क्यूँ रुकना पड़ेगा, क्या पहली या तीसरी मंज़िल पर कमरे ख़ाली नहीं हैं?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0009.wav"
+  },
+  {
+    "idx": 10,
+    "block_idx": 7,
+    "cache_key": "dba5d64f3ea03c8ae5628d8a",
+    "duration_sec": 11.28,
+    "text": "\"तुम इतने फ़ालतू सवाल क्यूँ पूछते हो? वहाँ जाना मना है, बस इसलिए!\" लँगड़ाते आदमी ने चेन गे के हाथ से पचास डॉलर छीने और एक चाबी उसके हाथ में थमा दी। \"चाबी पर कमरे का नंबर लिखा है, ख़ुद जा कर ढूँढ लो।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0010.wav"
+  },
+  {
+    "idx": 11,
+    "block_idx": 8,
+    "cache_key": "24e3a66bec2d1b197ba0829d",
+    "duration_sec": 11.769,
+    "text": "फिर वो जल्दी से वापस कमरे के अंदर घुस गया। जैसे ही दरवाज़ा बंद हुआ, चेन गे को कमरे के अंदर से किसी बूढ़े आदमी के कराहने की दबी हुई आवाज़ सुनाई दी, बिल्कुल वैसी आवाज़ जैसे किसी के गले में खाना अटक गया हो।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0011.wav"
+  },
+  {
+    "idx": 12,
+    "block_idx": 8,
+    "cache_key": "32592fdacdeb3cf0e1281cca",
+    "duration_sec": 4.795,
+    "text": "शक से माथा सिकोड़ते हुए चेन गे ने दरवाज़े पर हाथ रखा और बोला, \"एक मिनट रुकिये।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0012.wav"
+  },
+  {
+    "idx": 13,
+    "block_idx": 9,
+    "cache_key": "2fb4bcf1b70d9de7ef261a42",
+    "duration_sec": 2.771,
+    "text": "\"अब क्या है?!\" लँगड़ाते आदमी ने चिढ़ते हुए पूछा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0013.wav"
+  },
+  {
+    "idx": 14,
+    "block_idx": 10,
+    "cache_key": "8082944d7f72345b5944e724",
+    "duration_sec": 14.207,
+    "text": "चेन गे ने दरवाज़े की हल्की सी झिरी से अंदर झाँका। अंदर की जगह काफ़ी छोटी लग रही थी। दरवाज़े पर खड़े लँगड़ाते आदमी के अलावा, वहाँ एक व्हीलचेयर पर एक बूढ़ा आदमी पीठ किए बैठा था। शायद वही उस अजीब आवाज़ का कारण था जो चेन गे ने अभी सुनी थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0014.wav"
+  },
+  {
+    "idx": 15,
+    "block_idx": 11,
+    "cache_key": "a6213bff8a28e74205388dfb",
+    "duration_sec": 4.572,
+    "text": "\"मुझे बहुत प्यास लगी है, क्या आपके यहाँ वेंडिंग मशीन या पानी का कोई इंतज़ाम है?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0015.wav"
+  },
+  {
+    "idx": 16,
+    "block_idx": 12,
+    "cache_key": "5ae7538f663ef13187dddfb9",
+    "duration_sec": 0.383,
+    "text": "\"नहीं!\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0016.wav"
+  },
+  {
+    "idx": 17,
+    "block_idx": 13,
+    "cache_key": "e35936b791604bac45992b7f",
+    "duration_sec": 2.668,
+    "text": "\"यारों, क्या ग्राहकों के साथ ऐसा बर्ताव किया जाता है...\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0017.wav"
+  },
+  {
+    "idx": 18,
+    "block_idx": 14,
+    "cache_key": "ad508774a092ff097d7368c9",
+    "duration_sec": 7.276,
+    "text": "दरवाज़ा उसके मुँह पर धड़ाम से बंद हो गया, और चेन गे कॉरिडोर में अकेला खड़ा रह गया, उसके दिल में शक और गहरा होता जा रहा था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0018.wav"
+  },
+  {
+    "idx": 19,
+    "block_idx": 15,
+    "cache_key": "e25b5cc89bcd0ba5cf4f27a6",
+    "duration_sec": 13.492,
+    "text": "किसी भी आम अपार्टमेंट बिल्डिंग में रिसेप्शन मेन गेट पर होता है, लेकिन इस बिल्डिंग में रिसेप्शन न सिर्फ़ दूसरी मंज़िल पर है, बल्कि कॉरिडोर के बिल्कुल आख़िरी कोने में है। हाथ में पकड़ी चाबी को देखते हुए उसके दिमाग़ में कई सवाल घूमने लगे।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0019.wav"
+  },
+  {
+    "idx": 20,
+    "block_idx": 15,
+    "cache_key": "43ea09755ec7bc297215683d",
+    "duration_sec": 5.393,
+    "text": "पहली और तीसरी मंज़िल पर जाना मना क्यूँ है? और लैंडलॉर्ड के साथ रहने वाला वो बूढ़ा आदमी कौन है?",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0020.wav"
+  },
+  {
+    "idx": 21,
+    "block_idx": 16,
+    "cache_key": "8f16066802dde4cefbd91ca1",
+    "duration_sec": 5.641,
+    "text": "चाबी पर नंबर दो सौ आठ लिखा था, और इत्तेफ़ाक़ से वो कमरा बिल्कुल लैंडलॉर्ड के कमरे के बग़ल में ही था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0021.wav"
+  },
+  {
+    "idx": 22,
+    "block_idx": 17,
+    "cache_key": "69f8a495c8794e8c9bbbd259",
+    "duration_sec": 9.487,
+    "text": "ख़ैर, पहले जा कर अपना सामान तो रख दूँ। दो घंटे के सफ़र के बाद चेन गे सच में काफ़ी थक गया था। जैसे ही उसने दरवाज़ा खोला, सीड़न और फफूँदी की बदबू उसके नाक में घुस गई।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0022.wav"
+  },
+  {
+    "idx": 23,
+    "block_idx": 17,
+    "cache_key": "2dd040d219c95af26a86892a",
+    "duration_sec": 9.522,
+    "text": "कमरा शायद काफ़ी लंबे वक़्त से ख़ाली पड़ा था क्योंकि हर तरफ़ धूल जमी थी, और बिस्तर पर किसी अजीब क़िस्म की फ़ंगस उगी हुई थी। छूने पर वो चेन गे को बेहद अजीब लगी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0023.wav"
+  },
+  {
+    "idx": 24,
+    "block_idx": 18,
+    "cache_key": "f8a527cb343a339c1f7a54ea",
+    "duration_sec": 10.905,
+    "text": "क्या ये बिस्तर सोने लायक़ भी है? अभी चेन गे ने अपना बैकपैक नीचे रखा भी नहीं था कि उसे बग़ल वाले कमरे से किसी चीज़ के टूटने की तेज़ आवाज़ आई। ऐसा लगा जैसे कोई प्लेट गिर कर चूर चूर हो गई हो।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0024.wav"
+  },
+  {
+    "idx": 25,
+    "block_idx": 18,
+    "cache_key": "59c863e37154d4d9e1dbd8f0",
+    "duration_sec": 13.055,
+    "text": "चेन गे ने दरवाज़ा बंद किया और कान दीवार से लगा कर सुनने की कोशिश की। जल्द ही लँगड़ाते आदमी के गाली देने की आवाज़ आने लगी। ग़ुस्से में उसने कई परदेसी गालियाँ दीं, और उसके बोलने के लेहज़े से लग रहा था कि वो यहाँ का रहने वाला नहीं है।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0025.wav"
+  },
+  {
+    "idx": 26,
+    "block_idx": 19,
+    "cache_key": "f1ab64a47d83b84a3fb69114",
+    "duration_sec": 11.986,
+    "text": "बूढ़े आदमी ने कमज़ोर आवाज़ में कुछ बुडबुड़ाया। लँगड़ाता आदमी कुछ मिनट तक डाँट डपट करता रहा और फिर चुप हो गया, लेकिन इसके बाद जो हुआ उसने चेन गे को उलझन में डाल दिया। टेलीविज़न की आवाज़ बढ़ा दी गई।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0026.wav"
+  },
+  {
+    "idx": 27,
+    "block_idx": 20,
+    "cache_key": "7023e8db11f43aa1db047c15",
+    "duration_sec": 10.58,
+    "text": "हो क्या रहा है? वो क्या कर रहा है? उसने टेलीविज़न की आवाज़ क्यूँ बढ़ायी? चेन गे ने और सुराग़ सुनने की कोशिश की, लेकिन उसे सिर्फ़ टेलीविज़न का शोर सुनाई दे रहा था। जल्द ही उसने हार मान ली। छोड़ो भी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0027.wav"
+  },
+  {
+    "idx": 28,
+    "block_idx": 20,
+    "cache_key": "154b8812fc9b8a075b6c30c4",
+    "duration_sec": 4.87,
+    "text": "वैसे भी मुझे अपनी चिंता ज़्यादा करनी चाहिए; मुझे शक है कि आज रात मुझे नींद आएगी भी या नहीं।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0028.wav"
+  },
+  {
+    "idx": 29,
+    "block_idx": 21,
+    "cache_key": "a670258d3c0d1f8a3fd564bc",
+    "duration_sec": 9.766,
+    "text": "चेन गे ने अपना बैकपैक टेबल पर रखा और छोटा चाकू निकल कर अपनी जेब में डाल लिया। ऑनलाइन शिकायत में पेंट के पीछे ख़ून के दाग़ और रात में अजीब बदबू आने का ज़िक्र था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0029.wav"
+  },
+  {
+    "idx": 30,
+    "block_idx": 21,
+    "cache_key": "f824c0e6bd1f911330af6d78",
+    "duration_sec": 6.724,
+    "text": "हालाँकि मैंने पिंग आन अपार्टमेंट्स के बारे में इंटरनेट पर हर जानकारी ढूँढी, लेकिन वहाँ किसी क़त्ल का कोई ज़िक्र नहीं था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0030.wav"
+  },
+  {
+    "idx": 31,
+    "block_idx": 22,
+    "cache_key": "4e8a0ad776896edb7c070acf",
+    "duration_sec": 12.655,
+    "text": "फिर भी, पिंग आन अपार्टमेंट्स में ज़रूर कोई न कोई राज़ छुपा होगा तभी तो ब्लैक फ़ोन ने इसे मिशन के लिए चुना है। उसने अपना मल्टी परपज़ हथौड़ा निकाला और कमरे के हर कोने को ठोक पीट कर जाँचने लगा; लेकिन कुछ भी नहीं मिला।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0031.wav"
+  },
+  {
+    "idx": 32,
+    "block_idx": 22,
+    "cache_key": "4a9d9974c1f6842aecdd8024",
+    "duration_sec": 5.176,
+    "text": "ये एक बिल्कुल आम गेस्ट रूम था; इसकी ख़राब हालत को छोड़ दें, तो इसमें कुछ भी अजीब नहीं था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0032.wav"
+  },
+  {
+    "idx": 33,
+    "block_idx": 23,
+    "cache_key": "3b9915e3282f37e3a386d7f2",
+    "duration_sec": 13.684,
+    "text": "क्योंकि लैंडलॉर्ड ने मुझे सिर्फ़ दूसरी मंज़िल पर ही कमरा चुनने दिया, इसका मतलब है कि दूसरी मंज़िल के कमरे ज़्यादातर ठीक हैं, वरना वो इन्हें किराये पर नहीं देता। इसलिए, सच्चाई जानने के लिए मुझे पहली या तीसरी मंज़िल पर जा कर देखना ही होगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0033.wav"
+  },
+  {
+    "idx": 34,
+    "block_idx": 23,
+    "cache_key": "c45fb0265606bb7518193ab6",
+    "duration_sec": 9.896,
+    "text": "ट्रायल मिशन रात ग्यारह बजे शुरू होने वाला था। अभी उसमें तीन घंटे बचे थे। चेन गे वक़्त बर्बाद नहीं करना चाहता था। उसने हथौड़ा जेब में रखा और दबे पाँव दरवाज़े की तरफ़ बढ़ा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0034.wav"
+  },
+  {
+    "idx": 35,
+    "block_idx": 24,
+    "cache_key": "11d7c01d6b0e21dc35f1525f",
+    "duration_sec": 9.26,
+    "text": "हैंडल पर हाथ रख कर उसने दरवाज़ा खोला। लेकिन वो आधे रास्ते में ही जम गया। उसकी हथेली पसीने से भीग गई, और उसकी रीढ़ की हड्डी में एक ठंडी सिहरन दौड़ गई।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0035.wav"
+  },
+  {
+    "idx": 36,
+    "block_idx": 25,
+    "cache_key": "92d2334b81e954b52411974d",
+    "duration_sec": 4.442,
+    "text": "लँगड़ाता आदमी बिल्कुल उसके दरवाज़े के बाहर खड़ा था; भगवान जाने कितनी देर से!",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0036.wav"
+  },
+  {
+    "idx": 37,
+    "block_idx": 26,
+    "cache_key": "e2baefff0d73ae262b600ce1",
+    "duration_sec": 6.813,
+    "text": "उस आदमी को भी उम्मीद नहीं थी कि चेन गे अचानक दरवाज़ा खोल देगा। दरवाज़े के दोनों तरफ़ खड़े दोनों लोग बराबर चौंक गए।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0037.wav"
+  },
+  {
+    "idx": 38,
+    "block_idx": 27,
+    "cache_key": "2f65c1dfa9aae4dd1f6ef1b7",
+    "duration_sec": 10.213,
+    "text": "\"लैंडलॉर्ड, आप मेरे दरवाज़े पर क्यूँ खड़े हैं?\" चेन गे ने आँखें सिकोड़ कर उस आदमी को देखा; जितना ज़्यादा वक़्त वो उस लँगड़ाते आदमी के साथ बीता रहा था, उतनी ही उसकी बेचैनी बढ़ रही थी।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0038.wav"
+  },
+  {
+    "idx": 39,
+    "block_idx": 28,
+    "cache_key": "f04158240c0e7f4a1f5f8ee4",
+    "duration_sec": 11.719,
+    "text": "\"तुमने कहा था न की तुम्हें प्यास लगी है? मैं तुम्हें ये देने आया था।\" लँगड़ाते आदमी ने अपने हाथ में पकड़ी गुनगुने पानी की बोतल चेन गे के दरवाज़े पर रखी, और उसके चेहरे के भाव हद से ज़्यादा बनावटी लग रहे थे।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0039.wav"
+  },
+  {
+    "idx": 40,
+    "block_idx": 29,
+    "cache_key": "35ade377310e9154dd3b8c77",
+    "duration_sec": 6.113,
+    "text": "\"शुक्रिया।\" चेन गे ने उसके अजीब बर्ताव पर कुछ नहीं कहा और बोतल कमरे के अंदर ले ली। \"क्या कोई और बात है?\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0040.wav"
+  },
+  {
+    "idx": 41,
+    "block_idx": 30,
+    "cache_key": "c9848a06e80d5a58ee718c57",
+    "duration_sec": 1.84,
+    "text": "\"नहीं, बस इतना ही। जल्दी सो जाना।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0041.wav"
+  },
+  {
+    "idx": 42,
+    "block_idx": 30,
+    "cache_key": "4d1a8211be60a17f274e3cc1",
+    "duration_sec": 12.21,
+    "text": "लँगड़ाते आदमी ने कमरे के अंदर एक नज़र डाली और जैसे ख़ुद से कहते हुए जोड़ा, \"कॉरिडोर्स में लाइट्स नहीं लगी हैं, इसलिए रात को यहाँ घोर अंधेरा हो जाता है; बेहतर होगा कि सूरज ढलने के बाद तुम अपने कमरे में ही रहो।\"",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0042.wav"
+  },
+  {
+    "idx": 43,
+    "block_idx": 31,
+    "cache_key": "2c40f582edd900d49020dff1",
+    "duration_sec": 5.07,
+    "text": "वो मुड़ कर चला गया। जब बग़ल वाले कमरे का दरवाज़ा बंद हुआ, तब चेन गे ने चैन की साँस ली।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0043.wav"
+  },
+  {
+    "idx": 44,
+    "block_idx": 32,
+    "cache_key": "fbaf1b550af4d4b2e2c93319",
+    "duration_sec": 8.452,
+    "text": "ये लैंडलॉर्ड बात बात पर भड़क जाता है और लोगों से बात करना भी नहीं जानता। भले ही वो लँगड़ा कर चलता हो, इसका मतलब ये नहीं की वो शरीर से कमज़ोर है।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0044.wav"
+  },
+  {
+    "idx": 45,
+    "block_idx": 32,
+    "cache_key": "1335e2f86927c7618efeea74",
+    "duration_sec": 6.067,
+    "text": "थोड़ी देर पहले उसने सिर्फ़ एक लात मार कर उस आदमी को ज़मीन पर गिरा दिया था; वो ज़रूर काफ़ी ताक़तवर होगा।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0045.wav"
+  },
+  {
+    "idx": 46,
+    "block_idx": 33,
+    "cache_key": "51d43fa85ba1154ef3360ac9",
+    "duration_sec": 9.114,
+    "text": "चेन गे कोई बहुत तेज़ जासूस तो था नहीं; वो सिर्फ़ अब तक देखी हुई पुरानी मर्डर मिस्टरी फ़िल्मों की कहानियों को इस अपार्टमेंट के हालत से जोड़ कर देख सकता था।",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0046.wav"
+  },
+  {
+    "idx": 47,
+    "block_idx": 33,
+    "cache_key": "c69c7eea576d87096dfee3fe",
+    "duration_sec": 13.258,
+    "text": "पैदाइशी अपाहिज होने की वजह से बचपन से ही लोगों ने उसे सताया होगा, और इसी वजह से उसकी मासूमियत ख़त्म हो गई होगी। ये चीज़ आसानी से एक मानसिक बीमारी में बदल सकती है। साला, ये तो एक पागल क़ातिल बनने के लिए बिल्कुल फ़िट बैठता है!",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0047.wav"
+  },
+  {
+    "idx": 48,
+    "block_idx": 34,
+    "cache_key": "250107de9cbe932ffd41747e",
+    "duration_sec": 10.048,
+    "text": "चेन गे ने बोतल एक तरफ़ रखी, और एक ज़रूरी सवाल उसके दिमाग़ में आया। अगर लैंडलॉर्ड ही क़ातिल है, तो क्या इसका मतलब मैं पूरी रात एक क़ातिल के बग़ल वाले कमरे में बिताने वाला हूँ?",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0048.wav"
+  },
+  {
+    "idx": 49,
+    "block_idx": 35,
+    "cache_key": "cad85fc7cf7857ea4447e367",
+    "duration_sec": 8.1,
+    "text": "इस ख़याल से ही चेन गे के रोंगटे खड़े हो गए। क्या पता, वो आदमी पूरी रात उसके दरवाज़े के बाहर खड़ा रहे, उसे जाल में फँसाने का इंतज़ार करता रहे!",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0049.wav"
+  },
+  {
+    "idx": 50,
+    "block_idx": 35,
+    "cache_key": "bc6c3bd5cc07faa886a5b7ff",
+    "duration_sec": 7.744,
+    "text": "और उससे भी बुरी बात, क्योंकि वो लैंडलॉर्ड था, उसके पास सभी कमरों की एक्स्ट्रा चाबियाँ भी थीं, जिससे वो जब चाहे किसी भी कमरे में घुस सकता था!",
+    "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_15/audio_work/ch_15/chunk_0050.wav"
+  }
+]

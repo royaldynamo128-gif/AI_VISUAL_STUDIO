@@ -1,0 +1,88 @@
+character_id: supporting_character_005
+slug: tao_ming
+canonical_name: Tao Ming
+aliases: []
+novel: my_house_of_horrors
+role: supporting_minor
+gender: male
+age:
+  approximate_age: 25-28
+  apparent_age: mid-to-late 20s
+  physical_summary: tired, practical senior Haunted House stagehand/actor who resigns
+    in Ch 1
+  evidence: 'Ch 1, Ch 2 & GLOSSARY.md: one of Chen Ge''s two senior workers who had
+    been through thick and thin with him before resigning.'
+height_and_build:
+  height_cm_inferred: 175
+  body_type: lean everyday working adult build
+  build: lean average working build
+face_and_eyes:
+  face_shape: slightly elongated oval face with mild fatigue lines
+  facial_proportions: sharp appealing anime facial proportions suited to character
+    age, expressive anime eyes, clean stylized anime nose, natural anime mouth
+  eye_shape: calm slightly tired almond eyes
+  eye_color: dark brown irises
+  distinctive_features: wearied pragmatic expression of an older worker chasing stability
+hair:
+  style: tidy short slightly grown-out layered dark hair
+  length: short collar-clear
+  color: dark brown-black
+skin:
+  tone: natural warm tan-ivory (#DEC1AC) matching face and hands
+  hex_reference: '#DEC1AC'
+clothing_and_armor:
+  default_outfit_id: former_staff
+  outfits:
+    former_staff:
+      description: faded slate-olive cotton work overshirt over a clean off-white
+        t-shirt, dark charcoal work trousers, worn canvas sneakers
+      source_basis: 'Ch 1-2: senior Haunted House employee leaving resignation letter
+        via Xu Wan'
+weapons_and_accessories:
+- Single neatly folded white resignation letter envelope (Ch 1)
+color_palette:
+  primary:
+  - '#464E4A'
+  - '#282B30'
+  secondary:
+  - '#DEC1AC'
+  - '#1E1B1A'
+  accent:
+  - '#E5E7EB'
+hands_and_nails:
+  appearance: 'proportional male anime hands with slightly broader palm and fingers
+    with clearly defined knuckles, preserving exact character skin tone (natural warm
+    tan-ivory #DEC1AC); naturally shaped clean neutral skin-toned nails with zero
+    pink tint'
+distinguishing_marks: []
+personality_and_expressions:
+  traits:
+  - loyal past colleague
+  - pragmatic
+  - guilt-ridden over leaving
+  - weary
+  selected_universal_expressions:
+  - neutral
+  - painful
+  - sad
+  typical_expressions:
+  - neutral
+  - painful
+  - sad
+  expression_notes: Reflects fatigue and reluctant apology for resigning from a struggling
+    workplace.
+special_abilities: []
+appearance_changes: []
+reference_views:
+  front: characters/supporting_character_005/front.png
+  back: characters/supporting_character_005/back.png
+  left_side: characters/supporting_character_005/left_side.png
+  right_side: characters/supporting_character_005/right_side.png
+  face_front: characters/supporting_character_005/face/front.png
+  face_three_quarter: characters/supporting_character_005/face/three_quarter.png
+  face_side_profile: characters/supporting_character_005/face/side_profile.png
+  hands: characters/supporting_character_005/hands/hands_and_props.png
+directory: characters/supporting_character_005
+master_origin: characters/supporting_character_005/master_origin.png
+master_sheet: characters/supporting_character_005/master_sheet.png
+status: completed

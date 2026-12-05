@@ -1,0 +1,176 @@
+{
+  "voice_profile": {
+    "profile_id": "narrator_default",
+    "engine": "omnivoice",
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "hi",
+    "instruct": "male, middle-aged, very low pitch",
+    "anchor_seed": 29,
+    "anchor_instruct": "male, elderly, very low pitch",
+    "anchor_text": "रात का सन्नाटा बेहद गहरा था। मैंने अपना ब्लैक फ़ोन उठाया, और हॉन्टेड हाउस के मिरर में एक स्ट्रेंज शैडो देख कर मेरी साँसें थम गईं।",
+    "anchor_wav_rel": "assets/narrator_anchor_v2.wav",
+    "anchor_prompt_rel": "assets/narrator_prompt_v2.pt",
+    "speed": 1.06,
+    "pitch": -0.7,
+    "num_step": 48,
+    "guidance_scale": 2.5,
+    "normalize_text": false,
+    "device": "cuda:0",
+    "dtype": "float16",
+    "local_files_only": true,
+    "audio_format": "mp3",
+    "sample_rate_out": 44100,
+    "bitrate": "256k",
+    "target_lufs": -16.0,
+    "target_tp": -1.5,
+    "target_lra": 9.0,
+    "highpass_hz": 70,
+    "max_chunk_chars": 240,
+    "pause_title_sec": 0.6,
+    "pause_paragraph_sec": 0.38,
+    "pause_sentence_sec": 0.18,
+    "pause_dramatic_sec": 0.56,
+    "pause_scene_sec": 0.64,
+    "pause_chapter_end_sec": 0.32,
+    "trim_lead_sec": 0.015,
+    "trim_trail_sec": 0.035,
+    "internal_pause_scale": 0.62,
+    "internal_pause_min_ms": 180,
+    "internal_pause_max_ms": 380,
+    "internal_pause_dramatic_max_ms": 500,
+    "internal_silence_thresh_db": -45.0,
+    "characteristics": {
+      "tone": "slightly deep, rich and warm resonance (pitch -0.7 semitones)",
+      "maturity": "mature, engaging storytelling cadence",
+      "articulation": "clear articulation without sacrificing pronunciation clarity for vocal depth or pace",
+      "hindi_pronunciation": "natural Hindi with crisp nuktas and spoken forms",
+      "english_pronunciation": "clear Indian English via phonetic Devanagari mapping",
+      "genre_fit": "immersive horror, thriller, fantasy, sci-fi, and general fiction storytelling",
+      "voice_ethics": "synthetic OmniVoice design anchor (seed 29); never clones real individuals without permission"
+    },
+    "notes": "OmniVoice preserves timbre consistently across novels via the saved VoiceClonePrompt (.pt) combined with instruct='male, middle-aged, very low pitch'. Permanent pitch=-0.7 semitones is enforced via formant-preserving librubberband DSP, with tightened natural pauses and speed=1.06."
+  },
+  "voice_fingerprint": "0aca029e971da715",
+  "optimization": {
+    "original_blocks": 82,
+    "optimized_blocks": 82,
+    "original_words": 2639,
+    "optimized_words": 2623,
+    "word_ratio": 0.994,
+    "tightened_phrases": 6
+  },
+  "pronunciation_stats": {
+    "blocks": 82,
+    "leftover_ascii_count": 0,
+    "leftover_ascii_sample": [],
+    "low_confidence_count": 4,
+    "low_confidence_terms": [
+      {
+        "token": "sir",
+        "output": "सिर",
+        "lang": "ROMAN_HINDI",
+        "source": "hindi_translit_fallback",
+        "confidence": 0.72
+      },
+      {
+        "token": "idhar-udhar",
+        "output": "इधर उधर",
+        "lang": "ROMAN_HINDI",
+        "source": "hindi_translit_fallback",
+        "confidence": 0.72
+      },
+      {
+        "token": "idhar-udhar",
+        "output": "इधर उधर",
+        "lang": "ROMAN_HINDI",
+        "source": "hindi_translit_fallback",
+        "confidence": 0.72
+      },
+      {
+        "token": "budbudaya",
+        "output": "बुदबुदाया",
+        "lang": "ROMAN_HINDI",
+        "source": "hindi_translit_fallback",
+        "confidence": 0.72
+      }
+    ],
+    "source_counts": {
+      "global_english_dict": 213,
+      "devanagari_script": 270,
+      "global_hindi_dict": 2045,
+      "global_hindi_compound": 13,
+      "novel_override": 16,
+      "context_rule:ctx_hindi_sir_head": 1,
+      "context_rule:ctx_hindi_us_pronoun": 12,
+      "context_rule:ctx_hindi_the_past_plural": 10,
+      "context_rule:ctx_hindi_do_two": 3,
+      "context_rule:ctx_hindi_ki_conjunction": 12,
+      "homograph_is_hindi_default": 16,
+      "context_rule:ctx_hindi_sun_listen": 2,
+      "homograph_the_hindi_default": 4,
+      "hindi_translit_fallback": 4,
+      "context_rule:ctx_hindi_door_far_next": 1
+    }
+  },
+  "build_result": {
+    "chapter": 1,
+    "chunks": 105,
+    "cache_hits": 0,
+    "duration_sec": 787.09,
+    "raw_wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chapter_01_raw.wav",
+    "mp3_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/mp3_build/Chapter_01.mp3",
+    "manifest_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/manifest.json",
+    "input_lufs": "-24.23",
+    "input_tp": "-3.02"
+  },
+  "qa_report": {
+    "chapter": 1,
+    "passed": true,
+    "script_ok": true,
+    "acoustic_ok": true,
+    "asr_checked": true,
+    "mp3_ok": true,
+    "total_chunks": 105,
+    "errors": [],
+    "targeted_review_queue": [
+      {
+        "idx": 2,
+        "severity": "review",
+        "issue_type": "targeted_pronunciation_review",
+        "detail": "suspicious=['haunted(p=0.40,d=0.28s)'] | sim=0.84 | en='First time I have been to a haunted house where I am not scared at all.'",
+        "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0002.wav",
+        "expected_text": "\"पहली बार मैं किसी ऐसे हॉन्टेड हाउस में गया हूँ जिसमें बिल्कुल भी डर नहीं लगता।\""
+      },
+      {
+        "idx": 3,
+        "severity": "review",
+        "issue_type": "targeted_pronunciation_review",
+        "detail": "suspicious=['props(p=0.53,d=0.24s)'] | sim=0.89 | en=\"All the props are fake. I wasn't scared at all. On the contrary, I thought it wa\"",
+        "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0003.wav",
+        "expected_text": "\"सारे प्रॉप्स बिल्कुल नक़ली हैं; ज़रा भी डर नहीं लगा। उल्टा मुझे तो ये सब एक मज़ाक़ जैसा लगा।\""
+      },
+      {
+        "idx": 4,
+        "severity": "review",
+        "issue_type": "duplicated_words_detected",
+        "detail": "repeated_tokens=['भूत'] | hi='हम जैसे मटीरियलिस्ट लोगों को तो वैसे भी किसी चीज से डर नहीं लगता, भूत-भूत कुछ नहीं होते.'",
+        "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/chapter_01_final/audio_work/ch_01/chunk_0004.wav",
+        "expected_text": "\"हम जैसे मटीरियलिस्ट लोगों को तो वैसे भी किसी चीज़ से डर नहीं लगता! भूत वूत कुछ नहीं होते!\""
+      }
+    ],
+    "mp3_metrics": {
+      "file": "Chapter_01_Final_Audio.mp3",
+      "duration_sec": 787.09,
+      "sample_rate": 44100,
+      "bitrate_kbps": 256,
+      "mean_db": -18.9,
+      "peak_db": -4.5
+    },
+    "asr_summary": {
+      "checked_chunks": 30,
+      "avg_hi_similarity": 0.939,
+      "error_count": 0,
+      "review_count": 3
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "voice_profile": {
+    "profile_id": "narrator_default",
+    "engine": "omnivoice",
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "hi",
+    "instruct": "male, middle-aged, very low pitch",
+    "anchor_seed": 29,
+    "anchor_instruct": "male, elderly, very low pitch",
+    "anchor_text": "रात का सन्नाटा बेहद गहरा था। मैंने अपना ब्लैक फ़ोन उठाया, और हॉन्टेड हाउस के मिरर में एक स्ट्रेंज शैडो देख कर मेरी साँसें थम गईं।",
+    "anchor_wav_rel": "assets/narrator_anchor_v2.wav",
+    "anchor_prompt_rel": "assets/narrator_prompt_v2.pt",
+    "speed": 1.06,
+    "pitch": -0.7,
+    "num_step": 48,
+    "guidance_scale": 2.5,
+    "normalize_text": false,
+    "device": "cuda:0",
+    "dtype": "float16",
+    "local_files_only": true,
+    "audio_format": "mp3",
+    "sample_rate_out": 44100,
+    "bitrate": "256k",
+    "target_lufs": -16.0,
+    "target_tp": -1.5,
+    "target_lra": 9.0,
+    "highpass_hz": 70,
+    "max_chunk_chars": 240,
+    "pause_title_sec": 0.6,
+    "pause_paragraph_sec": 0.38,
+    "pause_sentence_sec": 0.18,
+    "pause_dramatic_sec": 0.56,
+    "pause_scene_sec": 0.64,
+    "pause_chapter_end_sec": 0.32,
+    "trim_lead_sec": 0.015,
+    "trim_trail_sec": 0.035,
+    "internal_pause_scale": 0.62,
+    "internal_pause_min_ms": 180,
+    "internal_pause_max_ms": 380,
+    "internal_pause_dramatic_max_ms": 500,
+    "internal_silence_thresh_db": -45.0,
+    "characteristics": {
+      "tone": "slightly deep, rich and warm resonance (pitch -0.7 semitones)",
+      "maturity": "mature, engaging storytelling cadence",
+      "articulation": "clear articulation without sacrificing pronunciation clarity for vocal depth or pace",
+      "hindi_pronunciation": "natural Hindi with crisp nuktas and spoken forms",
+      "english_pronunciation": "clear Indian English via phonetic Devanagari mapping",
+      "genre_fit": "immersive horror, thriller, fantasy, sci-fi, and general fiction storytelling",
+      "voice_ethics": "synthetic OmniVoice design anchor (seed 29); never clones real individuals without permission"
+    },
+    "notes": "OmniVoice preserves timbre consistently across novels via the saved VoiceClonePrompt (.pt) combined with instruct='male, middle-aged, very low pitch'. Permanent pitch=-0.7 semitones is enforced via formant-preserving librubberband DSP, with tightened natural pauses and speed=1.06."
+  },
+  "voice_fingerprint": "0aca029e971da715",
+  "optimization": {
+    "original_blocks": 39,
+    "optimized_blocks": 39,
+    "original_words": 1425,
+    "optimized_words": 1422,
+    "word_ratio": 0.998,
+    "tightened_phrases": 1
+  },
+  "pronunciation_stats": {
+    "blocks": 39,
+    "leftover_ascii_count": 0,
+    "leftover_ascii_sample": [],
+    "low_confidence_count": 0,
+    "low_confidence_terms": [],
+    "source_counts": {
+      "global_english_dict": 152,
+      "devanagari_script": 86,
+      "global_hindi_dict": 1154,
+      "homograph_is_hindi_default": 9,
+      "context_rule:ctx_ch11_20_sun_listen": 1,
+      "context_rule:ctx_hindi_ki_conjunction": 5,
+      "acronym_spell": 2,
+      "novel_override": 6,
+      "context_rule:ctx_hindi_us_pronoun": 1,
+      "context_rule:ctx_ch11_20_ki_extra": 1,
+      "context_rule:ctx_hindi_the_past_plural": 5,
+      "context_rule:ctx_ch11_20_ID_acronym": 1,
+      "global_hindi_compound": 2,
+      "context_rule:ctx_ch11_20_the_galat": 1
+    }
+  },
+  "build_result": {
+    "chapter": 19,
+    "chunks": 53,
+    "cache_hits": 2,
+    "duration_sec": 437.22,
+    "raw_wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chapter_19_raw.wav",
+    "mp3_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/mp3_build/Chapter_19.mp3",
+    "manifest_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/manifest.json",
+    "input_lufs": "-24.08",
+    "input_tp": "-2.83"
+  },
+  "qa_report": {
+    "chapter": 19,
+    "passed": true,
+    "script_ok": true,
+    "acoustic_ok": true,
+    "asr_checked": true,
+    "mp3_ok": true,
+    "total_chunks": 53,
+    "errors": [],
+    "targeted_review_queue": [
+      {
+        "idx": 52,
+        "severity": "review",
+        "issue_type": "targeted_pronunciation_review",
+        "detail": "suspicious=['पागल(p=0.34,d=0.00s)', 'समझते(p=0.28,d=0.00s)', 'क्योंकि(p=0.58,d=0.04s)', 'जल्द(p=0.49,d=0.00s)', 'ही(p=0.11,d=0.00s)', 'आप(p=0.39,d=0.00s)'] | sim=0.72 | en='Screen par kai messages aay, aur un sab mein chen gay ke wade par avishwas dikh '",
+        "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_19/audio_work/ch_19/chunk_0052.wav",
+        "expected_text": "स्क्रीन पर कई मैसेजेज़ आए, और उन सब में चेन गे के वादे पर अविश्वास दिख रहा था। वो आदमी बिल्कुल घबराया नहीं। \"मुझे कोई फ़र्क़ नहीं पड़ता अगर आप मुझे पागल समझते हैं क्योंकि जल्द ही आप सब देख लेंगे की आप कितने ग़लत थे।\""
+      }
+    ],
+    "mp3_metrics": {
+      "file": "Chapter_19_Final_Audio.mp3",
+      "duration_sec": 437.22,
+      "sample_rate": 44100,
+      "bitrate_kbps": 256,
+      "mean_db": -18.9,
+      "peak_db": -4.5
+    },
+    "asr_summary": {
+      "checked_chunks": 6,
+      "avg_hi_similarity": 0.885,
+      "error_count": 0,
+      "review_count": 1
+    }
+  }
+}

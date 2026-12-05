@@ -9,18 +9,22 @@ from typing import Any
 from ai_visual_studio.character_memory import CharacterMemory
 
 
-DARK_FANTASY_ANIME_POSITIVE = (
-    "cinematic dark-fantasy anime illustration, theatrical anime film production still "
-    "in mature Ufotable and Wit Studio chiaroscuro style, razor-sharp clean ink linework, "
-    "painterly shadow textures, stark directional lighting with deep obsidian charcoal shadows "
-    "and moody localized rim light, realistic fabric folds, atmospheric depth, 16:9 widescreen framing"
+SEMI_REALISTIC_ANIME_POSITIVE = (
+    "clean high-end anime illustration with subtle painterly details (80% expressive anime aesthetics, 20% soft painterly rendering), "
+    "clean controlled delicate linework, slightly larger expressive anime eyes with luminous multi-tone iris catchlights and crisp lashes, "
+    "dainty stylized anime nose and soft illustrated lips, smooth illustrated anime skin shading with soft natural blush, "
+    "stylized glossy hair strands with silky ribbon highlights, crisp anime clothing folds with subtle woven texture, "
+    "cinematic directional lighting and atmospheric depth, 16:9 widescreen framing"
 )
+# Backwards-compatible alias for legacy callers
+DARK_FANTASY_ANIME_POSITIVE = SEMI_REALISTIC_ANIME_POSITIVE
 
 DARK_FANTASY_ANIME_NEGATIVE = (
-    "childish, cartoonish, chibi, cute simplified face, flat cel shading, plastic 3D CGI, "
-    "low detail, blurry, deformed anatomy, extra fingers, bad hands, mutated face, "
-    "bright pastel colors, cheerful flat lighting, text, watermark, signature, speech bubble, "
-    "comic panel grid, split screen, character turnaround sheet, multiple views"
+    "photorealistic, realistic human portrait, skin pores, hyperrealistic skin texture, photographic lighting, "
+    "heavy western comic crosshatching, plastic 3D CGI, chibi, moe blob, low detail, blurry, deformed anatomy, "
+    "extra fingers, fused fingers, missing fingers, bad hands, veiny monstrous hands, opaque bright pink nail polish, "
+    "bright neon pastel colors, text, watermark, signature, logo, YouTube player UI, "
+    "speech bubble, comic panel grid, split screen, character turnaround sheet, multiple views"
 )
 
 CAMERA_MAP = {
@@ -75,10 +79,13 @@ class PromptEngine:
         for cid in char_ids:
             try:
                 char = self.memory.get_character(cid)
+                expr_key = char_exprs.get(cid)
+                expr_spec = self.memory.get_expression_spec(expr_key) if expr_key else None
                 desc = char.build_visual_descriptor(
                     chapter_num=chapter_num,
                     outfit_id=outfit_overrides.get(cid),
-                    expression=char_exprs.get(cid),
+                    expression=expr_key,
+                    expression_cues=expr_spec.get("prompt_cues") if expr_spec else None,
                     include_accessories=bool(scene_objs & {"black_phone"}),
                 )
                 char_descs.append(desc)

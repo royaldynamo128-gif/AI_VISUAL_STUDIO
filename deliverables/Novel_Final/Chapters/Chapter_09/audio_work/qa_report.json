@@ -1,0 +1,144 @@
+{
+  "voice_profile": {
+    "profile_id": "narrator_default",
+    "engine": "omnivoice",
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "hi",
+    "instruct": "male, middle-aged, very low pitch",
+    "anchor_seed": 29,
+    "anchor_instruct": "male, elderly, very low pitch",
+    "anchor_text": "रात का सन्नाटा बेहद गहरा था। मैंने अपना ब्लैक फ़ोन उठाया, और हॉन्टेड हाउस के मिरर में एक स्ट्रेंज शैडो देख कर मेरी साँसें थम गईं।",
+    "anchor_wav_rel": "assets/narrator_anchor_v2.wav",
+    "anchor_prompt_rel": "assets/narrator_prompt_v2.pt",
+    "speed": 1.06,
+    "pitch": -0.7,
+    "num_step": 48,
+    "guidance_scale": 2.5,
+    "normalize_text": false,
+    "device": "cuda:0",
+    "dtype": "float16",
+    "local_files_only": true,
+    "audio_format": "mp3",
+    "sample_rate_out": 44100,
+    "bitrate": "256k",
+    "target_lufs": -16.0,
+    "target_tp": -1.5,
+    "target_lra": 9.0,
+    "highpass_hz": 70,
+    "max_chunk_chars": 240,
+    "pause_title_sec": 0.6,
+    "pause_paragraph_sec": 0.38,
+    "pause_sentence_sec": 0.18,
+    "pause_dramatic_sec": 0.56,
+    "pause_scene_sec": 0.64,
+    "pause_chapter_end_sec": 0.32,
+    "trim_lead_sec": 0.015,
+    "trim_trail_sec": 0.035,
+    "internal_pause_scale": 0.62,
+    "internal_pause_min_ms": 180,
+    "internal_pause_max_ms": 380,
+    "internal_pause_dramatic_max_ms": 500,
+    "internal_silence_thresh_db": -45.0,
+    "characteristics": {
+      "tone": "slightly deep, rich and warm resonance (pitch -0.7 semitones)",
+      "maturity": "mature, engaging storytelling cadence",
+      "articulation": "clear articulation without sacrificing pronunciation clarity for vocal depth or pace",
+      "hindi_pronunciation": "natural Hindi with crisp nuktas and spoken forms",
+      "english_pronunciation": "clear Indian English via phonetic Devanagari mapping",
+      "genre_fit": "immersive horror, thriller, fantasy, sci-fi, and general fiction storytelling",
+      "voice_ethics": "synthetic OmniVoice design anchor (seed 29); never clones real individuals without permission"
+    },
+    "notes": "OmniVoice preserves timbre consistently across novels via the saved VoiceClonePrompt (.pt) combined with instruct='male, middle-aged, very low pitch'. Permanent pitch=-0.7 semitones is enforced via formant-preserving librubberband DSP, with tightened natural pauses and speed=1.06."
+  },
+  "voice_fingerprint": "0aca029e971da715",
+  "optimization": {
+    "original_blocks": 43,
+    "optimized_blocks": 43,
+    "original_words": 1758,
+    "optimized_words": 1758,
+    "word_ratio": 1.0,
+    "tightened_phrases": 0
+  },
+  "pronunciation_stats": {
+    "blocks": 43,
+    "leftover_ascii_count": 0,
+    "leftover_ascii_sample": [],
+    "low_confidence_count": 1,
+    "low_confidence_terms": [
+      {
+        "token": "idhar-udhar",
+        "output": "इधर उधर",
+        "lang": "ROMAN_HINDI",
+        "source": "hindi_translit_fallback",
+        "confidence": 0.72
+      }
+    ],
+    "source_counts": {
+      "global_english_dict": 62,
+      "devanagari_script": 125,
+      "global_hindi_dict": 1515,
+      "novel_override": 14,
+      "context_rule:ctx_hindi_ki_conjunction": 10,
+      "homograph_is_hindi_default": 9,
+      "context_rule:ctx_hindi_us_pronoun": 7,
+      "context_rule:ctx_hindi_the_past_plural": 6,
+      "context_rule:ctx_hindi_door_far_prev": 1,
+      "context_rule:ctx_hindi_do_two": 6,
+      "global_hindi_compound": 5,
+      "hindi_translit_fallback": 1
+    }
+  },
+  "build_result": {
+    "chapter": 9,
+    "chunks": 55,
+    "cache_hits": 0,
+    "duration_sec": 493.97,
+    "raw_wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_09/audio_work/ch_09/chapter_09_raw.wav",
+    "mp3_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_09/audio_work/mp3_build/Chapter_09.mp3",
+    "manifest_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_09/audio_work/ch_09/manifest.json",
+    "input_lufs": "-24.27",
+    "input_tp": "-3.39"
+  },
+  "qa_report": {
+    "chapter": 9,
+    "passed": true,
+    "script_ok": true,
+    "acoustic_ok": true,
+    "asr_checked": true,
+    "mp3_ok": true,
+    "total_chunks": 55,
+    "errors": [],
+    "targeted_review_queue": [
+      {
+        "idx": 2,
+        "severity": "review",
+        "issue_type": "low_bilingual_asr_alignment",
+        "detail": "seq_sim=0.20 | hi='सीनियर, मुझे ऐसा क्यूं लग रहा है कि ये कागज के पुतले हमें ही देख रहे हैं? हिसान ने लकडी के दरवाजे को जोर से पकड़ लिया और वो कमरे के अंदर कदम रखने को बिलकुल तयार नहीं था. मैं मजाक नहीं कर रहा. इनमें जरूर कुछ गडबड है.' | en=\"Senior, I feel like these paper dolls are looking at us. Hassan grabbed the wooden door tightly and he was not ready to step into the room. I'm not joking. There's definitely something wrong with them.\"",
+        "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_09/audio_work/ch_09/chunk_0002.wav",
+        "expected_text": "\"सीनियर, मुझे ऐसा क्यूँ लग रहा है कि ये काग़ज़ के पुतले हमें ही देख रहे हैं?\" हे सान ने लकड़ी के दरवाज़े को ज़ोर से पकड़ लिया, और वो कमरे के अंदर क़दम रखने को बिल्कुल तैयार नहीं था। \"मैं मज़ाक़ नहीं कर रहा! इनमें ज़रूर कुछ गड़बड़ है!"
+      },
+      {
+        "idx": 2,
+        "severity": "review",
+        "issue_type": "targeted_pronunciation_review",
+        "detail": "suspicious=[] | sim=0.20 | en='Senior, I feel like these paper dolls are looking at us. Hassan grabbed the wood'",
+        "wav_path": "/home/rai/Projects/AI_VISUAL_STUDIO/deliverables/Novel_Final/Chapters/Chapter_09/audio_work/ch_09/chunk_0002.wav",
+        "expected_text": "\"सीनियर, मुझे ऐसा क्यूँ लग रहा है कि ये काग़ज़ के पुतले हमें ही देख रहे हैं?\" हे सान ने लकड़ी के दरवाज़े को ज़ोर से पकड़ लिया, और वो कमरे के अंदर क़दम रखने को बिल्कुल तैयार नहीं था। \"मैं मज़ाक़ नहीं कर रहा! इनमें ज़रूर कुछ गड़बड़ है!"
+      }
+    ],
+    "mp3_metrics": {
+      "file": "Chapter_09_Final_Audio.mp3",
+      "duration_sec": 493.97,
+      "sample_rate": 44100,
+      "bitrate_kbps": 256,
+      "mean_db": -18.9,
+      "peak_db": -4.5
+    },
+    "asr_summary": {
+      "checked_chunks": 6,
+      "avg_hi_similarity": 0.832,
+      "error_count": 0,
+      "review_count": 2
+    }
+  }
+}

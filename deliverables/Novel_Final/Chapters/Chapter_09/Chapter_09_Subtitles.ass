@@ -1,0 +1,45 @@
+[Script Info]
+Title: My House of Horrors - Chapter 9
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,34,&H00FFFFFF,&H000000FF,&H00141414,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1.2,2,120,120,52,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:09.40,Default,,0,0,0,,Chapter 9: Scared to Tears.
+Dialogue: 0,0:00:09.40,0:00:33.85,Default,,0,0,0,,Clinging to the door, He San stammered:\N"Senior, those mannequins are watching us!"
+Dialogue: 0,0:00:34.23,0:00:54.09,Default,,0,0,0,,"Keep your useless comments to yourself, or I'll\Nleave you right here!" Gao Ru Xue glared coldly.
+Dialogue: 0,0:00:54.47,0:01:13.74,Default,,0,0,0,,Stepping inside alone, Gao Ru\NXue reasoned: a manipulative
+Dialogue: 0,0:01:13.74,0:01:33.02,Default,,0,0,0,,owner hides the exit precisely\Nwhere nobody dares search.
+Dialogue: 0,0:01:33.40,0:01:54.46,Default,,0,0,0,,Stopping in center hall, she rested one heel\Nagainst the red coffin: "Help me open this coffin!"
+Dialogue: 0,0:01:55.02,0:02:06.49,Default,,0,0,0,,"Plan to live here forever?"\NUnder pressure, pale-lipped He
+Dialogue: 0,0:02:06.49,0:02:17.95,Default,,0,0,0,,San crept cautiously over to grab the coffin lid.
+Dialogue: 0,0:02:18.33,0:02:26.53,Default,,0,0,0,,"On three—one, two..." DONG! A heavy bang\Nechoed straight from inside the sealed coffin!
+Dialogue: 0,0:02:26.91,0:02:33.93,Default,,0,0,0,,"Shhh!" Pressing a finger to her lips, Gao Ru Xue
+Dialogue: 0,0:02:33.93,0:02:41.65,Default,,0,0,0,,fixed her gaze on the coffin:\N"The sound came from inside."
+Dialogue: 0,0:02:42.02,0:02:59.15,Default,,0,0,0,,"Senior, let's leave!" He San trembled wildly—yet Gao Ru
+Dialogue: 0,0:02:59.15,0:03:18.17,Default,,0,0,0,,Xue insisted the timed knock proved the coffin was key.
+Dialogue: 0,0:03:18.55,0:03:40.51,Default,,0,0,0,,Convinced by her logic, both braced together and slid
+Dialogue: 0,0:03:40.51,0:04:04.91,Default,,0,0,0,,the heavy coffin lid a quarter of the way open.
+Dialogue: 0,0:04:05.29,0:04:10.33,Default,,0,0,0,,Suddenly the coffin exploded\Nopen—blasting paper mannequins and
+Dialogue: 0,0:04:10.33,0:04:15.99,Default,,0,0,0,,paper money skyward as the hall door slammed shut!
+Dialogue: 0,0:04:16.55,0:04:28.85,Default,,0,0,0,,He San bolted toward the door—only for an eerie,
+Dialogue: 0,0:04:28.85,0:04:41.15,Default,,0,0,0,,breathtakingly pale corpse-bride\Nface to appear straight before him!
+Dialogue: 0,0:04:41.71,0:05:00.68,Default,,0,0,0,,He swung wildly, missed, and scrambled crawling\Ninto the dark courtyard crying "Ghost! Help!"
+Dialogue: 0,0:05:01.06,0:05:24.43,Default,,0,0,0,,Seeing a red shadow chase He San into the bride's
+Dialogue: 0,0:05:24.43,0:05:50.12,Default,,0,0,0,,wing, trapped Gao Ru Xue beat\Nfuriously on the locked door!
+Dialogue: 0,0:05:50.50,0:06:09.21,Default,,0,0,0,,Outside, silence answered her\Nshouts—only shuffling paper money
+Dialogue: 0,0:06:09.21,0:06:30.26,Default,,0,0,0,,as she traced He San toward the West House.
+Dialogue: 0,0:06:30.64,0:06:57.41,Default,,0,0,0,,White funereal drapes inverted the West House bridal
+Dialogue: 0,0:06:57.41,0:07:27.53,Default,,0,0,0,,chamber—paper money crunching\Nbeneath her heels in lantern gloom.
+Dialogue: 0,0:07:27.91,0:07:40.06,Default,,0,0,0,,Pulling back the drapes, the room looked empty—save
+Dialogue: 0,0:07:40.06,0:07:53.73,Default,,0,0,0,,for a mosquito-netted bed and\Ntwin standing bronze mirrors.
+Dialogue: 0,0:07:54.11,0:08:03.88,Default,,0,0,0,,Hearing a second pair of footsteps right behind her, she
+Dialogue: 0,0:08:03.88,0:08:13.64,Default,,0,0,0,,whipped around—seeing only her own\Nreflection in the bronze mirror!

@@ -1,0 +1,159 @@
+[Script Info]
+Title: My House of Horrors - Chapter 1
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,34,&H00FFFFFF,&H000000FF,&H00141414,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1.2,2,120,120,52,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.18,Default,,0,0,0,,Chapter 1: Dying House of Horrors
+Dialogue: 0,0:00:02.78,0:00:07.29,Default,,0,0,0,,"This is the first time I've visited\Nsuch an un-scary Haunted House."
+Dialogue: 0,0:00:07.67,0:00:12.91,Default,,0,0,0,,"The props are too fake; I didn't feel scared.\NIf anything, it all felt like a joke to me."
+Dialogue: 0,0:00:13.29,0:00:18.54,Default,,0,0,0,,"Materialists like ourselves naturally have\Nnothing to be afraid of! Ghosts aren't real!"
+Dialogue: 0,0:00:19.10,0:00:26.92,Default,,0,0,0,,"I told you so. We should have stayed at the dorm;\NI was close to leveling up in my online game."
+Dialogue: 0,0:00:27.30,0:00:30.98,Default,,0,0,0,,A group of students grumbled in\Ndisappointment outside Western
+Dialogue: 0,0:00:30.98,0:00:35.08,Default,,0,0,0,,Jiujiang's House of Horrors before\Nriding off on their motorbikes.
+Dialogue: 0,0:00:35.08,0:00:39.10,Default,,0,0,0,,Chen Ge, holding a stack of advertisement flyers for the
+Dialogue: 0,0:00:39.10,0:00:43.52,Default,,0,0,0,,Haunted House, shook his head\Ndespondently as he watched them leave.
+Dialogue: 0,0:00:43.90,0:00:49.66,Default,,0,0,0,,Scaring was an art, yet after modern horror\Nmovies raised everyone's scare threshold,
+Dialogue: 0,0:00:49.66,0:00:55.43,Default,,0,0,0,,visiting a Haunted House had become no scarier\Nthan strolling through one's own backyard.
+Dialogue: 0,0:00:55.81,0:01:00.31,Default,,0,0,0,,"Boss!" A clear female voice erupted from behind him.
+Dialogue: 0,0:01:00.31,0:01:03.42,Default,,0,0,0,,Chen Ge turned and saw a slender 'zombie' in a
+Dialogue: 0,0:01:03.42,0:01:06.53,Default,,0,0,0,,nurse outfit running out of the Haunted House in anger.
+Dialogue: 0,0:01:06.91,0:01:14.18,Default,,0,0,0,,"What's wrong, Xiao Wan?" Xu Wan was one of the\Ntemporary actors hired by the Haunted House.
+Dialogue: 0,0:01:14.56,0:01:18.24,Default,,0,0,0,,"Those few ruffians earlier,\Nthey tried to take advantage
+Dialogue: 0,0:01:18.24,0:01:22.32,Default,,0,0,0,,of me!" she hissed through gritted\Nteeth, fists clenched tight.
+Dialogue: 0,0:01:22.70,0:01:24.59,Default,,0,0,0,,So, it is merely to complain...
+Dialogue: 0,0:01:25.15,0:01:30.60,Default,,0,0,0,,"That's horrible; they wouldn't even leave a zombie\Nin peace." Naturally, Chen Ge took Xiao Wan's side.
+Dialogue: 0,0:01:30.60,0:01:35.64,Default,,0,0,0,,"Later, I'll have the amusement park\Nmanager pull up the surveillance footage."
+Dialogue: 0,0:01:36.02,0:01:42.17,Default,,0,0,0,,"No need for that. As soon as I realized their\Nintentions, my punch flew straight at the boy's face."
+Dialogue: 0,0:01:42.17,0:01:45.49,Default,,0,0,0,,Xu Wan pointed at the bloodstain on the edge of
+Dialogue: 0,0:01:45.49,0:01:48.82,Default,,0,0,0,,her outfit and said proudly,\N"See, this isn't fake blood."
+Dialogue: 0,0:01:49.20,0:01:53.02,Default,,0,0,0,,"Good, good, a girl should know how to protect
+Dialogue: 0,0:01:53.02,0:01:57.26,Default,,0,0,0,,herself." Chen Ge wiped the cold sweat from his brow.
+Dialogue: 0,0:01:57.26,0:02:01.39,Default,,0,0,0,,Looking at the setting sun, he said, "No more
+Dialogue: 0,0:02:01.39,0:02:05.98,Default,,0,0,0,,visitors will come—tell everyone\Nwe can get off work early."
+Dialogue: 0,0:02:06.36,0:02:11.58,Default,,0,0,0,,Yet the girl didn't budge. "Is\Nthere anything else?" Chen Ge asked.
+Dialogue: 0,0:02:12.14,0:02:16.39,Default,,0,0,0,,"Boss..." Xu Wan hesitated and\Npulled two letters from her pocket.
+Dialogue: 0,0:02:16.39,0:02:19.87,Default,,0,0,0,,"These are Tao Ming and Xiao Wei's resignation letters."
+Dialogue: 0,0:02:19.87,0:02:23.44,Default,,0,0,0,,"You've been a great boss, so\Nthey lacked the face to hand
+Dialogue: 0,0:02:23.44,0:02:27.01,Default,,0,0,0,,these over in person and asked me to pass them to you."
+Dialogue: 0,0:02:27.39,0:02:33.21,Default,,0,0,0,,"They're quitting?" Chen Ge\Nasked as he accepted the letters.
+Dialogue: 0,0:02:33.21,0:02:35.90,Default,,0,0,0,,"Everyone has their own dream to chase, so be it.
+Dialogue: 0,0:02:35.90,0:02:38.59,Default,,0,0,0,,Xiao Wan, you can leave now if there's nothing else."
+Dialogue: 0,0:02:38.97,0:02:40.66,Default,,0,0,0,,"Okay, I'll go remove the make-up."
+Dialogue: 0,0:02:41.22,0:02:50.83,Default,,0,0,0,,After the cute little zombie left,\NChen Ge silently lit a cigarette.
+Dialogue: 0,0:02:50.83,0:02:56.90,Default,,0,0,0,,Half a year ago, his parents mysteriously\Nvanished, leaving behind only this Haunted House.
+Dialogue: 0,0:02:56.90,0:03:01.24,Default,,0,0,0,,Chen Ge quit his job to keep their memory alive.
+Dialogue: 0,0:03:01.62,0:03:03.78,Default,,0,0,0,,Alas, times were changing.
+Dialogue: 0,0:03:03.78,0:03:10.79,Default,,0,0,0,,Fierce competition and strict genre limits\Nmeant scary scenarios quickly lost their thrill,
+Dialogue: 0,0:03:10.79,0:03:19.96,Default,,0,0,0,,and constant updates required vast resources and money.
+Dialogue: 0,0:03:20.34,0:03:25.12,Default,,0,0,0,,For weeks the Haunted House had run at a loss;
+Dialogue: 0,0:03:25.12,0:03:28.94,Default,,0,0,0,,daily ticket sales barely covered water and electricity.
+Dialogue: 0,0:03:29.32,0:03:31.61,Default,,0,0,0,,"I wonder how long I can hold on."
+Dialogue: 0,0:03:32.17,0:03:39.50,Default,,0,0,0,,After stubbing out his cigarette, Chen Ge spotted a
+Dialogue: 0,0:03:39.50,0:03:47.63,Default,,0,0,0,,middle-aged New Century Park manager\Napproaching and hurried his step.
+Dialogue: 0,0:03:48.01,0:03:52.26,Default,,0,0,0,,"Think you can pretend not to see me?" The
+Dialogue: 0,0:03:52.26,0:03:56.50,Default,,0,0,0,,middle-aged man clamped his\Nhands on Chen Ge's shoulders.
+Dialogue: 0,0:03:56.50,0:04:05.00,Default,,0,0,0,,"Today we settle this! You owe two months of rent\Nand utilities. Management is on my neck—pay up!"
+Dialogue: 0,0:04:05.56,0:04:10.92,Default,,0,0,0,,"Uncle Xu, I really have nothing\Nto pay you with right now.
+Dialogue: 0,0:04:10.92,0:04:14.50,Default,,0,0,0,,Could you please grant me one more month?"
+Dialogue: 0,0:04:14.88,0:04:17.45,Default,,0,0,0,,"That's the exact line you gave me last month!"
+Dialogue: 0,0:04:18.01,0:04:23.89,Default,,0,0,0,,"I promise, this is definitely the last time!"\NChen Ge patted his chest with sincerity.
+Dialogue: 0,0:04:24.27,0:04:29.12,Default,,0,0,0,,"People have moved on from Haunted Houses." Seeing the
+Dialogue: 0,0:04:29.12,0:04:34.50,Default,,0,0,0,,resignation letters in Chen Ge's\Nhand, Uncle Xu's grip eased.
+Dialogue: 0,0:04:34.50,0:04:44.74,Default,,0,0,0,,"You're still so young—you can start over with\Na new career. Why put yourself through this?"
+Dialogue: 0,0:04:45.12,0:04:52.35,Default,,0,0,0,,"Uncle Xu, I know you mean well, but I can't bear to
+Dialogue: 0,0:04:52.35,0:05:00.17,Default,,0,0,0,,let go of the last memory my\Nparents left me," Chen Ge murmured.
+Dialogue: 0,0:05:00.55,0:05:10.21,Default,,0,0,0,,Uncle Xu knew about Chen Ge's vanished parents.\NAfter a silent moment, he let out a long sigh.
+Dialogue: 0,0:05:10.21,0:05:22.03,Default,,0,0,0,,"Fine, I understand. I'll talk to management\Nand see if they can give you a few more weeks."
+Dialogue: 0,0:05:22.41,0:05:26.52,Default,,0,0,0,,"Thank you, Uncle Xu!" — "Don't thank me yet;
+Dialogue: 0,0:05:26.52,0:05:30.63,Default,,0,0,0,,raise those ticket sales, or the ending won't change."
+Dialogue: 0,0:05:31.01,0:05:35.94,Default,,0,0,0,,After seeing Uncle Xu off, Chen Ge returned
+Dialogue: 0,0:05:35.94,0:05:41.48,Default,,0,0,0,,inside to inspect equipment, repair props, and clean up.
+Dialogue: 0,0:05:41.86,0:05:46.31,Default,,0,0,0,,"The fake blood in the maintenance room is\Nalmost gone; I'll need to buy a new batch."
+Dialogue: 0,0:05:46.69,0:05:50.08,Default,,0,0,0,,"If I angle this corridor slightly sharper to the
+Dialogue: 0,0:05:50.08,0:05:53.85,Default,,0,0,0,,side, it'll create a better\Nblind spot to scare visitors."
+Dialogue: 0,0:05:54.23,0:05:58.56,Default,,0,0,0,,"Oh no, this puppet is already\Nbroken; I'll have to repair it later."
+Dialogue: 0,0:05:58.94,0:06:03.70,Default,,0,0,0,,"Damn! What happened to the lightbulb I\Ninstalled here last week? Who stole it?!"
+Dialogue: 0,0:06:04.26,0:06:10.80,Default,,0,0,0,,To outsiders he looked like a\Nyoung entrepreneur, yet only
+Dialogue: 0,0:06:10.80,0:06:17.34,Default,,0,0,0,,Chen Ge knew how grueling running a Haunted House was.
+Dialogue: 0,0:06:17.34,0:06:23.50,Default,,0,0,0,,Trapped in terror, adrenaline\Nspikes—and when that stress
+Dialogue: 0,0:06:23.50,0:06:30.42,Default,,0,0,0,,finally releases, it brings\Nrelief almost like a massage.
+Dialogue: 0,0:06:30.80,0:06:44.81,Default,,0,0,0,,Most Haunted Houses were one-trick ponies\Nmeant to stay mobile and chase fresh crowds.
+Dialogue: 0,0:06:44.81,0:06:51.44,Default,,0,0,0,,For a fixed Haunted House like Chen Ge's to
+Dialogue: 0,0:06:51.44,0:06:58.82,Default,,0,0,0,,survive this long without massive\Ncrowds was practically a miracle.
+Dialogue: 0,0:06:59.20,0:07:07.42,Default,,0,0,0,,Dragging the ruined puppet into the\Nmaintenance room, Chen Ge got to work.
+Dialogue: 0,0:07:07.42,0:07:11.88,Default,,0,0,0,,He had studied Toy Design in college and built every
+Dialogue: 0,0:07:11.88,0:07:16.33,Default,,0,0,0,,trap himself—though endless sewing and\Nrepainting felt dry and repetitive.
+Dialogue: 0,0:07:16.71,0:07:27.52,Default,,0,0,0,,"Still short on fake blood—there might be spare stock\Nin the third-floor attic." Two floors held scenarios;
+Dialogue: 0,0:07:27.52,0:07:30.07,Default,,0,0,0,,the third was storage.
+Dialogue: 0,0:07:30.45,0:07:36.21,Default,,0,0,0,,Pushing open the wooden door revealed swirling sawdust
+Dialogue: 0,0:07:36.21,0:07:42.70,Default,,0,0,0,,and old equipment left behind by Chen Ge's parents.
+Dialogue: 0,0:07:43.08,0:07:47.19,Default,,0,0,0,,Unwilling to face the past, he rarely came up here.
+Dialogue: 0,0:07:47.19,0:07:51.70,Default,,0,0,0,,"Come to think of it, half a year has already passed."
+Dialogue: 0,0:07:52.26,0:07:57.87,Default,,0,0,0,,Seeing the old equipment brought\Nback childhood memories of
+Dialogue: 0,0:07:57.87,0:08:03.47,Default,,0,0,0,,traveling the country in his\Nparents' mobile Haunted House.
+Dialogue: 0,0:08:03.47,0:08:08.77,Default,,0,0,0,,Whenever his parents were busy, they left young Chen
+Dialogue: 0,0:08:08.77,0:08:14.67,Default,,0,0,0,,Ge backstage among the ghosts,\Nforging his unnatural courage early.
+Dialogue: 0,0:08:15.05,0:08:23.53,Default,,0,0,0,,While other kids played with blocks and puzzles,\Nhe ran around holding a fake human head.
+Dialogue: 0,0:08:23.53,0:08:25.12,Default,,0,0,0,,"Such precious memories."
+Dialogue: 0,0:08:25.68,0:08:35.14,Default,,0,0,0,,Wandering aimlessly, Chen Ge stopped before the\Nwooden box holding his parents' last keepsakes:
+Dialogue: 0,0:08:35.14,0:08:39.66,Default,,0,0,0,,Inside lay a black cell phone\Nand a rough handmade doll—Chen
+Dialogue: 0,0:08:39.66,0:08:44.60,Default,,0,0,0,,Ge's first childhood toy, though\Nhe had no memory of the phone.
+Dialogue: 0,0:08:44.60,0:08:49.04,Default,,0,0,0,,Both were found at an abandoned\Ncountryside hospital—even police
+Dialogue: 0,0:08:49.04,0:08:53.50,Default,,0,0,0,,couldn't explain why his parents went there at midnight.
+Dialogue: 0,0:08:53.88,0:09:01.34,Default,,0,0,0,,"Where are the two of you?" Chen Ge picked up\Nthe doll and gently pinched its chubby face.
+Dialogue: 0,0:09:01.34,0:09:03.21,Default,,0,0,0,,"Better find that fake blood.
+Dialogue: 0,0:09:03.21,0:09:08.81,Default,,0,0,0,,If I can't survive this off-season, I'll truly\Nhave to bid this Haunted House farewell."
+Dialogue: 0,0:09:09.19,0:09:13.67,Default,,0,0,0,,As soon as he spoke those words,\Nthe long-silent black phone
+Dialogue: 0,0:09:13.67,0:09:18.14,Default,,0,0,0,,inside the box suddenly lit up with a dim, cold light.
+Dialogue: 0,0:09:18.52,0:09:26.33,Default,,0,0,0,,"Dark technology or supernatural?"\NUnlike anyone else, Chen Ge
+Dialogue: 0,0:09:26.33,0:09:35.01,Default,,0,0,0,,stayed calm, picked up the\Nphone, and inspected it closely.
+Dialogue: 0,0:09:35.39,0:09:40.05,Default,,0,0,0,,"Weird—I tried turning this phone\Non over a hundred times before.
+Dialogue: 0,0:09:40.05,0:09:43.44,Default,,0,0,0,,Why did it wake up by itself today?"
+Dialogue: 0,0:09:43.44,0:09:47.46,Default,,0,0,0,,"It was found where my parents vanished—could they know
+Dialogue: 0,0:09:47.46,0:09:51.49,Default,,0,0,0,,I'm in trouble and be contacting me to help?"
+Dialogue: 0,0:09:51.87,0:09:55.84,Default,,0,0,0,,Swiping the phone open, the black home screen held
+Dialogue: 0,0:09:55.84,0:09:59.81,Default,,0,0,0,,only one app—shaped just like a Haunted House doorway.
+Dialogue: 0,0:09:59.81,0:10:06.31,Default,,0,0,0,,"Wait... that looks exactly like the\Nfront entrance of my own Haunted House!"
+Dialogue: 0,0:10:06.87,0:10:12.65,Default,,0,0,0,,Frowning, Chen Ge tapped the app—blood-red letters bled
+Dialogue: 0,0:10:12.65,0:10:18.43,Default,,0,0,0,,onto the screen: Do you believe ghosts exist?
+Dialogue: 0,0:10:18.81,0:10:22.54,Default,,0,0,0,,It was a deep philosophical\Nquestion—nearly impossible for
+Dialogue: 0,0:10:22.54,0:10:26.27,Default,,0,0,0,,an engineering student like Chen Ge to answer.
+Dialogue: 0,0:10:26.65,0:10:32.53,Default,,0,0,0,,"There should be," Chen Ge murmured, and seconds\Nlater a new sentence materialized on screen.
+Dialogue: 0,0:10:32.91,0:10:35.46,Default,,0,0,0,,"What you believe is the answer.
+Dialogue: 0,0:10:35.46,0:10:41.40,Default,,0,0,0,,From this moment on, you officially take\Nover as the Haunted House's new owner."
+Dialogue: 0,0:10:41.40,0:10:42.89,Default,,0,0,0,,"Nothing worth celebrating.
+Dialogue: 0,0:10:42.89,0:10:49.88,Default,,0,0,0,,Heed my final advice before tutorials end:\Nsuicide is cowardice—try your best to survive!"
+Dialogue: 0,0:10:50.44,0:10:55.46,Default,,0,0,0,,"What nonsense is this? Yet this pompous\Nway of speaking sounds just like my father."
+Dialogue: 0,0:10:55.84,0:11:01.65,Default,,0,0,0,,Chen Ge tapped the app again, and\Na new window opened on screen.
+Dialogue: 0,0:11:02.03,0:11:08.10,Default,,0,0,0,,Western Jiujiang Haunted House — Status:\NAlmost Closing. Good Reputation: Zero.
+Dialogue: 0,0:11:08.48,0:11:11.77,Default,,0,0,0,,Daily Visitors: Four. Monthly Visitors: Ten.
+Dialogue: 0,0:11:12.15,0:11:18.29,Default,,0,0,0,,My Team of Ghosts and Ghouls: None. Item\NStorage: None. Unlocked Achievements: None.
+Dialogue: 0,0:11:18.67,0:11:23.15,Default,,0,0,0,,Available Scenarios: Night of the Living Dead —
+Dialogue: 0,0:11:23.15,0:11:29.31,Default,,0,0,0,,shoddy props, untrained actors, zero\Ncoherent plot. Scream Factor: 0 Star.
+Dialogue: 0,0:11:29.69,0:11:36.50,Default,,0,0,0,,Minghun [Nether World Marriage] — lovers torn\Napart in life, bound eternally in the netherworld,
+Dialogue: 0,0:11:36.50,0:11:43.32,Default,,0,0,0,,sharing the same grave and pursuing\Nhappiness in death. Scream Factor: 0.5 Stars.
+Dialogue: 0,0:11:43.70,0:11:46.36,Default,,0,0,0,,Unlockable Scenarios: Murder by Midnight —
+Dialogue: 0,0:11:46.36,0:11:49.90,Default,,0,0,0,,a dangerous psychotic patient\Nroams a derelict apartment.
+Dialogue: 0,0:11:49.90,0:11:57.47,Default,,0,0,0,,Wielding scissors and mallet, he stalks right\Noutside your room. Scream Factor: 1 Star.
+Dialogue: 0,0:11:57.85,0:12:04.33,Default,,0,0,0,,The Third Sick Hall — unexplainable eerie noises\Necho nightly from this abandoned hospital building.
+Dialogue: 0,0:12:04.33,0:12:10.81,Default,,0,0,0,,As a newspaper reporter, you must uncover the\Ndark truth behind it. Scream Factor: 3 Stars.
+Dialogue: 0,0:12:11.19,0:12:16.53,Default,,0,0,0,,The Haunted Hearse — departing\Nwith the hearse carrying a coffin,
+Dialogue: 0,0:12:16.53,0:12:21.88,Default,,0,0,0,,if you fail to escape within an hour, you remain trapped\Ninside the hearse forever. Scream Factor: 2 Stars.
+Dialogue: 0,0:12:22.26,0:12:28.43,Default,,0,0,0,,Daily Mission: Complete Daily\NMissions to unlock deadlier scenarios;
+Dialogue: 0,0:12:28.43,0:12:31.17,Default,,0,0,0,,rewards scale with difficulty.
+Dialogue: 0,0:12:31.55,0:12:38.27,Default,,0,0,0,,Expansion Conditions: Over 100\Nmonthly visitors and 60% reputation.
+Dialogue: 0,0:12:38.27,0:12:44.24,Default,,0,0,0,,Three expansions upgrade it into The Shivering Maze.
+Dialogue: 0,0:12:44.62,0:12:49.69,Default,,0,0,0,,Haunted Wheel of Misfortune\N(spend Fright Points): life and
+Dialogue: 0,0:12:49.69,0:12:54.77,Default,,0,0,0,,death hinge by an inch between fortune and ruin.
+Dialogue: 0,0:12:54.77,0:13:04.13,Default,,0,0,0,,The wheel holds both life-extending Spirit\NFruits and hatred-filled Baleful Specters!
+Dialogue: 0,0:13:04.69,0:13:06.77,Default,,0,0,0,,Other functions: Yet to be unlocked.
