@@ -72,6 +72,38 @@ def _probe_audio(chapter: int) -> float:
     return float(res.stdout.strip())
 
 
+def _apply_location_overrides(storyboard: dict, chapter: int, engine: StoryboardEngine) -> int:
+    """Apply storyboards/my_house_of_horrors/chapter_0NN_overrides.json.
+
+    Override JSON format: {"locations": {"<0-based scene index>": "<location_id>"},
+    "default_location": "<location_id>" (optional fallback for unmapped scenes)}.
+    Scenes whose location changes get their prompt recomposed with the repo's own
+    PromptEngine so `prompt`/`negative_prompt` stay fully consistent.
+    """
+    ov_path = REPO / "storyboards/my_house_of_horrors" / f"chapter_{chapter:03d}_overrides.json"
+    if not ov_path.exists():
+        return 0
+    ov = json.loads(ov_path.read_text(encoding="utf-8"))
+    loc_map = {int(k): v for k, v in (ov.get("locations") or {}).items()}
+    default_loc = ov.get("default_location")
+    scenes = storyboard["scenes"]
+    known = set(engine.memory._world.get("locations", {}).keys())
+    changed = 0
+    for i, sc in enumerate(scenes):
+        new_loc = loc_map.get(i)
+        if new_loc is None and default_loc:
+            new_loc = default_loc
+        if not new_loc or new_loc == sc.get("location") or new_loc not in known:
+            continue
+        sc["location"] = new_loc
+        composed = engine.prompt_engine.compose_scene_prompt(sc, chapter_num=chapter)
+        sc["prompt"] = composed.positive
+        sc["negative_prompt"] = composed.negative
+        changed += 1
+    storyboard["total_scenes"] = len(scenes)
+    return changed
+
+
 def main(chapter: int, target_shot_sec: float = 9.0) -> int:
     _install_novel_patch()
     studio = StudioConfig(root=REPO)
@@ -87,11 +119,15 @@ def main(chapter: int, target_shot_sec: float = 9.0) -> int:
 
     engine = StoryboardEngine(studio)
     storyboard = engine.extract_chapter_storyboard("my_house_of_horrors", chapter, target_scenes=target_scenes, save=True)
-    print(f"storyboard: {storyboard['total_scenes']} scenes -> storyboards/my_house_of_horrors/chapter_{chapter:03d}_storyboard.json")
+    overridden = _apply_location_overrides(storyboard, chapter, engine)
+    if overridden:
+        out_path = REPO / "storyboards/my_house_of_horrors" / f"chapter_{chapter:03d}_storyboard.json"
+        out_path.write_text(json.dumps(storyboard, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"storyboard: {storyboard['total_scenes']} scenes -> storyboards/my_house_of_horrors/chapter_{chapter:03d}_storyboard.json (location overrides applied: {overridden})")
 
     aligner = AudioAligner(studio)
     aligned = aligner.align_chapter("my_house_of_horrors", chapter, storyboard, save=True)
-    print(f"aligned: {aligned['total_scenes']} scenes, method={aligned['alignment_method']}, dur={aligned['audio_duration_sec']}s")
+    print(f"aligned: {aligned['total_scenes']} scenes, method={aligned['alignment_method']'}, dur={aligned['audio_duration_sec']}s")
     print(f"subtitles: {Path(aligned['subtitles_ass']).name}")
     return 0
 

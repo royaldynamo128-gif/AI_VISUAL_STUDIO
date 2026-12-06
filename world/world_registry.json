@@ -103,6 +103,42 @@
         10
       ],
       "reference_image": "world/locations/west_house_bridal_chamber.png"
+    },
+    "ping_an_apartments": {
+      "id": "ping_an_apartments",
+      "name": "Ping An Apartments (formerly Fu An Apartments), Western Jiujiang Countryside",
+      "visual_prompt": "grim three-story grey countryside apartment building behind a tall weathered wall with a single rusty twin iron gate and a brand-new lock, long dim interior corridor with one flickering sound-activated ceiling light, aged mildewed walls and faded doors, missing-person notice pasted on the gate, oppressive stillness, zero readable signage",
+      "chapters": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "reference_image": "world/locations/ping_an_apartments.png"
+    },
+    "western_countryside_road": {
+      "id": "western_countryside_road",
+      "name": "Winding Overgrown Road to Ping An Apartments",
+      "visual_prompt": "winding rural dirt road overgrown with wild brush cutting through a darkening countryside forest at dusk, no street lighting, distant grey apartment block glimpsed through the branches, fading twilight mist and isolation",
+      "chapters": [
+        14
+      ],
+      "reference_image": "world/locations/western_countryside_road.png"
+    },
+    "ping_an_third_floor": {
+      "id": "ping_an_third_floor",
+      "name": "Burnt Third Floor of Ping An Apartments (Old Crime Scene)",
+      "visual_prompt": "charred abandoned third-floor apartment corridor warped by an old fire, peeling burnt wall coating revealing deep claw-like scratch marks embedded in the brick, scorched doorframes hanging twisted open onto ruined singed rooms, ash and grime and trash littering the floor, pitch-black darkness cut by a single phone flashlight beam",
+      "chapters": [
+        17,
+        20
+      ],
+      "reference_image": "world/locations/ping_an_third_floor.png"
     }
   },
   "important_objects": {
