@@ -33,10 +33,25 @@ Hard rules: Chapters 1-10 assets untouched; narration MP3s NEVER modified; no in
 
 ## Blocked / In Progress
 
-- Image generation API is rate-limited (HTTP 429, observed 07:40-08:05+). Pre-flight of 3 images
-  (chapter_011_scene_001/002/003) queued in background loop
-  (`scripts/ch11_20/preflight_patient.sh`, 100s backoff, 40 attempts/scene).
-- All 660 scene images pending generation, then per-chapter video assembly.
+- Image generation API is rate-limited (HTTP 429, continuous 07:40 UTC through the 2026-12-06 later
+  session — 4h+ outage; every endpoint rejected). All 660 scene images still pending.
+- Per-chapter MP4s and the combined MP4 pending on those images.
+
+## Session log — 2026-12-06 (later session)
+
+- Sandbox was recycled (local repo copy lost). Re-cloned from GitHub; branch intact up to cd0ce99.
+- Fixed a committed syntax typo in `build_storyboard_alignment.py` line 130 (stray `'` in the
+  aligned-summary f-string) — regeneration now runs clean on Python 3.12.
+- Regenerated and re-verified ALL storyboards + aligned timelines + ASS subtitles for ch11-20 via the
+  repo's own engines: scene counts match the recorded values exactly (660/660; per-chapter 71/64/59/
+  70/62/66/67/62/67/72; durations match ffprobe to 0.01s). Deterministic — regenerable any time.
+- Added `gen_all.mjs` (resumable batch image generator, patient 429 backoff), `build_combined.py`
+  (2.0s title cards + combined SRT + timeline JSON + blackdetect QC), `supervise.py` (auto-assemble),
+  `ANTIGRAVITY_ASSEMBLY.md` (root-level assembly kit instructions for the user's agent).
+- `assemble_video.py`: added ASS path fallback (aligned JSONs embed sandbox-absolute paths).
+- Kit pushed to the branch; bulky regenerated JSONs + subtitles delivered via Google Drive
+  (folder `AI_VISUAL_STUDIO_Ch11_20`) — they are too large for MCP tool-call transport and are
+  regenerable deterministically anyway.
 
 ## Resume Protocol
 
