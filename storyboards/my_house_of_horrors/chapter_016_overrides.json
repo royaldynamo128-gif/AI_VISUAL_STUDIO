@@ -32,5 +32,6 @@
   "29": "ping_an_apartments",
   "30": "ping_an_apartments",
   "31": "ping_an_apartments"
- }
+ },
+ "default_location": "ping_an_apartments"
 }

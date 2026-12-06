@@ -20,5 +20,6 @@
   "26": "ping_an_apartments",
   "27": "ping_an_apartments",
   "28": "west_house_bridal_chamber"
- }
+ },
+ "default_location": "west_house_bridal_chamber"
 }

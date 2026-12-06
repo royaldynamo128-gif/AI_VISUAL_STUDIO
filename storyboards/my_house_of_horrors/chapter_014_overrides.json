@@ -40,5 +40,6 @@
   "37": "ping_an_apartments",
   "38": "ping_an_apartments",
   "39": "ping_an_apartments"
- }
+ },
+ "default_location": "ping_an_apartments"
 }
