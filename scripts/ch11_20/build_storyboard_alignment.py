@@ -127,7 +127,7 @@ def main(chapter: int, target_shot_sec: float = 9.0) -> int:
 
     aligner = AudioAligner(studio)
     aligned = aligner.align_chapter("my_house_of_horrors", chapter, storyboard, save=True)
-    print(f"aligned: {aligned['total_scenes']} scenes, method={aligned['alignment_method']'}, dur={aligned['audio_duration_sec']}s")
+    print(f"aligned: {aligned['total_scenes']} scenes, method={aligned['alignment_method']}, dur={aligned['audio_duration_sec']}s")
     print(f"subtitles: {Path(aligned['subtitles_ass']).name}")
     return 0
 
