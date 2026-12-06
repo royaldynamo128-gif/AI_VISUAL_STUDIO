@@ -1,0 +1,11 @@
+{
+ "locations": {
+  "1": "west_house_bridal_chamber",
+  "2": "west_house_bridal_chamber",
+  "44": "west_house_bridal_chamber",
+  "45": "west_house_bridal_chamber",
+  "46": "haunted_house_exterior",
+  "47": "haunted_house_exterior"
+ },
+ "default_location": "haunted_house_exterior"
+}

@@ -1,0 +1,31 @@
+{
+ "locations": {
+  "4": "west_house_bridal_chamber",
+  "5": "west_house_bridal_chamber",
+  "6": "west_house_bridal_chamber",
+  "7": "west_house_bridal_chamber",
+  "8": "west_house_bridal_chamber",
+  "9": "west_house_bridal_chamber",
+  "10": "west_house_bridal_chamber",
+  "11": "west_house_bridal_chamber",
+  "12": "west_house_bridal_chamber",
+  "13": "west_house_bridal_chamber",
+  "14": "west_house_bridal_chamber",
+  "15": "west_house_bridal_chamber",
+  "16": "west_house_bridal_chamber",
+  "17": "west_house_bridal_chamber",
+  "18": "west_house_bridal_chamber",
+  "23": "haunted_house_exterior",
+  "24": "haunted_house_exterior",
+  "25": "haunted_house_exterior",
+  "26": "haunted_house_exterior",
+  "27": "haunted_house_exterior",
+  "31": "ping_an_apartments",
+  "33": "ping_an_apartments",
+  "34": "ping_an_apartments",
+  "35": "ping_an_apartments",
+  "36": "ping_an_apartments",
+  "37": "ping_an_apartments"
+ },
+ "default_location": "haunted_house_exterior"
+}
