@@ -1,0 +1,25 @@
+{
+ "locations": {
+  "4": "west_house_bridal_chamber",
+  "5": "west_house_bridal_chamber",
+  "6": "west_house_bridal_chamber",
+  "7": "west_house_bridal_chamber",
+  "8": "west_house_bridal_chamber",
+  "9": "west_house_bridal_chamber",
+  "10": "west_house_bridal_chamber",
+  "11": "main_house_coffin_hall",
+  "12": "main_house_coffin_hall",
+  "16": "west_house_bridal_chamber",
+  "17": "west_house_bridal_chamber",
+  "18": "west_house_bridal_chamber",
+  "21": "west_house_bridal_chamber",
+  "22": "west_house_bridal_chamber",
+  "23": "west_house_bridal_chamber",
+  "24": "ping_an_apartments",
+  "25": "ping_an_apartments",
+  "26": "ping_an_apartments",
+  "27": "ping_an_apartments",
+  "28": "west_house_bridal_chamber"
+ },
+ "default_location": "west_house_bridal_chamber"
+}
